@@ -40,6 +40,7 @@ Status: **planned** = reserved, not yet in any chapter; **live** = used in a mer
 | `KNOCKED` | planned | Knocked at the old Overgaard farm | Ch12 yearbook article; Ch14 |
 | `HOLGER` | planned | Told Holger about the 150 cM | Ch10 (Holger and the estate), Ch13 |
 | `LATE2` | planned | Put research ahead of family (Ch7) | Ending *The Long Evening* |
+| `DESK` | planned (temporary) | Spent the Monday in Thy at the library instead of with the family | Ch7 only: going to Hurup on Tuesday as well sets `LATE2`; cleared at the bonfire |
 | `MET` | planned | Met Camilla in person | Ending *The Half-Brother* |
 | `ASKEDKAREN` | planned | Asked Karen directly about the donor | Ch12 |
 | `SIBLINGS` | planned | Joined the half-sibling group chat | Ending *The Half-Brother* |
