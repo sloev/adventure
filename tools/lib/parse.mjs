@@ -1,6 +1,7 @@
 // Parser for the adventure book source format. See docs/FORMAT.md.
 import fs from 'node:fs';
 import path from 'node:path';
+import { smartQuotesMd } from './text.mjs';
 
 const PASSAGE_RE = /^::\s*([A-Za-z0-9_.-]+)\s*$/;
 // * [Web text](target) [if|unless CODEWORD, ...] [| Print phrasing]
@@ -67,7 +68,7 @@ export function parseChapter(src, file) {
     }
     cur.text.push(line);
   });
-  for (const p of passages) p.text = p.text.join('\n').trim();
+  for (const p of passages) p.text = smartQuotesMd(p.text.join('\n').trim());
   return { meta, passages };
 }
 

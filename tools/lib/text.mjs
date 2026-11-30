@@ -35,3 +35,27 @@ export function smartQuotes(s) {
     .replace(/(^|[\s(\[{—–\/])'/g, '$1‘')
     .replace(/'/g, '’');
 }
+
+// Typographic quotes for a whole Markdown passage, decided with context that
+// token-by-token conversion can't see: emphasis markers (* and _) are ignored
+// when looking at the preceding character, so the closing quote in
+// "*Danke.*" stays closing. Fenced blocks and inline code are left alone.
+export function smartQuotesMd(src) {
+  const OPENERS = /[\s(\[{—–\/“‘]/;
+  const conv = (t) => {
+    let out = '';
+    for (let i = 0; i < t.length; i++) {
+      const ch = t[i];
+      if (ch !== '"' && ch !== "'") { out += ch; continue; }
+      let j = out.length - 1;
+      while (j >= 0 && (out[j] === '*' || out[j] === '_')) j--;
+      const open = j < 0 || OPENERS.test(out[j]);
+      out += ch === '"' ? (open ? '“' : '”') : (open ? '‘' : '’');
+    }
+    return out;
+  };
+  return src
+    .split(/(^```[\s\S]*?^```[ \t]*$)/m)
+    .map((part, i) => (i % 2 ? part : part.split(/(`[^`\n]*`)/).map((x, k) => (k % 2 ? x : conv(x))).join('')))
+    .join('');
+}
