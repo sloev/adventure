@@ -78,6 +78,14 @@ What the plan and the book claim, how sure the authors are, and what a specialis
 | 79 | Hjejlen, the 1861 paddle steamer, sails on the Silkeborg lakes from a jetty near Papirfabrikken. | Ch8 | High | Jetty location. |
 | 80 | Roskilde Festival is in early July (2026: c. 27 June – 4 July); "eight days" includes the warm-up days. | Ch8 | Medium | 2026 dates — adjust Ida's trip if needed. |
 
+| 81 | Sprogø women's institution (1923–1961): unmarried mothers and "morally deficient" girls; some sterilised before release under the 1929/1934 laws. | Ch9 | High | Typical length of stay; sterilisation as release condition. |
+| 82 | Mødrehjælpen ran a maternity home (*mødrehjem*) in Aarhus in 1942; location near the Botanical Garden is invented. | Ch9 | Low-medium | Whether such a home existed in Aarhus in 1942 and where. |
+| 83 | Adoptees can obtain their adoption files and learn their birth parents' names (as Hans-Jørgen did in 2006). | Ch9 | Medium | Danish rules in 2006. |
+| 84 | Volksbund Deutsche Kriegsgräberfürsorge has an online grave search; the German war cemetery at Cassino has stone crosses with several names. | Ch9 | High | — |
+| 85 | GP referral → ECG → hospital cardiology echocardiogram for suspected familial HCM; children offered screening. | Ch9 | High | Waiting time for an echo at Skejby (~6 weeks used). |
+| 86 | *Sønderjysk kaffebord* traditionally has many (often seven) kinds of cake. | Ch9 | High | — |
+| 87 | 3.g students write the *SRP* (studieretningsprojekt) in the winter of their final year. | Ch9 | High | — |
+
 ## History
 
 | # | Claim | Where | Confidence | Please verify |
