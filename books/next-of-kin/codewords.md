@@ -13,7 +13,7 @@ Status: **planned** = reserved, not yet in any chapter; **live** = used in a mer
 | `SHOEBOX` | live | Took the shoebox home (instead of leaving it for Lene to sort) | Ch2 onward: the 1962 letter and the hymn book are at hand; without it you must ask Lene for items (Ch6, Ch9) |
 | `KIT` | live | Kept Poul's unopened DNA kit | Ch4/Ch8: Søren understands why it was never opened; Ch14 variant |
 | `KARENIOWA` | live; cleared in ch06 on the DIY route | Asked Karen about the Iowa letter on her good morning | Ch6: you recognise Elk Horn and Dorothy at once; DIY route easier |
-| `KARENPOUL` | live | Asked Karen about Poul's young years (she mentions "the doctor in Holstebro") | Ch8: the name rings a bell; Ch8 `ASKEDKAREN` scene changes |
+| `KARENPOUL` | retired after ch08 | Asked Karen about Poul's young years (she mentions "the doctor in Holstebro") | Ch8: the name rings a bell; Ch8 `ASKEDKAREN` scene changes |
 | `BIRTHE` | live | Joined the gothic-script group and posted | Ch2–Ch12: Birthe helps read records; Ch9 she knows about adoption files |
 | `MYHERITAGE` | live | Paid for the subscription | Ch4: you see full match details and trees; Ch12 publishing options |
 | `AIHELPER` | live | Let Ida set up an AI assistant for transcription and claim drafts | Ch5: it misreads a word in Aksel's file (or a church entry); Ch12: it endorses the noble line unless audited |
@@ -24,10 +24,10 @@ Status: **planned** = reserved, not yet in any chapter; **live** = used in a mer
 | `BENTDNA` | live | Persuaded Bent to test | Ch9: Bent's list shows Hans-Jørgen's daughter; Ch11: Bent sees he doesn't match you |
 | `APPLIED` | live | Applied for Aksel's case file in February | Ch5: file is waiting in Viborg (otherwise you can only order it, and it arrives in Ch7) |
 | `LINDA` | live | Wrote to the Museum of Danish America in Feb; Linda replied that Dorothy died on 3 Feb and offered to pass Søren's contact to the estate attorney | Ch6: the heir letter is no surprise; DIY route is open from the start; Ch10 Iowa |
-| `CAMILLA` | live | Wrote to Camilla Bruun first | Ch8: meeting tone; otherwise she writes to you |
+| `CAMILLA` | retired after ch08 | Wrote to Camilla Bruun first | Ch8: meeting tone; otherwise she writes to you |
 | `TOLDMETTE` | live | Told Mette what the match list means | Ch7, Ch13: Mette as ally; without it, Ch7 conflict |
 | `TOLDLENE` | live | Told Lene in Ch4 | Ch6, Ch13: Lene's arc |
-| `PARKED` | live | Decided to ignore the match list for now | Ch8: Camilla's message forces it |
+| `PARKED` | retired after ch08 | Decided to ignore the match list for now | Ch8: Camilla's message forces it |
 | `AKSELFILE` | live | Photographed Aksel's whole case file | Ch11: you can show Bent; Ch12 publishing |
 | `BENTTOLD` | live | Told Bent what the file says | Ch11 |
 | `SUSANNE` | live | Told Bent (ch5) that a Susanne Nielsen in Sønderborg is on his list at half-niece level | Ch9: Bent has already written to her / wants to go; Hans-Jørgen found faster |
@@ -41,9 +41,9 @@ Status: **planned** = reserved, not yet in any chapter; **live** = used in a mer
 | `HOLGER` | live | Told Holger about the 150 cM | Ch10 (Holger and the estate), Ch13 |
 | `LATE2` | live | Put research ahead of family (Ch7) | Ending *The Long Evening* |
 | `DESK` | retired after ch07 | Spent the Monday in Thy at the library instead of with the family | Ch7 only: going to Hurup on Tuesday as well sets `LATE2`; cleared at the bonfire |
-| `MET` | planned | Met Camilla in person | Ending *The Half-Brother* |
-| `ASKEDKAREN` | planned | Asked Karen directly about the donor | Ch12 |
-| `SIBLINGS` | planned | Joined the half-sibling group chat | Ending *The Half-Brother* |
+| `MET` | live | Met Camilla in person | Ending *The Half-Brother* |
+| `ASKEDKAREN` | live | Asked Karen directly about the donor | Ch12 |
+| `SIBLINGS` | live | Joined the half-sibling group chat | Ending *The Half-Brother* |
 | `HANSJORGEN` | planned | Contacted Hans-Jørgen Nielsen | Ch11, Ch13 |
 | `BENTINGER` | live | Told Bent his mother had another son (can be set as early as ch2, when Søren reads the Mødrehjælpen letter) | Ch9: Bent's DNA and Hans-Jørgen; Ch11 |
 | `IOWA` | planned | Flew to Iowa | Ch10–Ch14 |
