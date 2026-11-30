@@ -789,8 +789,3 @@ Somewhere in Iowa, a court has a file with your mother's name in it, or will soo
 And the elder is out, and Ida's exams start on Monday, and in three weeks it's Sankt Hans, and you're going to Thy.
 
 * [Continue](c7-open)
-
-:: c7-open
-*Chapter 7, “Doorbells”, June, is still being written.*
-
-@tbc
