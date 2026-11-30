@@ -2,7 +2,7 @@
 
 The registry of every codeword in this book (see `AGENTS.md` §6). Reserve a codeword by adding its row **before** using it. Never rename a merged codeword; retire it with `@clear` and mark the row.
 
-The sheet holds 36 lines, and this plan reserves more than that over the year, so spent codewords **must** be cleared. `npm run audit` reports the most held at once; keep it under ~18.
+**Sheet pressure (Nov 2026 audit): max 31 held on one route after ch07. Retire spent codewords at the end of each chapter; later chapters must not test retired ones (use `SUSANNE`/`BENTKNOWS` instead of `BENTDNA`, `HOLGER` instead of `TESTED` for the cousin link, etc.).** The sheet holds 36 lines, and this plan reserves more than that over the year, so spent codewords **must** be cleared. `npm run audit` reports the most held at once; keep it under ~18.
 
 Status: **planned** = reserved, not yet in any chapter; **live** = used in a merged chapter; **retired after chNN**.
 
@@ -11,18 +11,18 @@ Status: **planned** = reserved, not yet in any chapter; **live** = used in a mer
 | `PHOTO` | retired after ch01 | Took Aksel's uniform photo to the funeral (temporary; cleared at the end of the mindekaffe) | Ch1 only: unlocks asking Bent (`ASKEDBENT`) |
 | `ASKEDBENT` | live | Asked Bent about the uniform photo at the mindekaffe | Ch5: Bent knows you're digging when you ring him from Viborg; Ch11 |
 | `SHOEBOX` | live | Took the shoebox home (instead of leaving it for Lene to sort) | Ch2 onward: the 1962 letter and the hymn book are at hand; without it you must ask Lene for items (Ch6, Ch9) |
-| `KIT` | live | Kept Poul's unopened DNA kit | Ch4/Ch8: Søren understands why it was never opened; Ch14 variant |
+| `KIT` | retired after ch04 | Kept Poul's unopened DNA kit | Ch4/Ch8: Søren understands why it was never opened; Ch14 variant |
 | `KARENIOWA` | live; cleared in ch06 on the DIY route | Asked Karen about the Iowa letter on her good morning | Ch6: you recognise Elk Horn and Dorothy at once; DIY route easier |
 | `KARENPOUL` | retired after ch08 | Asked Karen about Poul's young years (she mentions "the doctor in Holstebro") | Ch8: the name rings a bell; Ch8 `ASKEDKAREN` scene changes |
 | `BIRTHE` | live | Joined the gothic-script group and posted | Ch2–Ch12: Birthe helps read records; Ch9 she knows about adoption files |
-| `MYHERITAGE` | live | Paid for the subscription | Ch4: you see full match details and trees; Ch12 publishing options |
+| `MYHERITAGE` | retired after ch08 | Paid for the subscription | Ch4: you see full match details and trees; Ch12 publishing options |
 | `AIHELPER` | live | Let Ida set up an AI assistant for transcription and claim drafts | Ch5: it misreads a word in Aksel's file (or a church entry); Ch12: it endorses the noble line unless audited |
 | `MERGED` | live | Accepted a MyHeritage Smart Match unchecked in Ch2 | Ch4/Ch7: the wrong death year resurfaces; Birthe (if `BIRTHE`) or Kurt corrects it; Ch12 publishing |
 | `LATE1` | live; cleared in ch06 if Søren gives May to home (c6-home) | Put research ahead of family (Ch2) | Ending *The Long Evening*; Ch7 Mette remarks |
-| `TESTED` | live | Took a DNA test yourself | Ch4: your own list (otherwise only Ida's) |
-| `KARENDNA` | live | Swabbed Karen at the plejehjem | Ch4: proves Karen's side is intact, narrows the question to Poul; Ch12 the ethics come back |
-| `BENTDNA` | live | Persuaded Bent to test | Ch9: Bent's list shows Hans-Jørgen's daughter; Ch11: Bent sees he doesn't match you |
-| `APPLIED` | live | Applied for Aksel's case file in February | Ch5: file is waiting in Viborg (otherwise you can only order it, and it arrives in Ch7) |
+| `TESTED` | retired after ch08 | Took a DNA test yourself | Ch4: your own list (otherwise only Ida's) |
+| `KARENDNA` | retired after ch08 | Swabbed Karen at the plejehjem | Ch4: proves Karen's side is intact, narrows the question to Poul; Ch12 the ethics come back |
+| `BENTDNA` | retired after ch08 | Persuaded Bent to test | Ch9: Bent's list shows Hans-Jørgen's daughter; Ch11: Bent sees he doesn't match you |
+| `APPLIED` | retired after ch05 | Applied for Aksel's case file in February | Ch5: file is waiting in Viborg (otherwise you can only order it, and it arrives in Ch7) |
 | `LINDA` | live | Wrote to the Museum of Danish America in Feb; Linda replied that Dorothy died on 3 Feb and offered to pass Søren's contact to the estate attorney | Ch6: the heir letter is no surprise; DIY route is open from the start; Ch10 Iowa |
 | `CAMILLA` | retired after ch08 | Wrote to Camilla Bruun first | Ch8: meeting tone; otherwise she writes to you |
 | `TOLDMETTE` | live | Told Mette what the match list means | Ch7, Ch13: Mette as ally; without it, Ch7 conflict |

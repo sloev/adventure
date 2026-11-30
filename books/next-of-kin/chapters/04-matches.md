@@ -481,6 +481,8 @@ The wall stays as it is: the blue gap above your name, with nothing in it.
 * [Continue](c4-end)
 
 :: c4-end
+@clear KIT
+
 On the last day of March, a Tuesday, Mette clears out her locker on the step-down unit, and brings home a bag of thank-you cards and a plant from the night staff and a mug that says *VERDENS BEDSTE SYGEPLEJERSKE*, world's best nurse, which she pretends to find embarrassing and puts on the shelf above the kettle where she can see it. On the first of April she gets up at six and puts on a jacket instead of a fleece and drives to Skejby to be a ward sister.
 
 And on the same morning, at 09:12, an email arrives from Rigsarkivet.

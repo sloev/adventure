@@ -540,6 +540,11 @@ You did the right thing. You're nearly sure. Somebody had to do this, and you're
 * [Continue](c8-end)
 
 :: c8-end
+@clear TESTED
+@clear BENTDNA
+@clear KARENDNA
+@clear MYHERITAGE
+
 On the last day of July, a Friday, the firm on Søren Frichs Vej is still shut, and the heat has broken, and it's raining, and your phone buzzes at nine in the morning.
 
 * [Continue](c8-end-bent) if SUSANNE
