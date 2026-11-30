@@ -123,7 +123,7 @@ Bent rings on Saturday the eleventh, at a quarter past ten, the hour of the bake
 
 "Far too much."
 
-"Good. That's the point of Easter." He sounds cheerful, deliberately cheerful, in the way of a man warming up. You can hear P4 in the background again, and the clink of a spoon. He asks about Mette's new job. He asks about Magnus's girlfriend, whom he's heard about from Lene, who heard about her from Freja, who heard about her from Ida, all within seventy-two hours. He asks about the house in Struer, and you tell him there's a couple from Herning coming to look at it on Tuesday, and he says *Herning people*, in the tone that West Jutland reserves for Herning people.
+"Good. That's the point of Easter." He sounds cheerful, deliberately cheerful, in the way of a man warming up. You can hear P4 in the background again, and the clink of a spoon. He asks about Mette's new job. He asks about Magnus's girlfriend, whom he's heard about from Lene, who heard about her from Freja, who heard about her from Ida, all within seventy-two hours. He asks about the house in Struer, and you tell him there's a couple from Herning coming to look at it on Monday evening, and he says *Herning people*, in the tone that West Jutland reserves for Herning people.
 
 Then he says: "So."
 
@@ -182,7 +182,7 @@ You stand at the window with the phone. You told him one true thing, and you did
 
 @set SUSANNE
 
-* [Continue](c5-viborg)
+* [Continue](c5-viewing)
 
 :: c5-bent-all
 "It came," you say. "Three weeks ago. I'm sorry. I didn't know how to tell you."
@@ -228,7 +228,7 @@ He hangs up. You stand at the kitchen window. The rain has started again. In the
 @set SUSANNE
 @set BENTKNOWS
 
-* [Continue](c5-viborg)
+* [Continue](c5-viewing)
 
 :: c5-bent-lie
 "Not yet," you say. "It takes a while. They're busy. Six to eight weeks, sometimes ten."
@@ -249,7 +249,7 @@ You say goodbye. You put the phone down on the counter, face down, the way Bent 
 
 You've lied to Bent. A small lie, a lie about timing, a lie of *not yet*. You've told yourself it's because he's seventy-four and his brother died in January and his hip is bad. All true. You also know that you've lied because you don't want to be the one who tells him, and that there will be a day when you'll have to explain why you waited.
 
-* [Continue](c5-viborg)
+* [Continue](c5-viewing)
 
 :: c5-bentcall-plain
 "So," says Bent. "Lene says you're going to Viborg. To the archives."
@@ -279,6 +279,43 @@ There's a long pause.
 "I'll tell you."
 
 "Hm," says Bent, and then, abruptly, cheerfully, in his speech voice: "Herning people! For Poul's house! He'd turn in his urn."
+
+* [Continue](c5-viewing)
+
+:: c5-viewing
+On the Monday before Viborg, Lene rings and asks you to show the Herning couple the house.
+
+"I can't," she says. "Freja's got a parents' evening and Jesper's in Fredericia all week. And you're closer. And you know where everything is." A pause. "And you're better at it. You'll tell them about the gutters. I'll just cry."
+
+So on Monday evening after work you drive the hour and a half to Struer, and let yourself in with the Struer Boldklub fob, lifting the door by the handle as you turn the key, and stand in the empty hall.
+
+It's been three months. The house smells different now: not of him any more, or only very faintly, in the hall cupboard and the shed; mostly of nothing, of cold paint and dust and the lemon cleaner Lene used on everything in March. The rooms are empty. The sideboard has gone to DBA. The furniture has gone to the Red Cross and the container. The pictures have gone from the walls and left pale rectangles on the wallpaper where they hung for forty years, each one a slightly cleaner, slightly brighter patch of the 1987 pattern, like a negative. You walk through and look at the rectangles. The wedding photograph, there. You and Lene as children, there. The Christmas tree in its corner, every year, in the same place, there's a mark on the floor.
+
+The Herning couple arrive at seven in a Tesla. They're young, thirty-four and thirty-two, a nurse and an electrician, with two small children in car seats in the back who have fallen asleep and are carried in, limp, on their parents' shoulders. They're polite, nervous, excited. They've been looking for a year. Herning is too expensive now, they say; Struer has the fjord, and the train, and the school's good, and the woman's mother lives in Humlum.
+
+You show them round. You're good at it; you do this for a living, in a way: you walk people round property and tell them what's there. The boiler, 2014, serviced every year, the papers are in a binder. The windows, double-glazed 1998, the frames need painting. The roof, new in 2011. The gutters, which overflow at the back corner in heavy rain because the downpipe's a size too small; Poul always meant to change it. You hear yourself say *Poul always meant to change it*, to strangers, as if they'd known him.
+
+And then the garden, and the shed.
+
+You open the door. The shed is as he left it: the bench, the lathe under its dust sheet, the little stove, and the pegboard, every tool in its black outline, files large to small, chisels large to small, three hammers. The electrician stands in front of the pegboard with his sleeping son on his shoulder for a long time.
+
+"He drew round them," he says. "Every one."
+
+"He was a toolmaker. At B&O. Thirty-eight years."
+
+"So you'd know what's missing." The electrician nods slowly. He's a tradesman; he understands it without being told. "My dad did that with his van. Every tool had a place, and if a place was empty at the end of the day, you didn't go home." He looks at you. "We'll keep it. The board. If that's all right. I'll put my own tools on it. I'll draw round them."
+
+You can't say anything for a moment. You nod.
+
+On the way out, at the door, the woman, the nurse, says: "Was it a happy house?"
+
+Nobody has ever asked you that. You stand on the doorstep in the April dusk, with the fob in your hand and the sound of the fjord somewhere behind the houses and a blackbird on the gutter that overflows, and you think about it properly, because she's asked properly.
+
+"Yes," you say. "It was. It was quiet. But it was happy."
+
+"Good," says the nurse. "That matters." And she shifts the sleeping girl on her shoulder and goes down the path to the Tesla.
+
+You stand on the step for a while after they've gone. Then you go back inside and walk through the empty rooms one more time, looking at the rectangles, and turn the heating down to one, and lift the door by the handle, and turn the key.
 
 * [Continue](c5-viborg)
 

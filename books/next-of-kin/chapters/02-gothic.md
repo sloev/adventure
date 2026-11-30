@@ -111,6 +111,49 @@ Ida is already on her laptop, at the table, with her plate pushed aside, which n
 
 "It's *free*, far. For fourteen days. Then you cancel." She looks at you with her Mette eyes. "You're going to love it."
 
+* [Continue](c2-thursday)
+
+:: c2-thursday
+On Thursday, at work, you find Kjærhuset on a map.
+
+It isn't on purpose. Or not entirely. The Hammel boundary case has reached the stage where you need the original survey sheets, the *original-1-kort*, the hand-drawn maps that the land surveyors of the 1810s to the 1860s made of every parish in the kingdom, field by field, when Denmark first measured itself properly. They're scanned now, every one, and you can open them on the agency's map service and lay them over a modern aerial photograph, with a slider, and fade from 1844 to 2026 and back. You do it every week. It's your favourite part of the job, though you've never told anyone that, because it sounds like a hobby.
+
+You do Hammel first, properly, for two hours. The ditch dug in 1911 that isn't on the 1863 sheet. The field boundary drawn by a man with a shaking hand on a wet afternoon. You write it up.
+
+Then, at a quarter past twelve, with your sandwich on the desk and your colleague Jakob out at a site meeting, you open Holstebro Landsogn.
+
+```doc Geodatastyrelsen · Historiske kort · Original-1-kort, Holstebro Landsogn, ca. 1844 (detail)
+A hand-coloured survey sheet: fields in pale ochre and green, meadows hatched in blue-green, heath in brown stipple, roads in sepia. Each holding numbered in red ink, the owner's or tenant's matrikel number beside it. In the south-east corner, between a brook and the edge of the heath, a low-lying area hatched blue: "Kjær". On its edge, a tiny rectangle in red, a single building, with the number 14d and, in a fine slanting hand, "Huset ved Kjæret".
+```
+
+*Huset ved Kjæret.* The house by the marsh.
+
+You sit with your sandwich halfway to your mouth.
+
+It's there. In 1844, in ink, on a sheet drawn by a surveyor with a chain and a plane table and a pen, a man doing in 1844 exactly what you do now: a single small building on the edge of a wet meadow, with a number. Matrikel 14d. A smallholding: the *d* means it was split off from a bigger farm, 14, probably when the old estates were broken up. A house and a few acres of the worst land in the parish, the land nobody else wanted because it flooded every winter.
+
+You slide the slider.
+
+1844 fades. 2026 comes up through it, in colour, from a drone: the brook still there, straightened in the 1960s into a ditch; the marsh drained and ploughed and growing maize; the heath gone under a wind farm; a ring road; a garden centre. And where the small red rectangle was, on the edge of a field, nothing. A slight darkening in the soil on the aerial photograph, a rectangle of green slightly greener than the green around it, where old foundations hold water. That's all. That's where Peder Nielsen lived and died, and Niels Peter Pedersen Kjær grew up, and Aksel was born in May 1921, and his mother wrote to the court in pencil. A rectangle of greener grass in a maize field beside a garden centre.
+
+You print it. Both: 1844 and 2026, the same scale, side by side. A3. On the big plotter in the corridor that the firm uses for planning drawings. It comes out warm.
+
+Jakob comes back from his site meeting at one and finds you standing in the corridor holding the two sheets, still.
+
+"Hammel?" he says.
+
+"Holstebro," you say. "My family. The house we're named after."
+
+He looks over your shoulder at the two maps. He's thirty-four, a good surveyor, a quiet man who builds model railways at weekends and has never once asked you about your private life. He looks at them for a long time.
+
+"14d," he says. "That's an *udstykning*. Split from 14 in the twenties, I'd guess, or the 1790s, when they broke up the estates." He points. "And that line there, along the brook. That's still the parish boundary. Look, it's the same on both. Two hundred years and they never moved it." He straightens. "That's nice, Søren. That's a nice thing to have." And then, because he's a surveyor: "You should check the *matrikel* register for 14d. It'll give you the owners back to the 1840s. It's all in the archive."
+
+"I know," you say. "I'm going to."
+
+You pin the two sheets on the office wall at home that evening, beside the tree, at the same height, so that you can look from one to the other: 1844 on the left, 2026 on the right. A house, and a darker patch of grass.
+
+Ida comes in and looks at them for a long time without saying anything. Then she says, "Can I have a copy? For my project?" and you say yes, and she says, "It's so *small*. The house," and you say, "They were poor," and she says, "No, I mean on the map. It's so small. You could cover it with your thumb." And she puts her thumb on it, on the 1844 sheet, and holds it there, and you watch the whole house disappear under your daughter's thumb.
+
 * [Continue](c2-friday)
 
 :: c2-friday

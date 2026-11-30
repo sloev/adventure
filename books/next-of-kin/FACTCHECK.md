@@ -86,6 +86,12 @@ What the plan and the book claim, how sure the authors are, and what a specialis
 | 86 | *Sønderjysk kaffebord* traditionally has many (often seven) kinds of cake. | Ch9 | High | — |
 | 87 | 3.g students write the *SRP* (studieretningsprojekt) in the winter of their final year. | Ch9 | High | — |
 
+| 88 | Original-1-kort (c. 1810s–1860s hand-drawn cadastral survey sheets) are scanned and viewable with a modern-aerial overlay on the Danish agency's historical-map service. | Ch2 (expansion) | High | Service name in 2026. |
+| 89 | US Public Land Survey grid (townships, 36 one-mile sections, quarter-sections of 160 acres); 1918 county atlases with plat maps scanned in Iowa digital libraries. | Ch6 (expansion) | High | Which Iowa library hosts Shelby County atlases. |
+| 90 | Danish private-practice specialists in the 1970s invoiced patients directly; cash payment for fertility treatment outside public insurance. | Ch3 (expansion) | Medium | Whether donor insemination would have been billed this way. |
+| 91 | Aarhus Stadsarkiv is in Dokk1 and holds old address books and photographs. | Ch9 (expansion) | Medium | — |
+| 92 | A private Danish Facebook group for unexpected parentage ("Uventet forældreskab") is invented; such groups exist in many countries. | Ch4 (expansion) | — | Invented; keep it unnamed if a real group has this name. |
+
 ## History
 
 | # | Claim | Where | Confidence | Please verify |

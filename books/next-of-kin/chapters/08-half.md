@@ -409,7 +409,7 @@ You hold her hand until the sparrows fly away.
 @set ASKEDKAREN
 @clear KARENPOUL
 
-* [Continue](c8-week2)
+* [Continue](c8-vice)
 
 :: c8-noask
 You don't ask.
@@ -422,7 +422,7 @@ That's all. You don't know what it means, or if it means anything. You decide it
 
 @clear KARENPOUL
 
-* [Continue](c8-week2)
+* [Continue](c8-vice)
 
 :: c8-holstebro
 You go to Holstebro on the Wednesday.
@@ -431,13 +431,13 @@ You go to Holstebro on the Wednesday.
 * [Continue](c8-holstebro-unnamed) unless MET
 
 :: c8-holstebro-unnamed
-You don't have a name. You have a town, and a year, and a phrase that every family in that blue cluster must once have used at a kitchen table: *the doctor in Holstebro*. You have a cluster of strangers in West Jutland on a list.
+You have a name, from four thin invoices in a brown envelope from the back of Poul's pension binder, and nothing else: no face, no story, nobody to tell you what it means. *Speciallæge Erik Lund-Madsen. Nørregade 31.*
 
-So you go to the library first, Holstebro Bibliotek, the big modern one by the river, and ask for the old telephone directories. They have them: *Krak's Vejviser*, and the local phone books for Holstebro, in a row on a low shelf in the local-history corner, 1965 to 1995. You take down 1977. Under *Læger* — doctors — under *Speciallæger i kvindesygdomme*, specialists in women's diseases, there are two names. One of them practised in Holstebro until 1979 and then moved to Esbjerg; you check. The other was there from 1965 to 1996.
+So you go to the library first, Holstebro Bibliotek, the big modern one by the river, and ask for the old telephone directories. They have them, in a row on a low shelf in the local-history corner, 1965 to 1995. You take down 1977. Under *Speciallæger i kvindesygdomme* there are two names. One practised here until 1979 and then moved to Esbjerg. The other was here from 1965 to 1996.
 
 *Lund-Madsen, Erik, speciallæge. Nørregade 31, 1. sal. Tlf. 42 12 33.*
 
-You write it down. Then you look him up in the library's newspaper archive, on the computer, *Mediestream*, the national archive of scanned Danish newspapers, and find an obituary, from the Holstebro paper, from March 2014: a photograph of a white-haired man with a broad, kind, confident face and your ears. *Speciallæge Erik Lund-Madsen er død, 82 år.* A long life of service. Hundreds of children he helped into the world. A son, Peter. Grandchildren. A respected man.
+The same number as on the invoices. Then you look him up in the library's newspaper archive, on the computer, *Mediestream*, the national archive of scanned Danish newspapers, and find an obituary, from the Holstebro paper, from March 2014: a photograph of a white-haired man with a broad, kind, confident face and your ears. *Speciallæge Erik Lund-Madsen er død, 82 år.* A long life of service. Hundreds of children he helped into the world. A son, Peter. Grandchildren. A respected man.
 
 Your ears.
 
@@ -466,6 +466,33 @@ You stand on the pavement opposite, in the heat, with people walking past with i
 March 1977. A Tuesday or a Thursday, probably, a working day; Poul would have had to take the afternoon off from B&O, which he'd have hated. The Toyota's predecessor, a Volkswagen, parked on this street, or round the corner. Your mother in her good coat. The stairs. The yellow chairs. A kind, confident man in a white coat saying *a medical student, from Aarhus, healthy, clever*.
 
 You don't go up. There's nothing up there. A dentist. You stand on the pavement until a woman with a pushchair asks you, politely, if you're all right, and you say yes, and go into the bakery, and buy a custard kringle, and drive it to Bent's, twenty minutes away, and eat it with him at his kitchen table, and don't tell him where you've been. Or you do. You don't know yet, sitting down, which you'll do. Either way it's the best kringle in Holstebro.
+
+* [Continue](c8-vice)
+
+:: c8-vice
+On the Sunday between the two weeks, Magnus comes home from Copenhagen for the day, on the train, with Asta, to borrow the car for a festival in August, and stays for dinner, and after dinner you take him and Ida into the garage.
+
+The vice is there. Poul's Record No. 6, grey, heavy as a small anvil, with its aluminium soft jaws, which you carried out of the shed in Struer with a green sticker on it that says *IDA*, if you emptied the shed in May, or which Lene and Jesper drove over in June in the back of the van because the Herning people wanted the shed empty. It's been sitting on a pallet in the corner of the garage since then, under a blanket, next to the lawnmower and the Christmas tree stand, while you decided what to do with it.
+
+Tonight you do it. You and Magnus clear the old workbench along the back wall, the one you built badly in 2009 and have used since then as a shelf for paint tins. You find the right bolts in the box of taps and dies that came from Struer too, the wooden one with *P.K.* burned into the lid, in a drawer you didn't know it had. You drill the holes. Magnus holds the vice in place while you tighten the nuts, and the bench takes the weight, and creaks, and holds.
+
+Then Ida, who has been watching from the doorway with her arms folded and her phone in her hand, comes in and stands in front of it.
+
+"Farfar showed me," she says. "When I was eight. He said you hold the file like this." She picks up a flat file from the box, one of Poul's, large to small, with *P.K.* scratched in the handle, and holds it, and looks at it. "He said you push, you don't pull. It only cuts one way." She clamps a scrap of aluminium in the jaws, turns the handle until it bites, and puts the file to the edge, and pushes. Once. A bright curl of metal, a small sound like a breath. "He made me do it a hundred times. On a bit of bar. Till it was flat. He checked it with a ruler against the light."
+
+She does it again. Push, lift, back, push. Her hands are Mette's: small, quick, sure.
+
+Magnus has picked up a chisel from the box. He looks at the edge, the way you look at an edge, tilting it to the light. "This needs doing," he says. "Has anyone got a stone?"
+
+There's a sharpening stone in the box, of course; there's everything in the box. Magnus wets it at the outside tap and sits on an upturned bucket and starts on the chisel, slowly, at the angle, twenty strokes, check, twenty more, the way Poul showed him when he was ten. *He made me do it twenty times till it was right.* You didn't know that. You've only ever seen your son with a laptop.
+
+You stand in the doorway of your own garage on a Sunday evening in July and watch your two children working with your father's tools, in silence, in the light from the bare bulb, filing and sharpening, the small sounds of metal on metal and stone on steel.
+
+Whatever's in your blood, or theirs. Whatever's on any list. Somebody taught them this. A toolmaker from Struer with a scratch-awl and a ruler held against the light, who drew the outline of every tool on a pegboard so you'd always know what was missing.
+
+Nothing's missing. You look at the bench, the vice, the file in Ida's hand, the chisel in Magnus's. Nothing at all.
+
+Mette finds you there at ten, all three of you, and leans in the doorway in her dressing gown and says, "Do you know what time it is?", and then looks at them, and doesn't say anything else, and goes back in, and leaves the kitchen light on for you.
 
 * [Continue](c8-week2)
 
