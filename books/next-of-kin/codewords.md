@@ -10,7 +10,7 @@ Status: **planned** = reserved, not yet in any chapter; **live** = used in a mer
 |---|---|---|---|
 | `PHOTO` | retired after ch01 | Took Aksel's uniform photo to the funeral (temporary; cleared at the end of the mindekaffe) | Ch1 only: unlocks asking Bent (`ASKEDBENT`) |
 | `ASKEDBENT` | live | Asked Bent about the uniform photo at the mindekaffe | Ch5: Bent knows you're digging when you ring him from Viborg; Ch11 |
-| `SHOEBOX` | live | Took the shoebox home (instead of leaving it for Lene to sort) | Ch2 onward: the 1962 letter and the hymn book are at hand; without it you must ask Lene for items (Ch6, Ch9) |
+| `SHOEBOX` | retired after ch09 | Took the shoebox home (instead of leaving it for Lene to sort) | Ch2 onward: the 1962 letter and the hymn book are at hand; without it you must ask Lene for items (Ch6, Ch9) |
 | `KIT` | retired after ch04 | Kept Poul's unopened DNA kit | Ch4/Ch8: Søren understands why it was never opened; Ch14 variant |
 | `KARENIOWA` | live; cleared in ch06 on the DIY route | Asked Karen about the Iowa letter on her good morning | Ch6: you recognise Elk Horn and Dorothy at once; DIY route easier |
 | `KARENPOUL` | retired after ch08 | Asked Karen about Poul's young years (she mentions "the doctor in Holstebro") | Ch8: the name rings a bell; Ch8 `ASKEDKAREN` scene changes |
@@ -44,11 +44,11 @@ Status: **planned** = reserved, not yet in any chapter; **live** = used in a mer
 | `MET` | live | Met Camilla in person | Ending *The Half-Brother* |
 | `ASKEDKAREN` | live | Asked Karen directly about the donor | Ch12 |
 | `SIBLINGS` | live | Joined the half-sibling group chat | Ending *The Half-Brother* |
-| `HANSJORGEN` | planned | Contacted Hans-Jørgen Nielsen | Ch11, Ch13 |
+| `HANSJORGEN` | live | Contacted Hans-Jørgen Nielsen | Ch11, Ch13 |
 | `BENTINGER` | live | Told Bent his mother had another son (can be set as early as ch2, when Søren reads the Mødrehjælpen letter) | Ch9: Bent's DNA and Hans-Jørgen; Ch11 |
-| `HEART` | planned | Booked a heart check after Camilla's warning (ch9) | Ch10: echocardiogram finds mild HCM; Ida and Magnus offered screening |
-| `HJTRUTH` | planned | Told Hans-Jørgen in Sønderborg that Søren is not Inger's blood (not Poul's son) | Ch11/13: Hans-Jørgen's letters to Søren; Ch14 variant |
-| `VINDERUP` | planned | Went to the half-siblings' summer meeting in Vinderup (ch9) | Ch12 (press decision), ending *The Half-Brother* |
+| `HEART` | live | Booked a heart check after Camilla's warning (ch9) | Ch10: echocardiogram finds mild HCM; Ida and Magnus offered screening |
+| `HJTRUTH` | live | Told Hans-Jørgen in Sønderborg that Søren is not Inger's blood (not Poul's son) | Ch11/13: Hans-Jørgen's letters to Søren; Ch14 variant |
+| `VINDERUP` | live | Went to the half-siblings' summer meeting in Vinderup (ch9) | Ch12 (press decision), ending *The Half-Brother* |
 | `IOWA` | planned | Flew to Iowa | Ch10–Ch14 |
 | `LATE3` | planned | Put research ahead of family (Ch10) | Ending *The Long Evening* |
 | `PUBLISHED` | planned | Published the full tree | Ending *The Archivist* |
