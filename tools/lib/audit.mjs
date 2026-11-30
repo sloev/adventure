@@ -26,29 +26,36 @@ function liveCodewords(passages) {
   return live;
 }
 
-// Most codewords a reader can be holding at once. Longest path over the story
-// graph, counting each passage's newly set codewords (an upper bound: it can
-// only overcount when the same codeword is set twice on one route).
+// Most codewords a reader can be holding at once. Forward pass over the story
+// graph in topological order: each passage keeps the largest codeword set that
+// can arrive there (ignoring conditions), adds what it sets and removes only
+// what it clears and was actually held. A heuristic, but it never counts a
+// @clear of a codeword the reader didn't have.
 function maxHeldBound(passages, start) {
-  const memo = new Map(), onStack = new Set();
+  const order = [], seen = new Set(), onStack = new Set();
   let cyclic = false;
-  const best = (id) => {
-    if (memo.has(id)) return memo.get(id);
-    if (onStack.has(id)) { cyclic = true; return { n: 0, set: [] }; }
-    onStack.add(id);
-    const p = passages.get(id);
-    let tail = { n: 0, set: [] };
-    for (const ch of p.choices) {
-      const t = best(ch.target);
-      if (t.n > tail.n) tail = t;
-    }
-    onStack.delete(id);
-    const r = { n: tail.n + p.set.length - p.clear.length, set: [...p.set, ...tail.set], at: id };
-    memo.set(id, r);
-    return r;
+  const visit = (id) => {
+    if (seen.has(id) || !passages.has(id)) { if (onStack.has(id)) cyclic = true; return; }
+    seen.add(id); onStack.add(id);
+    for (const ch of passages.get(id).choices) visit(ch.target);
+    onStack.delete(id); order.push(id);
   };
-  const r = best(start);
-  return { n: Math.max(0, r.n), set: [...new Set(r.set)].sort(), at: start, cyclic };
+  visit(start);
+  order.reverse();
+  const inSet = new Map([[start, new Set()]]);
+  let best = { n: 0, set: [], at: start };
+  for (const id of order) {
+    const p = passages.get(id);
+    const held = new Set(inSet.get(id) || []);
+    p.set.forEach((c) => held.add(c));
+    p.clear.forEach((c) => held.delete(c));
+    if (held.size > best.n) best = { n: held.size, set: [...held].sort(), at: id };
+    for (const ch of p.choices) {
+      const cur = inSet.get(ch.target);
+      if (!cur || held.size > cur.size) inSet.set(ch.target, held);
+    }
+  }
+  return { ...best, cyclic };
 }
 
 export function explore(book) {
