@@ -22,6 +22,33 @@ You lie there for one more minute doing the thing you've done every first-Monday
 
 It's a different shape this year.
 
+* [Continue](s14-sunday)
+
+:: s14-sunday
+The night before, Sunday, your father rang.
+
+He rings on Sundays now. That's new. For forty years the phone in Kassel was something your mother answered, and then for six years after her it was something nobody answered, and now it lives on the arm of his chair and he rings you at seven every Sunday evening, after the news and before *Tatort*, and asks for Mila first.
+
+"The letter came," he told Mila, on speaker, on the kitchen table, between the salt and the Advent wreath with four burnt-down candles that nobody has had the heart to throw away. "From the *Pflegekasse*. Pflegegrad two."
+
+"Is two good?" asked Mila.
+
+"Two is—" He stopped. You heard him think about it. "Two is what's true," he said. "The woman wrote everything down. Frau Brandau told her about my knees. And the socks. And that I fell in the bathroom in November and didn't tell anybody." A pause. "I'd have told her it was all fine. Frau Brandau didn't let me."
+
+"Frau Brandau is your Sanne," said Mila, who had been listening to more than anyone realised.
+
+There was a silence from Kassel. Then a sound you hadn't heard since before the fall: your father laughing, properly, from the chest, until he had to stop and cough.
+
+"*Ja*," he said. "*Genau.* Frau Brandau is my Sanne."
+
+Three hundred and forty-seven euros a month, and a woman from a care service on Wilhelmshöher Allee who comes on Tuesdays and Fridays to help him shower, whom he has decided to like because she's from Eisenach and supports the wrong football club and he can argue with her. On the first Friday she was there, he told you, she found the old IG Metall badge from 1993 in the bathroom cabinet, where it's lived for thirty years for reasons nobody can explain, and asked him what it was. He told her. The whole story. Klaus Hartmann, the ten per cent, Marco in the paint shop.
+
+"She listened," he said. "All of it. She was late for her next one." He sounded astonished. "Somebody should have told me years ago. That you just tell people. And they listen."
+
+Before he hung up, he said to you, off speaker, in the voice he used to use at the factory gate: "*Morgen geht's wieder los, Junge.*" Tomorrow it starts again, son. "*Pass auf dich auf.*" Look after yourself.
+
+He's never said that before. Not once in forty-one years. You stood in the kitchen with the phone against your ear for a while after he'd gone, listening to nothing.
+
 * [Continue](s14-pack) if VOLUNTEER
 * [Continue](s14-a) unless VOLUNTEER
 
@@ -36,7 +63,7 @@ The kitchen is too small for three people and always has been. Sanne makes coffe
 
 "It's not my first day. It's my nine-hundredth day."
 
-"It's your first day back," says Sanne, who has been deputy head for a week and has the face of a woman who has already been shouted at by two parents and a Senate official since the second of January. She puts on the green coat. "Don't let them give you anything new."
+"It's your first day back," says Sanne, who has been deputy head on paper for a week, and in practice since the summer, and has the face of a woman who has already been shouted at by two parents and a Senate official since the second of January. She puts on the green coat. "Don't let them give you anything new."
 
 "I won't."
 
@@ -51,6 +78,41 @@ You take Mila to school. She holds your hand across Hermannstraße, where the dr
 Then you stand on the pavement with your helmet in your hand and the drizzle in your face, and you have a decision to make that you make every morning between November and March.
 
 You take the bike. It's only drizzle. The brake is silent.
+
+* [Continue](s14-dorota)
+
+:: s14-dorota
+Except that halfway down Hermannstraße, at the U-Bahn, you stop.
+
+You haven't been inside since the summer. You've ridden past it every working day: *Bäckerei Yıldız*, the long glass counter, the coffee machine almost as big as the Marzocco, the steamed-up window. Every morning you've thought *tomorrow*, and every morning there's been a standup, a page, a negotiation, a list.
+
+Today you lock the bike to the railing and go in.
+
+It's warm and smells of sesame and yeast. There's a queue: a bus driver in uniform, two schoolgirls sharing one Simit, a man in a suit who's on the phone and pointing. Behind the counter, in a white apron with the bakery's name on it and her red glasses on their beaded chain, is Dorota.
+
+She sees you when you're third in the queue. She doesn't say anything. She serves the bus driver and the schoolgirls and the man in the suit, who doesn't look at her once, and then it's you.
+
+"*Herr Fahrrad*," she says.
+
+"*Guten Morgen*, Dorota."
+
+She looks at you over the red glasses. Then she looks past you, through the steamed-up window, at the Hercules on the railing. "*Still*," she says. Quiet. "*Endlich.*" At last.
+
+You order a coffee and a Franzbrötchen. She gives you two Franzbrötchen and charges you for one and when you point this out she looks at you as if you've said something unbelievably stupid, which in a way you have.
+
+"*Montag*," she says, wrapping them. "*Erster Montag. Bei Kontor.*" First Monday back. She hands you the bag. "*Wie viele?*" How many?
+
+You know what she means. "Eleven. In Money Movement. There were fifteen."
+
+Dorota nods slowly, the way she nodded behind the till for six years when people told her things over the tray rail that they didn't tell anyone else upstairs. "*Elf*," she says. "*Und die Namen?*" And the names?
+
+"On the wall. By the Smart Fridge. Nobody's taken it down."
+
+"*Gut*," says Dorota. "*Lassen Sie es hängen.*" Leave it up. And then, because there's a queue behind you, a woman with a pushchair and an old man with a newspaper, she says "*Nächster!*" and you're done.
+
+At the door you turn round. She's serving the old man, who's asking for something you can't hear. She's listening to him the way she listened to everybody, head slightly on one side, as if every order mattered.
+
+You ride on to work with the Franzbrötchen in the basket, and the brake is silent the whole way along the canal, and you find you don't mind the silence any more.
 
 * [Continue](s14-council) if CANDIDATE
 * [Continue](s14-d) unless CANDIDATE
@@ -84,14 +146,14 @@ Thursdays. Even now. Even from the other side of the door.
 :: s14-package-koln
 On the first of February you'll take the 06:51 ICE to Köln, across the flat brown north, Hannover, Bielefeld, Tobi's cows, and over the Rhine on the Hohenzollern bridge with the cathedral standing at the end of it, and a man of sixty at a security desk in Deutz will write your name in a book by hand. Two days a week. Head of Payments Engineering. A committee that has been evaluating AI since 2024 and would now like, please, somebody who's been through it.
 
-But that's February. This is January. Between the end of the garden leave and the first of February there are three weeks. A year's money in the bank. A Pflegegrad assessment in Kassel on the fourteenth, for which you'll take the train and sit at your father's kitchen table while a woman from the Medizinischer Dienst asks him whether he can wash himself, and he'll say "*Natürlich*", and lie.
+But that's February. This is January. Between the end of the garden leave and the first of February there are three weeks. A year's money in the bank. A train to Kassel on the fourteenth, to sit at your father's kitchen table on a Thursday and meet the woman from Eisenach who helps him shower, and argue with her about football, because he's asked you to; he says it'll be good for her.
 
 * [Continue](s14-package-end)
 
 :: s14-package-home
 You don't have a job to go to. You didn't look. You'll look in February. Maybe March. Sanne says take the spring. Sanne says, *you've given seven years to a reconciler and a year to everyone else; give three months to Mila*. You have a year's money and no Sperrzeit, because Dr. Kessler wrote the sentence, and Sanne's paid deputy-head salary from January, and the rent's the rent.
 
-On the fourteenth there's a Pflegegrad assessment in Kassel, for which you'll take the train and sit at your father's kitchen table while a woman from the Medizinischer Dienst asks him whether he can wash himself, and he'll say "*Natürlich*", and lie.
+On the fourteenth you'll take the train to Kassel and sit at your father's kitchen table on a Thursday afternoon, with nowhere you have to be, and let him tell you the 1993 story again, the whole thing, and not look at your phone once.
 
 * [Continue](s14-package-end)
 

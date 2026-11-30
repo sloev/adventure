@@ -50,3 +50,5 @@ The book's credibility depends on its technical and legal detail. This is what i
 | 26 | **Transfergesellschaft** (beE) for up to 12 months with Transferkurzarbeitergeld; we say 6 months at 80 % net. | ch12 | Medium | Typical top-up levels. |
 | 27 | **Ringtausch** clauses in Interessenausgleich / Freiwilligenprogramm. | ch11–12 | Medium | How common, and whether "must offer" is enforceable as written. |
 | 28 | **Krankschreibung** (AU) never states the diagnosis to the employer. | ch14 | High | — |
+| 29 | **Pflegegrad 2** → Pflegegeld **€347/month** (2025 rates; we assume unchanged in January of the book's next year); a care service visits twice a week. | ch14 | Medium | Rates for 2026/27; whether combination benefits (Pflegegeld + Pflegesachleistung) would apply. |
+| 30 | A Senat **Zumessung** (staff-hour allocation) for Berlin primary schools revised mid-year; schools can submit a corrected pupil count. | ch12 | Low-medium | Whether the mid-year correction and its deadline are plausible as written. |
