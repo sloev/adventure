@@ -57,7 +57,7 @@ You push the last letter across the table to her. She reads it. She reads it the
 "Oh, Inger," she says. "Oh, girls."
 
 * [Continue](c9-birthe) if BIRTHE
-* [Continue](c9-hub) unless BIRTHE
+* [Continue](c9-villa) unless BIRTHE
 
 :: c9-birthe
 That evening, because she's the only person you know who has read more church books than you have, you write to Birthe. Not in the group. In a private message, the first you've ever sent her. You don't tell her much: a grandmother, the Mødrehjem in Aarhus in 1942, an adoption, a caseworker who threatened Sprogø. Is there anything a person can find, now, about girls like that?
@@ -75,6 +75,49 @@ det du kan gøre er at skrive hendes navn ned et sted hvor det bliver læst. …
 *Hi Søren. Yes. My aunt's sister was on Sprogø from 1938 to 1941. It was never talked about. I found it myself, in the 1990s, reading church books like you. Mødrehjælpen's case files from the war are mostly in Rigsarkivet and closed for 100 years, because they concern children and health. Sprogø's patient records are closed too. But there are books, good books, and there's an exhibition about the women's home out there. And there are people who talked to the old women while they were alive. What you can do is write her name down somewhere it will be read. That's what we genealogists can do. We can't make it right. But we can write the names.*
 
 You read it twice. Then you write *tak, Birthe*, and nothing else, because there isn't anything else.
+
+* [Continue](c9-villa)
+
+:: c9-villa
+On the second Sunday of August, before you've decided anything else, Ida asks you to drive her into town to look at a house.
+
+She's found it. Of course she has. In the last week of the holidays she went to the city archive, *Aarhus Stadsarkiv*, on the top floor of Dokk1, the big library by the harbour, with her student card and a list of questions for her SRP, and asked the archivist about mothers' homes in Aarhus during the war, and the archivist found her an address book from 1942 and a photograph from 1938 of a big brick villa on a quiet road near the Botanical Garden, with a sign on the gate: *Mødrehjemmet*. The address is still there. The villa is still there.
+
+You drive in on Sunday afternoon, the two of you, and park on the street under the lime trees, and walk the last hundred metres.
+
+It's an ordinary Aarhus villa from about 1910. Three storeys, red brick, a steep tiled roof with dormers, white window frames, a front garden with an old copper beech. A bicycle rack with eleven bicycles in it. A row of doorbells by the front door with handwritten names on bits of tape: *Mikkel & Sofie. Ahmed. Line, Johanne, Clara.* It's student housing now, divided into flats and rooms. Someone on the first floor has a Pride flag in the window. Someone on the top floor is playing music with the window open.
+
+Ida stands on the pavement and holds up the 1938 photograph on her phone, and you both look from the phone to the house and back. The same copper beech, smaller. The same front door. The gate's different, and the sign's gone.
+
+*Mødrehjemmet.* Where a girl of eighteen from Struer came in the winter of 1942 with a small suitcase and was given a bed in a room with three other girls, and a Mrs Kragh in an office downstairs who talked about Sprogø the way you'd talk about the weather. Where Edith from Randers had her daughter in February and Inger had her son on the seventeenth of March. Where they were allowed to hold them for some weeks, Edith's letters say, and then not.
+
+"Which window do you think it was?" says Ida.
+
+"I don't know."
+
+"I want to think it's that one." She points: second floor, on the corner, looking out over the garden and the copper beech. A girl's window. The curtains are open and there's a plant on the sill. "Because of the tree. She'd have looked at the tree."
+
+You don't say anything. You stand on the pavement on a Sunday in August with your daughter, and look at a student house, and think about a girl looking out of a window at a copper beech in March 1942 with a four-week-old baby on her lap, knowing.
+
+A young woman comes out of the front door with a bicycle helmet and a tote bag and looks at the two of you standing on the pavement staring at her house.
+
+"Hi? Are you looking for someone?"
+
+"No," says Ida. "Sorry. My great-grandmother lived here. In 1942. When it was a home for unmarried mothers."
+
+The young woman stops. She looks at the house, over her shoulder, as if she'd never seen it before.
+
+"I didn't know that," she says. "Nobody told us that." She's quiet for a moment. "That's my room. Second floor. The corner."
+
+Ida makes a small sound.
+
+"Do you want to — I mean — " The young woman holds the door open uncertainly. "It's a mess. But you could look out of the window. If you want."
+
+You look at Ida. Ida looks at you.
+
+You don't go in. Ida thanks her, very politely, and says no, it's all right, it's enough to know, and the young woman nods, and says, "I'll think about her. When I look at the tree," and wheels her bicycle off down the street under the lime trees.
+
+On the drive home Ida says, "I'm going to put that in. In the SRP. The tree. And her." She looks out of the window. "*I'll think about her when I look at the tree.* That's what archives are for, isn't it. So someone thinks about them."
 
 * [Continue](c9-hub)
 

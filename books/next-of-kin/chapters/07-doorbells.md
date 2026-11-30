@@ -485,7 +485,7 @@ You drive home on Wednesday, the three of you, in the morning, with a cool box f
 Nobody talks much. Ida sleeps. At the Vilsund bridge, Mette, driving, says, "That was a good one," and you say "Yes," and you both look at the fjord going by under the bridge, wide and grey and wrinkled by the wind, and neither of you adds anything, which in Thy is how you say a thing has been agreed.
 
 * [Continue](c7-late) if LATE2
-* [Continue](c7-keys) unless LATE2
+* [Continue](c7-ida-karen) unless LATE2
 
 :: c7-late
 That night, in Viby, after Ida has gone to bed, Mette sits on the edge of the bed with her back to you, taking off her earrings, and says, without turning round:
@@ -503,6 +503,43 @@ You don't answer. You weren't there.
 She turns off her lamp.
 
 You lie in the dark. On the wall upstairs, in the office, there are eight new photographed pages from a memoir about a man who built a causeway to an island with his own hands, so his cows could get home. You think about him a lot, that night. About what it costs to build a road to a place, and who carries the stones.
+
+* [Continue](c7-ida-karen)
+
+:: c7-ida-karen
+On the Saturday after Thy, Ida asks if she can come with you to Fjordglimt.
+
+"For my project," she says, at breakfast, not looking at you. "I want to ask Farmor about Vigsø. The sand and the church and everything. Before — " She stops. "While she can."
+
+So you drive to Struer together, the two of you, on the twenty-seventh of June, in the morning, because mornings are better, with a recorder app on Ida's phone and a list of questions in her careful handwriting on a sheet of A4, and the piece of amber in her pocket, if she found one, or Inga Bertelsen's photographed sugar-bag map on her phone, if you knocked, or just the questions.
+
+Karen is in the garden under the birch tree, in her sunhat, and she knows Ida at once. Not by name. By something else. She holds out both hands, and Ida takes them and kneels by the wheelchair on the grass, and Karen looks into her face for a long time and says, "You've got the nose. Poor thing. The Overgaard nose." And Ida laughs, the high delighted laugh she had at six, and says, "*Everyone* says that, Farmor," and Karen says, "Because it's *true*."
+
+Ida asks her questions. She's good at it. Better than you; she doesn't push. She asks one question and then waits, the way a good teacher waits, and lets the silence go on until something comes into it.
+
+*What was your house like, at Vigsø?* — Small. Cold. A stove you fed with dried seaweed and driftwood. A dog called Tasse. Sand in everything, in the bread, in the beds.
+
+*What did your father do?* — Fished. In a boat from the beach, pulled up on rollers. My mother waited on the beach in bad weather with the other wives. You could see the boats a long way off, and count them coming in.
+
+*Did you go to church?* — Every Sunday. Hansted. I sang. The sand came in under the porch door and my mother swept it every Saturday. (You've heard this three times. Ida hasn't. She writes it down as if it were the first time anyone had ever said it, and to her it is.)
+
+*Do you remember the Americans? Harold? Dorothy?* — Harold sent a ham. A whole ham, in a tin. Dorothy wrote to me in English. I couldn't read it. My teacher read it to me. She sent a picture in a cap and gown. She was going to come.
+
+*Do you remember your grandfather? Christen?* — He had an anchor on his arm. Here. Blue. He let me trace it with my finger. He smelled of tar and tobacco.
+
+And then Karen stops answering questions and starts telling things, the way she does on good mornings, the way water finds its own way down a slope, and Ida turns the recorder up and says nothing at all for forty minutes. About the winter of 1962, when the sea froze along the beach and they walked out on it. About the day the German bunkers were blown up, after the war, and every window in Vigsø broke. About a boy at the dance in Hurup who stood by the wall with his hands in his pockets, and wouldn't ask her, and wouldn't ask her, and then asked her, and could dance.
+
+At the end she's tired. She looks at Ida and the light goes a little, the way it does, and she says, "Who are you, dear?", very kindly.
+
+"I'm Ida," says Ida. "I'm Søren's daughter."
+
+"Søren," says Karen, and smiles, and finds you, standing by the birch tree. "Søren's here." And then, to Ida, confidentially, leaning forward: "He's a surveyor. He measures things." She pats Ida's hand. "Somebody has to."
+
+On the drive home Ida doesn't say anything until Viborg. Then, looking out of the window at the cathedral on its hill, she says: "I'm going to transcribe all of it. Every word. Even the bits that don't make sense." She swallows. "*Especially* the bits that don't make sense."
+
+"That's what the archive's for," you say. "Somebody told me. Not to decide. To keep."
+
+Ida nods, and holds her phone in her lap the whole way home, with both hands, the way Karen holds her handbag.
 
 * [Continue](c7-keys)
 

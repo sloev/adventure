@@ -284,7 +284,7 @@ She stops laughing. She looks at you. She looks at the phone, still in her hand.
 
 "Not on the phone," she says. "Not like this. In June. When we go up for Sankt Hans." She puts the phone face down on the table. "Let him have his letter from Copenhagen first. He's so pleased. He said *maybe there's enough for a new boat engine*." She laughs again, wetly. "He hasn't got a boat."
 
-* [Continue](c6-hub)
+* [Continue](c6-plat)
 
 :: c6-holger-paper
 "Ane Marie," you say again. "Wait."
@@ -310,6 +310,37 @@ Neither of you says anything for a long moment.
 "It's not inbreeding. It's third cousins. It's nothing."
 
 "I know it's nothing. I'm a nurse. Half the royal families of Europe are worse." She wipes her eyes. "Don't tell Far. Not on the phone. In June, when we go up for Sankt Hans. Let him have his letter first. He's so pleased. He said *maybe there's enough for a new boat engine*." She starts laughing again. "He hasn't got a *boat*."
+
+* [Continue](c6-plat)
+
+:: c6-plat
+That night, after Mette has gone to bed laughing and then not laughing, you go up to the office and look at Iowa the only way you really know how to look at anything: from above, with a scale bar.
+
+You've never been to America. You've never been further west than Ireland, on a stag weekend in 1999 that nobody discusses. But you know what land looks like on a map, and Iowa, it turns out, is the most surveyed land on earth.
+
+You find it in an hour. The United States did to the whole Midwest in the nineteenth century what the Danish surveyors did to Holstebro Landsogn, only bigger and simpler and with no regard whatever for what was there before: they laid a grid over it. Townships six miles square. Each township thirty-six sections, each section one mile square, 640 acres, numbered in a snake from the north-east corner. Roads along the section lines, every mile, north-south and east-west, so that from the air the whole state is graph paper. You find Clay Township, Shelby County, on the state's digital map. You find the section north of Elk Horn. You find, in a scanned county atlas from 1918 in the University of Iowa's digital library, a plat map, hand-lettered, with every farm and its owner's name.
+
+```doc Plat map, Clay Township, Shelby County, Iowa, 1918 (detail; county atlas, scanned)
+A square-mile section divided into quarter-sections of 160 acres. In the south-west quarter, lettered along the boundary: "J. P. OVERGAARD 160". A small black square for the farmhouse near the road on the south line, a smaller one for a barn. The neighbouring quarter to the east: "N. C. NIELSEN 80" and "C. JENSEN 80". Danish names in every quarter-section for miles.
+```
+
+*J. P. Overgaard, 160.* Jens Peter. A quarter-section. A hundred and sixty acres of the flattest, blackest, deepest topsoil in the world, in 1918, owned by a fisherman's son from a beach in Thy where the sand ate the farms.
+
+And east of him, *N. C. Nielsen, 80*. Nielsen's land. *Now that we bought Nielsen's land.* Harold, 1962. Eighty acres. 160 and 80: 240.
+
+You open the aerial photograph, today's, and lay it over the 1918 plat in your head, the way you'd do it at work with the slider. The section lines are roads now, gravel, dead straight, a mile apart. The quarter-section is one enormous field, green in this photograph, with the precise parallel stripes of a modern planter. The farmhouse is still there, on the south line by the road, a white rectangle with a dark roof, and a red barn, and a silver grain bin, and a windbreak of dark trees on the north and west, planted in rows. The white farmhouse in Harold's photograph. The porch where Dorothy sat on the steps with her hand up against the sun.
+
+You measure it, because you can't not. The tool on the screen draws a polygon. *96.9 hectares.* 239.5 acres. Near enough.
+
+You sit back.
+
+Two hundred and forty acres. The sand took the Overgaards' farm at Vigsø in 1793, and they moved a kilometre inland to a cottage with four acres, and the sea took that too; and a hundred and ten years later a twenty-one-year-old fisherman got on the *Oscar II* with a trunk that said *Amerika* on the lid, and walked onto the deepest soil in the world, and never left it, and it stayed in the family for a hundred and twenty-three years, until a retired English teacher who had always meant to see the sea died in February without a will.
+
+And now, because of a law about great-grandparents, a piece of it is going to come back, as money, to a woman in a paper crown in a nursing home in Struer who can't remember what year it is, and to Holger, who has no boat.
+
+You print the plat map and the aerial photograph, side by side, same scale, and pin them on the wall next to the two maps of Kjærhuset. Four maps now: a marsh in 1844 and a maize field in 2026; a quarter-section in 1918 and the same field from a satellite.
+
+The house by the marsh, and the farm on the prairie. Both of them yours, in their way. Neither of them, really, yours at all.
 
 * [Continue](c6-hub)
 

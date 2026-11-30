@@ -189,7 +189,7 @@ You laugh until it isn't laughing.
 
 Then you wipe your face, and the windscreen, with the same sleeve, and drive home.
 
-* [Continue](c4-birthday)
+* [Continue](c4-groups)
 
 :: c4-untested
 Your own box is still on the shelf in the hall cupboard, above the coats, in its cellophane.
@@ -199,6 +199,47 @@ You look at it every morning. You take your coat from the hook below it. You don
 There are explanations. You've made a list of them, in the notebook, on the page after the Overgaards, in block capitals, as if you were writing a report for a client: *1. BENTS BARNEBØRN HAR IKKE TESTET / ER PÅ ANDET SITE. 2. ADOPTION I KJÆR-SLÆGTEN, UKENDT. 3. FEJL I LABORATORIET. 4. CAMILLA, MORTEN, PIA: OVERGAARD-SIDEN VIA UKENDT GREN.* You know which of them are true and which aren't, or you would if you looked, and so you don't look. You write *5.* and nothing after it.
 
 Ida doesn't ask you to test again. That's how you know she's worked something out. On Wednesday, at dinner, she talks about handball and her history project and the windmill in Elk Horn, and she doesn't look at the hall cupboard once, very carefully, the whole meal.
+
+* [Continue](c4-groups)
+
+:: c4-groups
+That night, and most nights that week, you read the groups.
+
+You've been in them since February, the Danish DNA groups on Facebook, the way you've been in the residents' association group for your road: present, silent, scrolling. *DNA-slægt Danmark*, eleven thousand members. Another one, smaller, private, which you were let into after answering three questions about why you wanted to join, called *Uventet forældreskab*: unexpected parentage. Four hundred and twelve members. You answered the questions on the Tuesday after the end of the bed. You didn't tell Mette. You didn't tell yourself, really; you told yourself you were reading up, the way you'd read up before a hearing.
+
+The big group is mostly cheerful. People post their ethnicity results and argue about whether being 4% Finnish means anything. People post a match and ask *how is this person related to me?* and twelve strangers answer within an hour with diagrams. Someone in Esbjerg has found a cousin in Utah. Someone in Næstved is a Viking, apparently. There are rules, and a woman called Lotte who enforces them.
+
+The small group is different.
+
+There, people post at two in the morning. They post screenshots of their lists with the names blacked out, and under them: *I don't understand. My dad's side isn't there.* *My half-sister isn't my half-sister. She's my cousin. What does that mean?* *My mother is 78 and in hospital and I don't know if I should ask her.* *I found out yesterday. I'm 51. I don't know who I am.* And under each one, within minutes, at any hour, the answers. Not diagrams. Not cheerfulness. Other people, writing: *I'm so sorry. You're not alone. Breathe. Here's what I did. Here's what I wish I'd done. Your dad is still your dad. Take your time. Don't do anything tonight.*
+
+You read it all. Every post back to 2019, over three nights, in bed, with the phone dimmed so as not to wake Mette, or at the kitchen table, or in the car in the car park at work at lunch. You read the man in Kolding who found out his father was the neighbour, and his mother told him *your father never knew, and you'll never tell him*. You read the woman in Aalborg who had been told she was adopted from Korea and wasn't; her parents had used a donor and invented the adoption because it was easier to explain her dark hair. You read the man whose father died the day before the results came, and who wrote *I'm glad. I'm glad he didn't have to see it. Is that terrible?* and forty people wrote *no*.
+
+And you read, four times, a post from 2023, from a woman in Holstebro, which has 211 comments and is pinned at the top of the group:
+
+```doc Facebook · Uventet forældreskab · pinned post · 2023
+Til alle jer der er født i Holstebro, Struer, Lemvig, Vinderup eller omegn mellem ca. 1968 og 1991, og som har fået et resultat I ikke forstår:
+
+Hvis jeres forældre gik til en læge i Holstebro for at få hjælp til at få børn, og hvis I på jeres liste har flere "halvsøskende" I ikke kender fra det område, så skriv til mig. Privat.
+
+I er ikke alene. Vi er mange.
+```
+
+*To all of you who were born in Holstebro, Struer, Lemvig, Vinderup or nearby between about 1968 and 1991, and who have had a result you don't understand: If your parents went to a doctor in Holstebro for help to have children, and if you have several "half-siblings" on your list you don't know from that area, write to me. Privately. You're not alone. We are many.*
+
+It's from a profile with a small round photograph of a woman with short fair hair and reading glasses pushed up on her head. You know the photograph. You've opened her profile on MyHeritage most nights since the end of February.
+
+You don't write to her. Not from here. You put the phone face down on the duvet in the dark.
+
+Beside you, Mette, who you thought was asleep, says, without opening her eyes: "Is it the group again?"
+
+"How did you know?"
+
+"You breathe differently when you read it." She finds your hand under the duvet. "Is it helping?"
+
+You think about it. "Yes," you say. "I think so. It's like — it's like reading the minutes of a meeting I didn't know I was in."
+
+"Good," says Mette, and holds on to your hand, and is asleep again in two minutes, the way nurses can be; and you lie there with the phone face down on the duvet, glowing faintly through the cover, and think about the pinned post, and the words *We are many*, until you fall asleep too.
 
 * [Continue](c4-birthday)
 

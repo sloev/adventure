@@ -226,7 +226,7 @@ You read it three times and take out *with kind regards* and put it back. You do
 
 @set LINDA
 
-* [Continue](c3-bent)
+* [Continue](c3-struer)
 
 :: c3-nolinda
 You save the newsletter PDF in the folder you've made, *OVERGAARD / USA*, and write the museum's email address in the notebook, and don't write.
@@ -234,6 +234,65 @@ You save the newsletter PDF in the folder you've made, *OVERGAARD / USA*, and wr
 What would you say? *Dear Miss Overgaard, you don't know me, I'm the son of your second cousin, whose father got a letter from your father in 1962, and I've been reading church books for three weeks and I found your yearbook photo.* You can hear how it sounds. You can hear Lene's voice: *Søren. She's eighty-five.*
 
 There's time. There's always time, you think, and catch yourself thinking it, and think about Poul and the dentist's appointment on the answering machine, and close the laptop anyway.
+
+* [Continue](c3-struer)
+
+:: c3-struer
+On Saturday the seventh, you and Lene clear the bedroom in Struer.
+
+It's the last room. The kitchen, the living room, the hall, the bathroom were done in January; the shed you left. The bedroom you've both been not doing, the way you don't do a tooth that hurts. Lene drives up from Odense and you drive across from Aarhus and you meet at ten in the cold house, with the heating on two, with coffee in a Thermos and a roll of black bin bags and Lene's three colours of stickers.
+
+Karen's side of the wardrobe first. Her red winter coat, the one you saw the sleeve of in January. Her dresses, a row of them, from the seventies to the 2010s, which is to say from the length of a mini to the length of a nightgown. A box of hats. Shoes in pairs with paper stuffed in the toes. A drawer of scarves that smells, faintly, unbearably, of her: of 4711, which she inherited from Inger along with the habit of dabbing it behind her ears before church.
+
+Lene does it fast and well, with her jaw set. Green for the plejehjem, things Karen might still wear: the cardigans, the soft trousers. Yellow for the Red Cross. Red for nothing; Lene won't put a red sticker on anything of her mother's. *We'll take what's left to the Red Cross in Holstebro. They can decide. I'm not throwing Mor in a container.*
+
+You do Poul's side, and the shelf.
+
+The suit is gone; it went with him, folded in the coffin, in January. What's left is a row of work shirts, ironed, on hangers, in blue and grey check; three pairs of trousers; two jumpers; a B&O fleece from a retirement do in 2011. You fold them into a bag for the Red Cross, and you don't think about it, and you think about it the whole time.
+
+Then the shelf: the binders. *HUS. BIL. PENSION / FORSIKRING.* The blue plastic folder. In January you took them down and looked inside, quickly, for the life insurance and the deeds, and put them in a box for the estate. Now the estate lawyer has what he needs, and Lene says *you take the binders, you like papers*, so you sit on the edge of the stripped bed with *PENSION / FORSIKRING* on your knees and go through it properly, page by page, the way you go through a client's file.
+
+It's Poul's whole working life in pension statements. B&O, 1963 to 2001, the annual statement from the union fund, one a year, every year, in order, hole-punched, with the figure at the bottom underlined in pencil each time, the same thin line, as if he were checking it was still there. Then the state pension letters. Then insurance: the house, the car, the contents, a life policy with Karen as beneficiary that lapsed in 2015.
+
+And at the back, behind the last plastic pocket, flat against the cardboard of the binder, an envelope.
+
+Not a pension statement. A brown window envelope, old, from the seventies, the gum gone yellow. Inside it, folded together, four invoices on thin printed paper with a letterhead, and a small appointment card.
+
+```doc Invoices and appointment card, found in Poul's PENSION / FORSIKRING binder
+SPECIALLÆGE ERIK LUND-MADSEN · Kvindesygdomme og fødselshjælp
+Nørregade 31, 1. sal · 7500 Holstebro · Tlf. (07) 42 12 33
+
+Hr. og fru Kjær, Struer
+Konsultation og behandling                 kr. 150,00
+Betalt kontant   15/3 1976   E.L.-M.
+[three more, May, June and July 1976, the same]
+
+Appointment card, handwritten in blue: "Fru Kjær — torsdag d. 8/7 kl. 16.30"
+```
+
+*Specialist Erik Lund-Madsen. Women's diseases and obstetrics. Consultation and treatment, 150 kroner. Paid cash.*
+
+Four times, from March to July 1976. Mr and Mrs Kjær.
+
+You do the sum without wanting to. July 1976. Nine months.
+
+"What's that?" says Lene, from the wardrobe. She has a hat in each hand.
+
+"Doctor's bills. From 1976. A gynaecologist in Holstebro."
+
+Lene comes over and looks, holding the hats. She reads the letterhead. Her face doesn't change.
+
+"Mor had trouble," she says. "Before you. She told me once, when Freja was born. They tried for years. She went to someone in Holstebro." She shrugs, a small, practical shrug, and goes back to the wardrobe. "That's why there's five years between them getting married and you. And then it worked, and then it worked again with me. Women's stuff." She puts the hats in a box. "Why did Far keep the bills, though? Fifty years. That's so *Far*."
+
+You don't answer. You look at the four slips of thin paper and the appointment card in your mother's handwriting, if it's her handwriting, *torsdag d. 8/7 kl. 16.30*, and the cash, paid on the spot, four times, by a toolmaker on a toolmaker's wage, for a treatment that didn't exist on any insurance form.
+
+He kept them. Behind the last pocket in the pension binder, where nobody would look, where he would always know they were. Like the box in the kitchen drawer. Filed.
+
+You put the envelope in your inside pocket. Not in the estate box. In your pocket.
+
+On the drive home across Jutland in the dark, with the binders on the back seat, you say the name out loud once, to the windscreen, to hear what it sounds like. *Lund-Madsen.* It sounds like nothing. Like a man in a waiting room. Like any of a hundred names on a hundred brass plates in a hundred Danish towns.
+
+You don't know yet why it's in your pocket and not in the box. You know it is.
 
 * [Continue](c3-bent)
 
