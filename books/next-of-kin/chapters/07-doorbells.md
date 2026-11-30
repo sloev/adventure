@@ -583,8 +583,3 @@ At the bottom of the box, flat, by itself, in a plain white envelope with a Dani
 You know whose it is before you turn it over. On the back, the sender: *H.-J. Nielsen, Sønderborg.*
 
 * [Continue](c8-open)
-
-:: c8-open
-*Chapter 8, “Half”, July, is still being written.*
-
-@tbc
