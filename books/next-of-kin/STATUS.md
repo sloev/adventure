@@ -1,5 +1,5 @@
 # Next of Kin: status
 
-Chapters 1–6 of 14 written (~2.9 h on an average read-through so far, of ~14 h). One early ending (*The Lid*, ch6).
+Chapters 1–7 of 14 written (~3.3 h on an average read-through so far, of ~14 h; ~67,000 words written). One early ending (*The Lid*, ch6).
 
-**Running short.** From chapter 6 the book uses evening hubs (pick one thread), which make each read-through shorter than the words written. To land near 14 h the remaining chapters need to be substantially longer per path (~90 min), or chapters 1–6 need an expansion pass. Plan in [`bible.md`](bible.md); hand-off notes in [`notes/`](notes/).
+**Running short.** Hubs (pick one thread per stretch of evenings) make each read-through much shorter than the words written. Chapter 7 tried fixed days with choices inside them, which reads longer. To land near 14 h, chapters 8–14 need ~90–100 min per path, or the early chapters need an expansion pass. Plan in [`bible.md`](bible.md); hand-off notes in [`notes/`](notes/).
