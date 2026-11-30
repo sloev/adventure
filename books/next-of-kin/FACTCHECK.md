@@ -70,6 +70,14 @@ What the plan and the book claim, how sure the authors are, and what a specialis
 | 72 | Kristi Himmelfart 2026: Thursday 14 May; the Friday after is a common bridge day. | Ch6 | High | — |
 | 73 | Iowa farmland at ~$11,000/acre in 2026 (240 acres ≈ $2.7M). | Ch6 | Medium | 2025–26 Shelby County values. |
 
+| 74 | *Industriferie*: many Danish workplaces close for three weeks in July (2026: weeks 28–30). | Ch8 | Medium-high | — |
+| 75 | Mediestream (Royal Danish Library) gives access to scanned Danish newspapers; recent decades viewable on library computers. | Ch8 | Medium | Access rules for a 2014 regional paper. |
+| 76 | Krak's / local phone books list specialists by category ("Speciallæger i kvindesygdomme") with addresses. | Ch8 | Medium | — |
+| 77 | Hypertrophic cardiomyopathy is autosomal dominant (50% risk to children), often mild, detected by echocardiogram; relatives are offered screening. | Ch8 (hint), Ch10+ | High | Danish screening practice for relatives. |
+| 78 | Certified copies of church-book entries from Rigsarkivet for foreign use; state-authorised translators; apostille from the Ministry of Foreign Affairs' legalisation office. | Ch8 | Medium | Service names and turnaround in 2026. |
+| 79 | Hjejlen, the 1861 paddle steamer, sails on the Silkeborg lakes from a jetty near Papirfabrikken. | Ch8 | High | Jetty location. |
+| 80 | Roskilde Festival is in early July (2026: c. 27 June – 4 July); "eight days" includes the warm-up days. | Ch8 | Medium | 2026 dates — adjust Ida's trip if needed. |
+
 ## History
 
 | # | Claim | Where | Confidence | Please verify |
