@@ -46,6 +46,9 @@ Status: **planned** = reserved, not yet in any chapter; **live** = used in a mer
 | `SIBLINGS` | live | Joined the half-sibling group chat | Ending *The Half-Brother* |
 | `HANSJORGEN` | planned | Contacted Hans-Jørgen Nielsen | Ch11, Ch13 |
 | `BENTINGER` | live | Told Bent his mother had another son (can be set as early as ch2, when Søren reads the Mødrehjælpen letter) | Ch9: Bent's DNA and Hans-Jørgen; Ch11 |
+| `HEART` | planned | Booked a heart check after Camilla's warning (ch9) | Ch10: echocardiogram finds mild HCM; Ida and Magnus offered screening |
+| `HJTRUTH` | planned | Told Hans-Jørgen in Sønderborg that Søren is not Inger's blood (not Poul's son) | Ch11/13: Hans-Jørgen's letters to Søren; Ch14 variant |
+| `VINDERUP` | planned | Went to the half-siblings' summer meeting in Vinderup (ch9) | Ch12 (press decision), ending *The Half-Brother* |
 | `IOWA` | planned | Flew to Iowa | Ch10–Ch14 |
 | `LATE3` | planned | Put research ahead of family (Ch10) | Ending *The Long Evening* |
 | `PUBLISHED` | planned | Published the full tree | Ending *The Archivist* |

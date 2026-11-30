@@ -569,8 +569,3 @@ You put the phone down on the kitchen table and look out at the rain, and at the
 August is coming. In Vinderup, in a village hall, twenty-three people with the same chin will eat sausages and drink beer. In Sønderborg an old man has an address, and you have it too, on the back of an envelope from 2009.
 
 * [Continue](c9-open)
-
-:: c9-open
-*Chapter 9, “Sønderborg”, August, is still being written.*
-
-@tbc
