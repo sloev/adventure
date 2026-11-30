@@ -758,6 +758,8 @@ You tell her about the timber yard and the camp and the letter from Ane Kirstine
 * [Continue](c5-end)
 
 :: c5-end
+@clear APPLIED
+
 The rest of April does what April does: rains, and stops, and rains. The beech hedge outside the Netto on Viby Torv comes into leaf all at once, overnight, in that unreal green. Mette comes home from her third week as ward sister, and her fourth, tired in a new way, a headache way rather than a backache way, and sits at the kitchen table in the evenings with a laptop full of rotas and swears at it softly in Thy dialect. Ida has a cold. Magnus and Asta send a photograph from Bornholm of the two of them on a rock.
 
 On the wall in the office, next to Aksel's box, you pin a print of the photograph from the shoebox: the young man with your chin, with the collar scratched away. If you have the shoebox, it's from the original; if Lene has it, she scanned that one first, she says, when you asked, and sent it to you without a word.
