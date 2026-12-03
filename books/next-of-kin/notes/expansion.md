@@ -17,3 +17,11 @@ New shared passages; later writers may rely on these facts.
 
 ## Continuity notes (not fixed: owner's call)
 - Ch13 and ch14 call Poul's house and shed "Havnegade"; canon has **Havnegade 14** as Inger's parents' house and Poul's own **rækkehus near the station**. Ch13 also gives Dot "forty-one years of third grade"; canon (ch3, ch10) says **37 years teaching English at Harlan Community High School**.
+
+### Pass 2, batch 2
+- **c2-society** (Thu 29 Jan): the genealogy society at Viby library (chairman **Inge**, since 1979; **Arne**, 81, Tranbjerg, three Christen Jensens). Talk on *lægdsruller*. Inge: "Follow the land, not the name."
+- **c3-court** (mid-Feb): the Hammel case at the land registration court; the 83-year-old who planted the hedge with his father in 1952. Judgment by letter ten days later; the client's wine stays unopened.
+- **c5-ward** (Fri 24 Apr): Søren visits Mette's ward at Skejby; **Hamid**: "She just sits down and tells them, and then she stays." Mette: "Sit down lower than them. Say it plainly. And don't leave straight after."
+- **c7-harbour** (Sat 20 June, evening): Holger's net shed at Thisted harbour, "the museum"; photo of Christen Overgaard on the beach at Vigsø (~1910), given to Søren; Holger's father Anders's boat was *Ane Marie*; Holger married to Bodil 52 years. "I know when people are deciding when to tell me something."
+- **c11-auction** (Sat 17 Oct): the farm auction livestream; **Kevin Rasmussen** (leased it 17 years) buys at $11,450/acre; keeps the house; his daughter, a teacher, will live in it. Wall: *GÅRDEN SOLGT 17.10.2026 … HUSET BEHOLDES.*
+- **c13-cards** (Sun 29 Nov, 1st Advent): Søren writes 23 Christmas cards to the people who helped; one blank card left in the drawer with Poul's notebook ("Not that one").

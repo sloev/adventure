@@ -549,7 +549,7 @@ She doesn't say *yes you have*. She doesn't say anything for a moment. Then she 
 
 You open a good one. You drink it in the living room, both of you on the sofa, her feet in your lap, and you talk about the job and the ward and Annette and Hamid and Line, and you don't go upstairs at all that night.
 
-* [Continue](c3-waiting)
+* [Continue](c3-court)
 
 :: c3-mette-good
 "It'll be good," you say. "It will. You'll come home and complain about the region, and I'll come home and complain about the municipality, and we'll be very boring together."
@@ -561,6 +561,41 @@ You open a good one. You drink it in the living room, both of you on the sofa, h
 She laughs properly, then. "Open a bottle of wine," she says. "A good one. Not the Tuesday wine."
 
 You open a good one. You sit at the kitchen table and drink it and talk about the job until Ida comes home from training, wet and starving, and is told, and screams, and hugs her mother so hard that Mette's chair tips back on two legs, and you all three end up laughing in the kitchen with the rain on the window, and it's the best evening in the house since Christmas.
+
+* [Continue](c3-court)
+
+:: c3-court
+In the middle of February the Hammel case goes to the land registration court.
+
+It's not a trial, exactly. It's a meeting in a room at the court in Aarhus, a modern building by the river with a lot of glass, in front of a judge who specialises in property, with the two farmers and their lawyers, about eleven metres of ground between two fields near Hammel. Eleven metres, a ditch and a hawthorn hedge. Your client's family has farmed one side since 1923; the other family has farmed the other side since 1951. Both families believe the hedge is the boundary. The 1863 survey sheet says the boundary is eleven metres east of the hedge, along a line that nobody has walked for a hundred years.
+
+You've done this before, a dozen times. You present the maps. The original-1-kort from 1863, enlarged and laid over the 2025 aerial photograph, with the slider, on the screen in the courtroom, so the judge can watch 1863 fade into 2026 and back. The 1911 drainage plan that moved the ditch. The 1923 sale deed that described the boundary *as on the map*, not *as the hedge*. You've measured it on the ground, with the GPS on the pole, in the frost, in January, with your breath going up in clouds.
+
+The other family's lawyer is young and sharp and says, reasonably, that the hedge has been the boundary in practice for over a century, that both families have treated it as such, that nobody has ever ploughed past it, that possession and use count, under Danish law, for something. *Hævd*, he says. Prescriptive right. Twenty years of uncontested use. It's a good argument. You've seen it win.
+
+And the old farmer on the other side, a man of eighty-three in his good suit, who has been silent all morning, suddenly says, from his chair, not to his lawyer, to the judge: "My father planted that hedge. In 1952. With me. I was nine. I carried the plants in a wheelbarrow. He said, *this is where we stop.*" His voice shakes. "Nobody told him the map said something else. Nobody ever showed him the map."
+
+The room goes quiet.
+
+You sit at the table with your laptop and your enlarged 1863 survey sheet, and you look at the old man, and you think about Inger at a kitchen table with a darning needle, scratching out a collar. About Poul, paying cash four times in 1976 for something he then filed behind his pension statements for fifty years. About the hedge and the map, and which one is the truth. The map is right; you'd bet your career on it; the line is eleven metres east. And the old man planted the hedge with his father when he was nine, and nobody showed him the map, and for seventy-four years the hedge was true.
+
+The judge reserves judgment. That's what judges do.
+
+In the corridor afterwards, your client, who is fifty and impatient and has paid you a great deal of money, says, "We'll win. Won't we? The map's clear."
+
+"The map's clear," you say.
+
+"Good."
+
+"He planted the hedge," you say. "With his father. When he was nine."
+
+Your client looks at you as though you've said something in Finnish. "So?"
+
+You don't know how to explain it. You drive back to the office through the February rain, and at your desk, before you write the report, you open the original-1-kort of Holstebro Landsogn, the one with *Huset ved Kjæret* on it, and look at it for a long time: the small red rectangle on the edge of the marsh, with its number. The map is right. The house was there. And somebody lived in it, and planted things, and was told things, and wasn't told others.
+
+The judgment comes ten days later, by letter, on the map. Eleven metres. You're good at your job. Your client sends a bottle of wine.
+
+You put it in the cupboard and don't open it.
 
 * [Continue](c3-waiting)
 

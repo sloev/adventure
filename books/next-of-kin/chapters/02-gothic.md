@@ -757,12 +757,55 @@ You tell Mette at dinner, because you tell each other about money, that's the ru
 
 @set MYHERITAGE
 
-* [Continue](c2-end)
+* [Continue](c2-society)
 
 :: c2-trial-cancel
 You click *Manage subscription*, and go through four screens, each of which asks you if you are sure, the last one offering you fifty percent off if you stay, and you cancel. Your tree goes back to the free plan. Your Smart Matches get a little padlock icon on them. The 1940 census of Iowa, Ida tells you sadly, is now behind a paywall, *but you can get the American ones on FamilySearch for free, if you make an account, it's run by the Mormons, it's fine, everyone uses it*.
 
 You make an account. The Mormons, it turns out, have photographed the world.
+
+* [Continue](c2-society)
+
+:: c2-society
+On the Thursday after, you go to a meeting.
+
+You'd found it on the second evening, on a page of the genealogical society's website that looked as though it hadn't been updated since 2011: *Slægtsforskerforeningen for Århus og omegn. Medlemsmøde. Torsdag kl. 19.00, Lokalhistorisk lokale, Viby Bibliotek.* The genealogy society for Aarhus and surrounds. Members' meeting. Thursday at seven. Viby library. Ten minutes' walk from your front door.
+
+You almost don't go. You stand in the hall with your coat half on, and Mette, on the sofa, says, without looking up from her book, *go on, it's ten minutes*, and you go.
+
+The local-history room at Viby library is a small room at the back with fluorescent lights, a projector, a long table, a trolley with two Thermos jugs and a plate of *brunsviger*, and fourteen people. You are, by about fifteen years, the youngest. There are eleven women and three men, and they all know each other, and they all turn round when you come in, and a woman of about seventy with short white hair and red glasses says, "*Nå!* A new one!", with such delight that you can't leave.
+
+Her name is Inge. She's the chairman. She's been researching her family since 1979, when you had to go to the archives in person and request the microfilms on a form and wait an hour for them and read them on a machine that gave you a headache. "And we *liked* it," she says. "Now you young people sit at home in your slippers. It's too easy. You don't learn anything." She pours you coffee. "What have you got?"
+
+You tell them. Not everything. The Kjærs and the marsh. The Overgaards back to 1787. The strandfoged. And, because you can't help it, the wrong match: Jytte K. and the two Peder Nielsens, if you checked it, or the four hundred and twelve people you accepted with one click, if you didn't, and how you found out, or haven't yet.
+
+Fourteen people nod.
+
+"Everybody does that," says a man called Arne, eighty-one, a retired schoolteacher from Tranbjerg. "Everybody. The first year. I had a Christen Jensen in 1820 who turned out to be three Christen Jensens. Took me six years to unpick them." He chuckles. "*Et navn er ikke en person.* A name is not a person. Write it on your wall."
+
+You don't tell him it's already on your wall.
+
+The talk is by Inge, with the projector: *Lægdsruller for begyndere*, levy rolls for beginners. The military conscription lists that every rural district kept from 1788, of every boy and man from birth to forty-five, so the king would know who he could call up. Updated every year. Every boy, every year, with his father's name, his age, his height when they measured him, where he was living, and when he moved, *where he went*. "*This* is how you find the ones who leave," says Inge, clicking to a slide of a page in brown ink with columns. "The church book tells you he was born. The census tells you he was home in 1801. The levy roll tells you he went to Thisted in 1803 and Aalborg in 1806 and was *udslettet*, struck off, in 1809, because he died, or emigrated, or was too short." She clicks. "Every man in rural Denmark for a hundred years, followed every year, by the state. It's terrifying, really. And wonderful."
+
+You write it all down, in block capitals. Fourteen people watch you write it down with the indulgence of people who wrote it all down themselves in 1985.
+
+Afterwards, over the *brunsviger*, Inge asks you what you do.
+
+"Land surveyor."
+
+Her face lights up. "Then you can read a matrikel map."
+
+"It's my job."
+
+"Then you've got the most useful skill in the room and you don't know it." She taps your arm. "Half these people can read Gothic in their sleep and can't tell a *matrikelnummer* from a phone number. Farms have numbers, Søren. Farms *keep* their numbers, for two hundred years, when the families change and the names change and the people all have the same name. You follow the number." She holds up a finger. "Follow the land, not the name. When the names fail you, follow the land."
+
+You walk home at half past nine in the cold with *follow the land, not the name* going round in your head, and a membership form in your pocket, and a printed list of the society's meetings for the spring, and an invitation, from Arne, to come and see his *Christen Jensen* files, all three of them.
+
+Mette is still on the sofa. "Well?"
+
+"There's a woman who's been doing it since 1979," you say. "She says I've got the most useful skill in the room."
+
+"Of course you have," says Mette, and goes back to her book, and you can see her smiling at the page.
 
 * [Continue](c2-end)
 

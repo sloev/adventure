@@ -552,4 +552,45 @@ In the car on the way home, in the dark, on the main road past the wind turbines
 @clear BENTTOLD
 @clear SUSANNE
 
+* [Continue](c11-auction)
+
+:: c11-auction
+On Saturday the seventeenth of October, at eight in the evening Danish time, one in the afternoon in Iowa, you watch the farm sold on a laptop at the kitchen table.
+
+Linda sends the link on Friday: *They're livestreaming it!! The auction company does it for all the big ones now. Dale says it's going to go high. Grab a coffee!* She sends it whether or not you've ever met her, because she's an heir too now, and you're an heir's son, and in Elk Horn that makes you family.
+
+So you sit at the kitchen table with Mette, and Ida on the arm of the chair, and a pot of coffee, and the laptop open, and watch a machine shed somewhere north of Elk Horn fill up with men in caps and quilted jackets and women in fleeces, on folding chairs, a hundred of them, with numbered paddles on their knees. Outside the open door of the shed, in the background, the land: flat, brown, harvested, to the edge of the sky. Somebody's dog walks across the shot.
+
+The auctioneer is a big man in a white cowboy hat with a microphone headset, and when he starts it's not like anything you've ever heard: a fast, rolling, singing chant, numbers and filler words running together so fast you can't separate them, *eleven-thousand-dollar-bid-now-eleven-two-would-you-give-eleven-two-eleven-two-now-three*, with two men in the crowd, the ringmen, shouting *YEP!* and pointing every time a paddle goes up.
+
+"I can't understand a word," says Mette.
+
+"He's saying eleven thousand two hundred an acre," says Ida, who has been reading about Iowa farmland auctions for a fortnight. "Per acre. Times two hundred and forty."
+
+Three bidders. You can see them on the stream, more or less: a man in a green cap near the front who nods very slightly; a woman at the back on a phone, bidding for someone else; and an older man at the side, in a brown jacket, with his arms folded, who raises one finger, each time, without looking at the auctioneer.
+
+*Eleven-four, eleven-four, would you give eleven-four-fifty, eleven-four-fifty —*
+
+The woman on the phone shakes her head.
+
+The man in the green cap looks at the floor for a long time. Shakes his head.
+
+*Eleven-four-fifty. Going once. Going twice.* The auctioneer looks round the whole shed, slowly, the way you'd look round a room before you turn off the light. *Sold. Eleven thousand four hundred and fifty dollars an acre, to Kevin Rasmussen.*
+
+The older man in the brown jacket unfolds his arms, and the people round him clap him on the back, and he takes off his cap and wipes his forehead with his sleeve, and puts the cap back on, and doesn't smile.
+
+"Rasmussen," says Ida. "That's Danish."
+
+Linda's email comes at 21:15, with a photograph of the man in the brown jacket shaking hands with Mark Christensen in his bow tie, outside the shed, in the sun.
+
+*Kevin's leased that farm from Dot for seventeen years!! His great-grandpa came from Denmark too, from Jutland somewhere. He said to Mark after, "I couldn't let it go to a fund out of Chicago. Dot would've haunted me." Isn't that the sweetest thing. He's going to keep the house. He says his daughter wants to live in it. She's a teacher!!!*
+
+You read it aloud. Mette puts her hand over her mouth.
+
+"A teacher," says Ida. "In the white farmhouse. With the porch."
+
+You do the sum later, upstairs, on a Post-it, the way you always do: 240 acres times $11,450. $2,748,000. Less the costs of the estate, less the attorney, less the auctioneer's fee. Divided three ways, and then two, and then three. One-eighteenth. You write it down. You've already written it down a dozen times this year; the number hardly changes. What's changed is the man in the brown jacket, wiping his forehead with his sleeve.
+
+You put the Post-it in the blue folder, and on the wall, under Dorothy's box, in small capitals, you write: *GÅRDEN SOLGT 17.10.2026 TIL K. RASMUSSEN. HUSET BEHOLDES.* The farm sold. The house kept.
+
 * [Continue](c12-open)
