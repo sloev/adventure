@@ -1,539 +1,612 @@
 ---
 title: Iowa
-subtitle: September
+subtitle: Tuesday 1 September – Friday 2 October
 ---
 
 :: c10-open
-September comes in from the west, the way everything does. The wind turns on the first night of the month, and in the morning the beech hedge on the corner of your road is throwing its first brown leaves at the windscreen of the Škoda, and the light in the office at seven is a different colour, thinner, as if someone had washed it.
+September comes in wet. The first Tuesday, the first of the month, it rains from six in the morning to six at night without stopping once, a fine grey West Jutland rain that has drifted east across the whole country, and the beech hedge outside the Netto on Viby Torv drips, and the gutters at the back of the house overflow at the corner where the downpipe is a size too small, exactly like the house in Struer. You notice that, standing at the kitchen window with your coffee at half past six. You'd never noticed it before. You'll have to change the downpipe. Poul always meant to.
 
-Ida is in 3.g, her last year. Mette is on early shifts all week and leaves the house at 06:20, with a banana in her coat pocket and the radio on in the car before the engine. Magnus has started his fourth year at DTU and sends a photo of a laboratory you can't make sense of, with the caption *it works (don't ask)*.
+At work, at ten past three, the email from Iowa comes.
 
-On Tuesday the first, at 05:51, there's an email from Iowa.
+* [Continue](c10-mark) if DIY
+* [Continue](c10-open2) unless DIY
 
+:: c10-open2
+At least, something from Iowa comes. What, and from whom, depends on who you let speak for you in May.
+
+* [Continue](c10-firm) if SIGNED
+* [Continue](c10-letter) unless SIGNED
+
+:: c10-mark
 ```email
-From: Linda Sørensen Haugaard
+From: Mark A. Christensen, Christensen & Bruhn
 To: Søren Kjær
-Subject: You will not BELIEVE this!!!
+Subject: Estate of Dorothy E. Overgaard — heirship hearing
 
-Dear Søren,
+Dear Mr. Kjær,
 
-I hope this finds you well and that your summer was a good one! Mark Christensen (the attorney for Dot's estate, in Harlan, I think you two are in touch?) said it was all right to write to you directly, and he gave me your address with your permission, I hope that's OK!!
+Thank you for the certified documents, translations and apostilles, which arrived on Friday in good order. My paralegal says they are the tidiest foreign filing she has seen in twenty years, and asked me to tell you so.
 
-So. I have been doing family history for THIRTY-ONE YEARS and I have never been so surprised in my life. Mark called me on Friday to ask some questions about my great-grandmother, Anna Jepsen, and it turns out that Anna's parents were ALSO Dot's great-grandparents on her mother's side, because Dot's grandmother Anna Overgaard was born a Jepsen, and she was my great-grandmother's SISTER. I knew that! It's in my binder! I just never put the two things side by side, because why would you? Dot was "the Overgaard girl out on the old place" and I was a Jepsen-Sørensen from town, and nobody ever said we were kin, and Dot certainly never did, she was a very private person.
+Two developments.
 
-So I am an heir. Me! After thirty-one years of telling OTHER people they're related to somebody!! My husband Gary says I've been looking in the wrong binder all this time. I laughed so hard I had to sit down.
+First: our investigation of Ms. Overgaard's maternal great-grandparents is complete. One of the two maternal sets has no surviving issue. That leaves three sets with heirs: the Overgaard set in Denmark, and two in Iowa. Under § 633.219 the estate is divided equally among those three. On the documentation now before the court, your mother's share would be approximately one-eighteenth of the net estate. On present figures, a little over $135,000.
 
-The other thing, and the reason I'm really writing: the farm is going to auction. Mark says the heirs (that's us!) can't divide 240 acres between I don't know how many people in two countries, so the court has approved a sale, and it's going to be a public land auction on SATURDAY OCTOBER 3rd at 10 a.m. at the community hall here in Elk Horn. I think Kevin Rasmussen, who has farmed it on lease since 2009, is going to bid. Everyone thinks so.
+Second: the court has set a hearing on the determination of heirship for Thursday, October 1, at 10:00 a.m., in the Shelby County Courthouse in Harlan. Heirs are welcome to attend but are not required to; the court will rule on the documents. I will of course represent the estate.
 
-If you wanted to come and see it before it's sold, you would be so welcome. We have a spare room. Gary makes pancakes. I could show you the old place and the cemetery where Jens Peter is, and Harold, and Dot now, and the Museum and the windmill, and I would just love to meet the cousin who knew about Elk Horn from a letter in a shoebox.
+I should add, because I think you would want to know, that one of the Iowa lines descends from Ms. Overgaard's grandmother Anna Overgaard, née Sørensen, whose parents came from Thy. Among the heirs in that line is Mrs. Linda Haugaard of Elk Horn, who I believe you know. She does not yet know. I will tell her this week.
 
-No pressure at all!! (A little pressure.)
-
-Warmly,
-Linda
+Sincerely,
+Mark A. Christensen
 ```
 
-You read it twice. Then you go downstairs and read it aloud to Mette, who is standing at the counter with her coat on and the car keys in her hand and the banana in her pocket, and she listens to all of it with her head on one side and laughs at *I've been looking in the wrong binder*.
+You read it at your desk, twice.
 
-"The third of October," she says, at the door.
+*One-eighteenth.* You get out the Post-it from your wallet, the one with the old sum on it, from May, and cross it out, and write the new one underneath. A little over $135,000. Something like nine hundred thousand kroner, for a woman in a paper crown in Struer.
 
-"Yes."
+And *Mrs. Linda Haugaard of Elk Horn*. Linda, who answered your first email in February at seven in the morning because she was up with the dog. Who said, in March, *I think we might be distant cousins ourselves, my great-grandmother was a Sørensen from Thy, but that's a story for another day!!* If she ever wrote to you. Or a stranger, a volunteer at a museum, if she didn't; either way she's an heir to Dorothy too, and doesn't know.
 
-"That's a Saturday."
+*October 1, at 10:00 a.m., in the Shelby County Courthouse in Harlan.*
 
-"Yes."
+You look at that line for a long time.
 
-"Søren." She waits. "That's Ida's birthday."
+* [Continue](c10-decide)
 
-It is. Ida will be eighteen on Saturday the third of October. It's been on the calendar on the fridge since January, in Ida's own writing, in red, with three exclamation marks and a drawing of a cake, so that nobody, as she said, *could pretend they didn't know*.
+:: c10-firm
+```email
+From: Rasmus Vinther, Nordisk Arveudredning ApS
+To: Søren Kjær
+Subject: NA-2026-0412/KK — status
 
-"I know," you say.
+Kære Søren Kjær
 
-Mette looks at you for a second longer. Then she goes to work.
+Vi kan med glæde meddele, at sagen nu er nået til trin 7 af 11.
 
-* [Continue](c10-zoom)
+Den amerikanske administrator har afsluttet undersøgelsen af afdødes øvrige arvinger. Ifølge vores amerikanske partner udgør Deres mors andel herefter ca. 1/18 af nettoboet, svarende til ca. USD 135.000 før vores honorar.
 
-:: c10-zoom
-Mark A. Christensen wants a call. Not an email: a video call, with the heirs' representatives on both sides of the Atlantic, *to walk everyone through the revised calculation before the auction*. Wednesday the ninth of September, 3 p.m. Central Time. Which is 22:00 in Viby.
+Retten i Shelby County, Iowa, afholder møde om fastlæggelse af arvinger torsdag den 1. oktober. Vi repræsenterer Deres mor, og De behøver ikke at deltage. Arvinger er dog velkomne.
 
-At 21:50 you're in the office with the door shut and the blue folder open beside the keyboard and a cup of tea you won't drink, and the screen says *Waiting for the host to start this meeting*. Mette brings you a second cup, which you also won't drink, and stands behind your chair with her hand on your shoulder until the window opens.
-
-Mark Christensen is in his sixties, in a pale blue shirt and a tie with small ducks on it, in an office with wood panelling and a framed map of Shelby County behind him and a flag in the corner. He has a voice like a radio announcer from a long time ago and he says your name correctly, *Sø-ren*, as if he has practised.
-
-* [Continue](c10-zoom-firm) if SIGNED
-* [Continue](c10-zoom-own) unless SIGNED
-
-:: c10-zoom-firm
-There are three other windows. One is Rasmus Vinther, from Nordisk Arveudredning, in a white shirt in an office in Bredgade, with a bookcase of identical blue folders behind him. One says *Holger V. (Thisted)* and shows, for the whole call, the ceiling of Holger's kitchen and a corner of the lampshade, because Holger has put his iPad on the table face up and doesn't know how to turn it round. One is a young American woman from the US partner firm, who never unmutes.
-
-"Mr. Vinther's firm represents most of the Danish heirs," says Mark Christensen. "Including, I understand, your mother's share, Mr. Kjær, by agreement."
-
-"Yes," you say. You signed it in May. Thirty-three per cent and costs up to fifteen thousand kroner. Paragraph seven: *regardless of other knowledge*.
-
-"Then I'll address the calculation to everyone," says the attorney, "and Mr. Vinther can follow up with his clients."
-
-Rasmus Vinther smiles at the camera. He's polite. He's always polite. He has done real work: you've seen the file his firm sent to Harlan, a hundred and forty pages, certified and translated and apostilled. You've also seen that on page thirty-one it gives Christen Overgaard's mother as *Ane Christensdatter*, which is two generations wrong; that was a woman in 1798, with an *uægte* son. Christen's mother was Maren.
-
-* [Point out the error, now, on the call.](c10-firm-error) | If you point out the error in the firm's report, on the call
-* [Say nothing. Write to Rasmus Vinther tomorrow.](c10-firm-quiet) | If you say nothing now and write to the firm tomorrow
-
-:: c10-firm-error
-"Before you start," you say. "Page thirty-one of the Danish file. Christen Pedersen Overgaard's mother is given as Ane Christensdatter. It's Maren Christensdatter. Hansted parish register, 1879, baptism. I can send you the image number."
-
-There's a silence on the call. In Bredgade, Rasmus Vinther looks down at something on his desk, and then up again, and his smile doesn't change at all, which is a skill.
-
-"Thank you, Mr. Kjær," says Mark Christensen, writing. "That's a material correction. The heirship affidavit runs through her." He looks at the camera over his glasses. "I'd be grateful for the image number. And, Mr. Vinther, a corrected page, at your convenience."
-
-"Of course," says Rasmus Vinther. "Thank you. Our researchers work at speed." Which is, you think, both an apology and not one.
-
-From Thisted, the ceiling says, in Holger's voice, loudly, *"That's my son-in-law. He reads the old writing,"* and then, to someone else in the kitchen, *"I can't see a thing, Bodil, it's all the lamp."*
-
-* [Continue](c10-numbers)
-
-:: c10-firm-quiet
-You don't say it. Not in front of Holger and the American woman and the ducks. You write *p. 31 – Maren, not Ane* on the pad beside the keyboard and underline it, and that evening, after the call, you send Rasmus Vinther a short, polite email with the archive, the book, the year and the image number, and he answers the next morning at 08:14 with *Thank you very much, Mr. Kjær, we have corrected the page and sent it to Harlan*.
-
-Nobody else will ever know. That's fine. That's how you'd want it done to you.
-
-* [Continue](c10-numbers)
-
-:: c10-zoom-own
-There are two other windows. One is Rasmus Vinther, from Nordisk Arveudredning, in a white shirt in an office in Bredgade, representing the heirs who signed with his firm, which is most of them. The other says *Holger V. (Thisted)* and shows, for the whole call, the ceiling of Holger's kitchen and a corner of the lampshade, because Holger has put his iPad on the table face up and doesn't know how to turn it round.
-
-* [Continue](c10-zoom-own-vaerge) if VAERGE
-* [Continue](c10-zoom-own-hjort) unless VAERGE
-
-:: c10-zoom-own-vaerge
-"Mr. Kjær represents his mother directly," says Mark Christensen, "as her court-appointed guardian. His documentation was, I have to say, the most complete the court received from Denmark." He smiles faintly at Rasmus Vinther. "No offence."
-
-"None taken," says Rasmus Vinther, smiling, which is a skill.
-
-* [Continue](c10-numbers)
-
-:: c10-zoom-own-hjort
-A fourth window flickers on at 22:02: Lise Hjort, your mother's guardian, in an office in Holstebro with a pot plant and a stack of files, in a cardigan, with a pen in her hand.
-
-"Ms. Hjort represents Mrs. Kjær, as guardian," says Mark Christensen. "And Mr. Kjær, as I understand it, did the research." He smiles faintly at Rasmus Vinther. "His documentation was the most complete the court received from Denmark. No offence."
-
-"None taken," says Rasmus Vinther, smiling, which is a skill.
-
-* [Continue](c10-numbers)
-
-:: c10-numbers
-Mark Christensen shares his screen. A spreadsheet, plain, in black and white, with a row for each branch.
-
-"Under Iowa law," he says, "where there's no spouse, no children, no parents, and no descendants of parents or grandparents, the estate goes to the great-grandparents' lines. Equally to each set that has living descendants, and then down each line by representation." He scrolls. "Dot had four sets of great-grandparents. When we spoke in May I assumed four shares. We now know that one set, on her mother's mother's side, has no living descendants. The last of that line died in Sioux City in 2019. So the estate divides in three, not four."
-
-He highlights a row.
-
-```doc Estate of Dorothy E. Overgaard · Shelby County, Iowa · Heirship (draft), 9 Sept 2026
-| Line | Share of estate |
-|---|---:|
-| Great-grandparents Peder J. & Maren Overgaard (Denmark) | 1/3 |
-|   → Christen Overgaard's issue (per stirpes) | 1/6 |
-|   →   → Niels Overgaard's issue: **Karen Kjær** | **1/18** |
-|   → Ane Marie Vestergaard's issue (per stirpes) | 1/6 |
-| Great-grandparents Jepsen (Iowa) | 1/3 |
-| Great-grandparents Larsen (Iowa) | 1/3 |
-| Great-grandparents (4th set): no surviving issue | — |
-| | |
-| Land, appraised (240 ac.) | $2,710,000 |
-| Other assets (house, bank, equipment) | $192,000 |
-| Est. costs, fees, claims | ($410,000) |
-| **Net estate (est.)** | **c. $2,490,000** |
+Med venlig hilsen
+Rasmus Vinther
 ```
 
-"One eighteenth," says Mark Christensen. "Of roughly two and a half million, depending on Saturday the third. Call it a hundred and thirty-five, a hundred and forty thousand dollars for Mrs. Kjær's share. Before any agreement she may have with a third party." He doesn't look at Rasmus Vinther. He doesn't need to. "There's no Iowa inheritance tax any more; the state repealed it last year. And I'm told there's no Danish inheritance tax either, since Dot didn't live in Denmark, but you'll want a Danish adviser to say so, not a lawyer in Harlan."
+*We are pleased to inform you that the case has now reached stage 7 of 11. The American administrator has completed the investigation of the deceased's other heirs. According to our American partner, your mother's share is now approximately 1/18 of the net estate, approximately USD 135,000 before our fee. The court in Shelby County, Iowa, will hold a hearing on the determination of heirs on Thursday 1 October. We represent your mother and you need not attend. Heirs are, however, welcome.*
 
-You do the arithmetic in your head, because you're a surveyor and the numbers do themselves. A hundred and thirty-eight thousand dollars. Eight hundred and eighty thousand kroner, give or take the exchange rate. For a woman who doesn't know what day it is, in a room at Fjordglimt with a view of the fjord, who used to save the string from parcels.
+*Before our fee.* You do the sum on a Post-it. A third off. Ninety thousand dollars, give or take, for your mother. Six hundred thousand kroner. It's still a lot of money. It's still a third less than it would have been.
 
-"When?" you ask.
+*Heirs are, however, welcome.*
 
-"After the sale. After the final report. After the court approves the distribution." Mark Christensen spreads his hands. "Spring, if nothing goes wrong. Things go wrong. Summer."
+You look at that line for a long time.
 
-Spring. You think of Karen at Fjordglimt, of Dorthe's voice on the phone last week: *she's eating less, Søren. She's tired.* You don't say it. You write *FORÅR?* on the pad, *spring?*, with a question mark, and look at it.
+* [Continue](c10-decide)
 
-Then Holger's ceiling says, loudly, from Thisted: *"Is it true there's a windmill? A Danish one? In America?"*
+:: c10-letter
+It comes by post, to the house, not by email: a thick envelope with American stamps, a flag and a bald eagle, addressed in typescript to *Mr. Søren P. Kjær, Next of Kin to Mrs. Karen Kjær*.
 
-"There is, sir," says Mark Christensen, delighted. "Built in Nørre Snede in 1848. They took it apart and shipped it over in 1976. It still grinds."
+```doc Letter, Christensen & Bruhn, Attorneys at Law, Harlan, Iowa, 24 August 2026 (extract)
+Dear Mr. Kjær,
 
-*"Well,"* says the ceiling, satisfied. *"There you are, then."*
+I am the court-appointed Administrator of the Estate of Dorothy E. Overgaard of Elk Horn, Iowa, who died intestate on February 3, 2026.
 
-* [Continue](c10-heart) if HEART
-* [Continue](c10-hub) unless HEART
+In the course of identifying Ms. Overgaard's heirs, I have received, from a Copenhagen firm acting for other Danish heirs, genealogical documentation which indicates that your mother, Mrs. Karen Kjær, née Overgaard, is among them. I understand that your mother has not engaged that firm or any other. As Administrator I deal with every heir directly, at no cost to the heir.
 
-:: c10-heart
-On Tuesday the twenty-second, at 10:40, you lie on your left side on a narrow bed in a darkened room at Skejby with your shirt off and your arm up behind your head, while a sonographer in her thirties presses a cold probe slick with gel between your ribs and looks at a screen you can't see.
+On the present documentation, your mother's share would be approximately one-eighteenth of the net estate, or a little over $135,000. To confirm it, the court will need certified copies of the Danish records, and evidence of authority to act for her.
 
-Mette is in the chair by the wall. She's in her own clothes, not her uniform, though her ward is two corridors away and she's on at two. She sits very straight with her bag on her knees. She can see the screen. You watch her face instead of it, because her face is the screen you know how to read, and her face does nothing at all, for twenty-five minutes, which is how you know she's working very hard.
+The court has set a hearing on the determination of heirship for October 1, in Harlan. Heirs may attend.
 
-The sonographer measures things. She clicks, drags, clicks. She asks you to breathe in, and hold it, and breathe out. The machine makes a sound like wind in a tunnel, which is your heart, which you've never heard before. *Whoosh. Whoosh.* It sounds like the North Sea at Vigsø.
+I would be glad to hear from you.
 
-Afterwards the cardiologist sees you both in a small office with a box of tissues on the desk, which you notice, and which turns out to be just a box of tissues.
+Sincerely,
+Mark A. Christensen
+```
 
-"Hypertrophic cardiomyopathy," she says. "Mild. The wall between the two chambers is sixteen millimetres; normal is up to about twelve. There's no obstruction to the outflow. Your heart pumps well." She turns the screen so you can see a grey fan of moving shapes. "This is the thick part. It's been like this for a long time, probably since your twenties. It hasn't bothered you, and most likely it never will."
+You read it at the kitchen table, standing up, with your coat still on.
 
-"Most likely," says Mette.
+You didn't sign. You didn't search. You let the twenty-first of May go by with the agreement in the blue folder, and told Lene that the court would find you, or you'd find it in June. You didn't find it in June. And the court found you anyway, the slow way, through Holger's file and a Copenhagen firm that charges a third, which built the Overgaard tree for its own client and handed it to the court, and in doing so handed your mother to the court too, for nothing.
 
-"Most likely," the cardiologist agrees, looking at Mette with the expression of a doctor who has noticed a nurse. "We'll see you once a year. A Holter monitor, a twenty-four-hour ECG, to check the rhythm. No competitive sport. You don't do competitive sport?"
+*At no cost to the heir.*
 
-"I'm a surveyor."
+You laugh out loud, alone in the kitchen, with your coat on. Then you ring Lene, and read it to her, and she says *Søren, you lucky, lucky idiot*, and then *don't you dare ever do that to me again*, and then, *a hundred and thirty-five thousand DOLLARS?*, and you hear her sit down.
 
-"Then carry on surveying." She picks up a pen. "And we'll offer you a genetic test. If we find the variant, we can test your children for that specific variant. If it's dominant, which in families like the one you describe it usually is, each child has a fifty per cent chance. They'd be screened anyway, from now on, every few years. A blood test would tell them whether they need to be."
+You write back to Mark Christensen that evening. The certified copies will take three weeks. You'll start tomorrow.
 
-You walk out to the car park in the bright, windy September noon. Mette holds your hand all the way across it, which she hasn't done in a car park since the nineties.
+*Heirs may attend.*
 
-At the car she says, "Sixteen millimetres."
+* [Continue](c10-decide)
 
-"Is that bad?"
+:: c10-decide
+At dinner, on the Friday, you put the printout on the table between the potatoes and the salad.
 
-"It's mild." She looks at the hospital, where she'll be at two. "It's a millimetre a decade. It's nothing. It's you." She opens the door and doesn't get in. "I'm going to tell Ida and Magnus tonight. Together. On the phone with Magnus. Properly. Not a text."
+*Thursday, October 1, at 10:00 a.m., in the Shelby County Courthouse in Harlan.*
 
-You tell them that evening at the kitchen table, Magnus on speaker from Lyngby. Ida listens with her chin on her fists. When you've finished she says, "So I could have it."
+Mette reads it. Ida reads it upside down across the table, faster than Mette, and has the airline websites open on her phone before Mette has finished the first line.
 
-"Fifty per cent. Probably mild. They'd test for it."
+"Copenhagen to Chicago, SAS, direct," says Ida. "Then a tiny plane to Omaha. Then an hour's drive. You could fly on the Saturday before, the twenty-sixth, and be back the Friday after." She scrolls. "Eight thousand four hundred kroner. Return. Economy." She looks up. "Each."
 
-"From the doctor," says Ida. "From Lund-Madsen." She says the name the way she'd say the name of a bacterium. Then she says, "Okay," and then, after a moment, "I want the test. I'd rather know. I'd always rather know." And from Lyngby, Magnus, after a long silence: "Can I have the test in Copenhagen? Rigshospitalet? Asta says I'm not allowed to not know."
+"Each?" says Mette.
 
-* [Continue](c10-hub)
+"If I come," says Ida.
 
-:: c10-hub
-On Thursday the twenty-fourth you sit at the kitchen table after everyone has gone to bed, with the notebook and a pen, and do what you did in May. You make a list. In block capitals.
+There's a silence round the table.
 
-Nine days to the third of October.
+"You've got school," says Mette.
 
-*1. ELK HORN, FOR THE AUCTION.* Fly on Thursday the first, Billund, Amsterdam, Omaha. Linda at the airport. The farm on Friday, the cemetery, the museum. The auction at ten on Saturday morning, in a community hall in a town of six hundred people that was settled by Danes in the 1870s. See the land go. See who buys it. Be there. Miss Ida's eighteenth birthday by seven hours of time difference and four thousand miles.
+"It's my *SRP*, Mor. It's about this. Migration. The Overgaards. Dorothy. The trunk in the museum. Harold's letter. I've got a whole chapter on Elk Horn, and I've never seen it. I could go to the museum and the genealogy centre and the cemetery, and photograph everything, and interview Linda." She puts the phone down. "I've never been further than Bornholm. I'm eighteen in January. I've got a ten in biology. I'd catch up."
 
-*2. ELK HORN, AFTERWARDS.* Stay for the birthday. Fly on Monday the fifth. Miss the auction and see the farm the week after it's sold: the same fields, someone else's.
+Mette looks at you. You look at Mette.
 
-*3. HJEMME.* Home. Ida's birthday. Ida's SRP, due in December, on unmarried mothers in occupied Denmark, which she has started writing and asks you about every evening. Karen, who is tired. Bent, whose seventy-fifth is coming. The house, which has been very patient.
+Mette's face is doing something complicated. She has, you know, the regional inspection of her ward in the last week of September, the first since she took the job, with a team from Viborg and a clipboard and a report that will go to the regional council. She's been preparing for it since August, in the evenings, at the kitchen table, with rotas and staffing figures. She told you about it in bed, three times. She'd like you to be here, she said, that week. Not to do anything. Just to be here, at the end of the day, when she comes home.
 
-*4. LÅGET PÅ.* Put the lid on. Let Mark Christensen and the court do the rest. Sign what needs signing. Take the tree down off the office wall, roll it up, put it in the cupboard with the Christmas decorations. You've found more than most people ever find. Stop while it's still a good story.
+And there's the other thing. On the twenty-second, a Tuesday, at 10:40, in cardiology at Skejby, if you rang the doctor in August. Four days before the flight.
 
-You look at the list until the kitchen clock says half past twelve. Upstairs, through the ceiling, you can hear Ida still awake, typing.
+"It's not compulsory," you say. "The hearing. The court decides on the papers. Mark Christensen said so. I don't have to go."
 
-* [Fly to Iowa for the auction, even though it's Ida's birthday.](c10-auction) | If you fly to Iowa for the auction on Ida's birthday
-* [Stay for Ida's birthday. Fly to Iowa the week after.](c10-after) | If you stay for the birthday and fly to Iowa afterwards
-* [Stay home. Iowa can happen without you.](c10-home) | If you stay home and let the auction happen without you
-* [Put the lid on. Stop here.](c10-settle) | If you decide to stop: let the lawyers finish and put the research away
+"I know you don't *have* to," says Mette quietly.
 
-:: c10-settle
-You put the lid on.
+* [Go. Take Ida. It's her project as much as yours.](c10-go-ida) | If you decide to go to Iowa and take Ida with you
+* [Go. Alone. Ida stays in school, and you'll be quick.](c10-go-alone) | If you decide to go to Iowa alone
+* [Don't go. Stay for Mette's week. Iowa can come to you by email.](c10-stay) | If you decide to stay at home
 
-Not dramatically. You don't burn anything. On Friday evening you write three emails: one to Mark Christensen, thanking him and asking him to deal with Lise Hjort or with you, whichever the court prefers, for the rest; one to Linda, thanking her, saying you can't come, wishing her luck on Saturday, *and with the wrong binder*; and one to Birthe, if you know Birthe, or to nobody, if you don't, saying that you're taking a break.
+:: c10-go-ida
+"Ida comes," you say. "If her school says yes. It's her project. She's done the work."
 
-Then you go up to the office and take the tree down.
+Ida makes a sound that isn't a word.
 
-It takes an hour. It's six sheets of A3 taped together now, and the tape has gone yellow at the corners since January. You peel it off the wall slowly, so as not to take the paint. Under it, the wall is a paler rectangle, the shape of a family, and the room looks suddenly larger and emptier, like a house after a removal.
+Mette looks at you both for a long moment. Then she puts down her fork and says, in her ward voice, "If the school says yes. And she takes her laptop and does her maths every evening. And she rings me every night." And then, in her own voice: "And you're back on the Friday. Not the Saturday. *Friday.* I've got the inspection all week; I want you both at the kitchen table on Friday night so I can tell you how it went."
 
-You roll it, loosely, around a cardboard tube from a roll of Christmas paper, and put a rubber band round it, and stand it in the cupboard on the landing between the box of baubles and the vacuum cleaner.
+"Friday."
 
-The binders go on the top shelf. The hymn book goes in the drawer, with the letter from 1942 still at hymn 31. The magnifying glass from Poul's toolbox goes back in Poul's toolbox, in the garage, by the vice.
+"Friday," says Mette, and picks up her fork, and then puts it down again and says, to Ida, "You'll see the farm," and her voice catches, and she doesn't know why, and neither do you. Ida gets up and goes round the table and hugs her mother from behind, both arms, like Lene with Freja in the kitchen in March.
 
-On Saturday the third of October you're in the kitchen at seven in the morning with candles on the cake and the flag on the table, singing *I dag er det Idas fødselsdag* off-key with Mette and Magnus, who came home on the train last night. Ida, eighteen, in her dressing gown, with her hair everywhere, laughs at the three of you and blows the candles out in one go.
+The school says yes. The rector, a tall woman with an interest in local history, calls it *an exceptional opportunity for primary research* and asks Ida to give a talk to the 3.g history classes when she gets back.
 
-At 17:40 Danish time an email comes from Linda, with a photograph of a crowded community hall and a man in a cap shaking hands with an auctioneer. *Kevin got it!! $11,450 an acre!! Everybody clapped! Dot would have been pleased, she liked Kevin!* You read it at the table, in the middle of the birthday dinner, and smile, and put the phone face down, and pass the potatoes.
+You book the flights that night: Saturday the twenty-sixth, Copenhagen to Chicago, Chicago to Omaha. Back Thursday the first, overnight, landing in Copenhagen on Friday the second at 09:40. Friday.
 
-* [Continue](c10-settle-end)
+@set IOWA
 
-:: c10-settle-end
-In the spring a sum of money will arrive, eventually, in Karen's account or in her estate's, and you and Lene will sort it out the way you've sorted everything out since January, by phone, in the evenings, efficiently, without saying much. It'll be enough to fix the roof and put something by for the children. It won't change anything else.
+* [Continue](c10-echo-check)
 
-You'll go back to measuring fields. You're good at it. In November you'll survey a boundary between two farms near Odder where the stones were moved in 1911 by a man who wanted a better ditch, and you'll find the old stones, both of them, sunk in the clay exactly where the 1844 map says they should be, and you'll stand in the field in the rain and feel the old pleasure, clean and simple: *it's where it says it is*.
+:: c10-go-alone
+"I'll go," you say. "Alone. Ida, you've got school. I'll photograph everything. I'll bring you back the museum and Linda and the farm. I'll be quick."
 
-Sometimes, in the evenings, you'll think about Vigsø. About Bent's voice on the phone. About a man in Sønderborg with roses, or a woman in Silkeborg with your chin, or a sixteen-millimetre wall in your heart, whatever it is you found before you stopped. You won't regret stopping. You'll think about it the way you think about a book you put down at a good chapter, meaning to come back.
+Ida's face closes. Not dramatically; she's seventeen and she's Mette's daughter. It just closes, like a door in a draught.
 
-The tree stays in the cupboard on the landing, rolled round a Christmas paper tube, between the baubles and the vacuum cleaner. Every December, when Mette gets the baubles out, she looks at it, and then at you, and doesn't say anything.
+"Okay," she says. "Sure." She picks up her fork. "Photograph the trunk. The painted bit. *Amerika.* That's the bit I need."
 
-Every December you think: *next year*.
+Mette doesn't say anything for a moment. Then she says, carefully, "The inspection's that week."
 
-@end The Settlement
+"I know. I'm sorry. I'll be back on the Friday."
 
-:: c10-auction
-You book it on Friday morning, at your desk at work, in your lunch break, while Jakob in the next office eats a packed lunch and explains a model-railway signalling problem to nobody: Billund on Thursday the first at 06:00, Amsterdam, Omaha at 13:05 local time. Back on Monday the fifth. Eleven thousand four hundred kroner, which you pay from your own account and not the joint one, which you notice yourself doing.
+"Mm," says Mette. And then, because she is Mette, and fair even when she doesn't want to be: "Go. It's your mother's. It's your — it's all of it. Go and see it." She looks at her plate. "Just ring me. Every night. I'll want to tell someone how it went."
 
-You tell Mette that evening.
+You book the flight that night. One ticket. Saturday the twenty-sixth, back on Friday the second.
 
-She's at the sink. She doesn't turn round for a long moment.
-
-"Ida's birthday," she says.
-
-"I'll ring her at midnight my time. That's seven in the morning here. I'll be there when she wakes up. On the phone. And I'll ring at the party, at six. That's eleven in Iowa, it'll be over by then." You hear yourself, laying it out like a work schedule. "It's the only day. They're selling the land. Two hundred and forty acres that Jens Peter Overgaard bought with money he made breaking prairie in 1903. Once. I'll never see it as—"
-
-"As family land." Mette turns round. She dries her hands on the tea towel, slowly, finger by finger. "I know. I understand. I do." She folds the towel. "She's eighteen once, Søren."
-
-"I know."
-
-"Tell her yourself. Not me. You."
-
-You tell Ida on Saturday morning, at breakfast. She listens, eating her yoghurt. When you've finished she says, "That's fine, far," quickly, brightly, the way she said *that's fine* when she was nine and you missed the handball final for a hearing in Silkeborg. "Seriously. It's fine. It's *Iowa*. Bring me something from the museum." She gets up and puts the bowl in the dishwasher. "Something Danish-American. Something tragic. A clog with a flag on it."
-
-She goes upstairs. You hear the door of her room shut, not slammed, just shut.
+You lie awake afterwards, beside her, and you can tell by her breathing that she's awake too, and neither of you says anything. You've done this before. You did it in January at twenty to two, and at Klitmøller, or in Hurup, or not; you know the shape of it now. It's not a fight. It's a weight. It goes into the house and sits on a chair and doesn't leave.
 
 @set IOWA
 @set LATE3
 
-* [Continue](c10-iowa-fly)
+* [Continue](c10-echo-check)
 
-:: c10-iowa-fly
-Omaha is flat and gold and enormous, and the sky is bigger than the sky over Thy, which you didn't think was possible.
+:: c10-stay
+"I'm not going," you say. "The court doesn't need me. Mark Christensen will email. Linda will send photographs." You look at Mette. "I'm here that week."
 
-Linda is at the bottom of the escalator in Eppley Airfield with a sign that says *SØREN KJÆR* in black marker with the Ø done very carefully, as if she'd practised it on a separate piece of paper first, which, she tells you later, she had. She's sixty-three, small and round and quick, in a red fleece with the museum's logo on it and glasses on a cord, and she hugs you before you can put your bag down, the way Americans do, completely, as if you were a long-lost relative, which you are.
+Mette doesn't say anything. She reaches across the table, past the potatoes, and puts her hand on yours, and leaves it there.
 
-"You've got the Overgaard nose!" she says, holding you at arm's length. "Dot had that nose! Gary, look, he's got Dot's nose!"
+Ida looks at the two of you, and at the phone with the airline website, and puts the phone face down.
 
-Gary, tall and silent in a seed-company cap, shakes your hand and takes your bag and says, "Welcome to Iowa," and nothing else for the next forty minutes.
+"Okay," she says. And then, after a moment, very carefully, because she is trying to be fair: "Can I write to Linda? For my project? And interview her on video?"
 
-The drive is an hour and a quarter, east on the interstate and then off it, onto a straight two-lane road between fields of standing corn and stubble, gold and brown, under that sky, with a grain elevator on the horizon every few miles like a church tower. Linda talks the whole way. Elk Horn: the biggest rural Danish settlement in the United States, they say. Danes came from the 1870s, Lutherans, Inner Mission and Grundtvigians who didn't speak to each other for forty years and had two colleges and two churches to prove it. The windmill. The museum. The Danish Villages, Elk Horn and Kimballton, where there's a copy of the Little Mermaid on a fountain, *smaller than yours, but ours is nicer, don't tell anybody I said so*.
+"Of course you can."
 
-"Jens Peter came in 1903," she says. "With eleven dollars, it says in the museum's files. Eleven dollars and a trunk. He worked for a farmer called Nielsen for five years, and married his daughter, and then he bought Nielsen's land when the old man died." She laughs. "That's how everybody did it. Marry the farm."
+"Okay," says Ida again. She picks up her fork. "Then I'll go one day. On my own. When I'm a doctor and rich." She eats a potato. "I'll bring you a ham."
 
-At the edge of Elk Horn there's a sign: *Welcome to Elk Horn — Velkommen*. And then, over the roofs, white and enormous and absurd and beautiful in the flat gold evening light, its four sails turning slowly, a Danish windmill.
+* [Continue](c10-echo-check)
 
-You don't say anything. You can't. Linda, for once, doesn't either.
+:: c10-echo-check
+The last weeks of September close in, the way the evenings do.
 
-* [Continue](c10-iowa-farm)
+* [Continue](c10-echo) if HEART
+* [Continue](c10-noecho) unless HEART
 
-:: c10-iowa-farm
-On Friday morning Linda drives you to the old place.
+:: c10-noecho
+The rest of September is ordinary, for a while. Rain. A boundary case in Odder. The first apples from the tree in the garden, small and sour. Mette's evenings at the kitchen table with her inspection binder. Bent on the phone on Sundays, and sometimes, now, Hans-Jørgen; or not.
 
-It's four miles south-west of town, on a gravel road that runs dead straight between sections, a mile apart, the way the land was surveyed in the 1850s: the township and range system, the whole state ruled into squares by men with chains and compasses. You know about it. You studied it once, in your second year, as a curiosity. Here it is, under the tyres, made of gravel: a grid laid over a continent by people who'd never seen it.
+You sleep well. You run on Saturdays, round the lakes at Brabrand, eight kilometres, the way you have for ten years, and at the top of the hill by the motorway bridge your heart does a small hard double thump, once, like someone knocking twice on a door, and you stop and put your hand on your chest and stand there for a moment, breathing.
 
-"This is it," says Linda, and stops the car.
+It's nothing. It's happened before. Everybody's heart does that.
 
-A white farmhouse with a deep porch, too big for one person, with the blinds down. A red barn, faded to pink. A machine shed. Two steel grain bins. A windbreak of old cedars on the north side, dark and dense, planted, Linda says, by Jens Peter in 1912 against the winter wind. A mailbox on a post at the end of the drive that still says *OVERGAARD* in hand-painted letters, flaking. And all around, to the horizon in every direction, the land: soybean stubble and standing corn, brown and gold, flat and very slightly rolling, like a sea in a calm.
+You run home.
 
-Kevin Rasmussen is there, by arrangement: a quiet man of fifty in overalls, with a pickup. He's leased the land since 2009. He walks you along the field edge. He shows you the tile drains Harold put in in the 1950s, and a corner where the soil is darker, *always the best yields, right here*, and the stone where Jens Peter's first sod house stood, a square of grass with a lilac bush planted at one corner, still alive.
+* [Continue](c10-trip-check)
 
-"Dot planted that," says Kevin. "For her grandmother. Said the old lady wanted a lilac by the door like back in Denmark." He looks at you sideways. "You're the one from where they came from?"
+:: c10-echo
+On Tuesday the twenty-second, at 10:40, you lie on your left side on a narrow couch in a darkened room in the cardiology outpatient department at Aarhus University Hospital, Skejby, with your shirt off and a cold blob of gel on your chest, while a sonographer called Rikke presses a probe between your ribs and watches a grey fan-shaped image on a screen that you can't see from where you're lying.
 
-"Near there. Vigsø's on the coast. North-west Jutland."
+Mette is in the corridor outside. She's in her ward-sister jacket, because her ward is two corridors away and she came straight from a meeting, and she's sitting very upright on a plastic chair with her hands in her lap. You could see her through the door when you came in. She saw you seeing her, and smiled, the professional smile, and you knew exactly how frightened she was.
 
-"Lot of wind?"
+The scan takes forty minutes. Rikke doesn't say anything except *breathe in, hold it, breathe out, turn a little more on to your side*, and *you'll feel some pressure*, and once, *that's lovely, thank you*, which you know she says to everyone. The machine makes a sound like wind in a tunnel when she switches on the Doppler, *whoosh*, *whoosh*: your blood, going round, made audible. You listen to it. You've never heard it before. Forty-nine years.
 
-"All the time."
+Then the cardiologist comes in: a man in his fifties called Dr. Andreasen, with grey hair and very clean glasses, who looks at the screen for a long time without speaking, and then turns on the light, and sits on a stool, and asks Mette to come in, because he's seen her name on your file as next of kin and he knows who she is.
 
-Kevin nods. "Same here," he says, as if that settled something between you, and it does.
+"It's what you were worried about," he says. Plainly, kindly, with no delay. "Hypertrophic cardiomyopathy. A thickening of the wall of the heart, here." He draws on a piece of paper: a heart, a wall in the middle of it, a measurement. "The septum. Normal is up to about eleven or twelve millimetres. Yours is seventeen."
 
-You stand by the lilac in the wind for a long time. You take a photograph of the stubble and the windbreak and the white house, and then another, and then you put the phone away and just look. *Det er her det står.* This is where it is. The opposite of a church book. The thing itself.
+You hear Mette breathe in.
 
-In the afternoon Linda takes you to the cemetery behind the Lutheran church, on a little rise above the town: neat rows of grey and pink granite, a flagpole, mown grass. *JENS P. OVERGAARD 1881–1957. KAREN M. OVERGAARD 1885–1961.* Harold and his wife beside them. And at the end of the row, new, the earth still settling, a small flat stone set in the grass: *DOROTHY E. OVERGAARD 1941–2026. TEACHER.*
+"It's mild," he says. "I want to be clear. It's on the mild side. Your heart is pumping well. There's no significant obstruction. Your ECG has the changes we'd expect. You've probably had it all your life without knowing." He puts the pen down. "Most people with what you have live normal lives, to a normal age. Most. We'll monitor you, once a year. We'll put a monitor on you for forty-eight hours to look at the rhythm. We'll talk about sport: not marathons, not heavy weights. We'll take a blood sample for the genetic test, to find the exact variant." He looks at you. "And that's the part I need to talk to you about properly."
 
-Just that. *Teacher.*
+You know what he's going to say. Mette told you in the kitchen at two in the morning in August.
 
-"She taught third grade in Harlan for forty-one years," says Linda. "Half the county learned to read from Dot. She never married. She came back out here every weekend to the old place and read in the porch swing." She wipes her eyes, briskly. "She'd have been embarrassed by all this. All of us. Coming out of the woodwork. Cousins from Denmark."
+"It's dominant," says Dr. Andreasen. "Each of your children has a fifty percent chance of having inherited it. We'll offer them screening: an ECG and an echo, and the genetic test once we know your variant. Most children who carry it are fine. But we want to know. Some things it changes: sport, especially. And one or two things it matters for very much to know in advance." He pauses. "And your other biological relatives. Siblings. Half-siblings. I understand from your GP that there are — some."
 
-"Would she?"
+"Twenty-three," you say. "That we know of."
 
-Linda thinks about it. "No," she says. "No, actually. She'd have made us all coffee and asked what we were reading."
+Dr. Andreasen takes off his clean glasses and looks at you, and for a moment he isn't a cardiologist but a man in his fifties who has just been told something astonishing.
 
-* [Continue](c10-iowa-auction)
+"Then we have some letters to write," he says.
 
-:: c10-iowa-auction
-At midnight, in Linda's spare room, under a quilt with a pattern called *Tumbling Blocks* that Linda's grandmother made in 1938, you ring home. It's seven in the morning in Viby.
+---
 
-Mette answers. Behind her you can hear Magnus, who came home on the train last night, singing, badly, and the scrape of chairs, and Ida's voice, sleepy, saying *oh my God*. Mette turns the phone round. On the screen, in the kitchen, in the grey Danish morning, is the table with the flag on it and the cake with eighteen candles and your daughter in her dressing gown with her hair everywhere, blinking.
+Outside, in the corridor, Mette walks beside you to the lift without saying anything at all. In the lift, between the second floor and the ground, she takes your hand and holds it so hard that it hurts.
 
-You sing. On your own, in a spare room in Iowa, in a whisper so as not to wake Gary, to a phone. *I dag er det Idas fødselsdag.* All the verses.
+In the car park, by the car, in the rain, she says: "Seventeen millimetres."
 
-Ida laughs. "You're whispering."
+"Mild. He said mild."
 
-"Gary's asleep."
+"I know what he said." She's crying, suddenly, standing by the car in the rain in her ward-sister jacket, with her lanyard on, and she doesn't wipe her eyes. "I've spent twenty-five years looking at echoes, Søren. Seventeen millimetres is mild. I *know* it's mild." She holds on to the car door. "It's not you. You'll be fine. It's — " She stops.
 
-"Who's Gary?"
+"Ida and Magnus."
 
-"Linda's husband. He makes pancakes."
+"Ida and Magnus," says Mette.
 
-"*Far*," says Ida. And then she's quiet for a second, looking at you on the screen, a small bright rectangle of her father in a quilt in the dark. "Is it nice? The farm?"
+You stand in the car park at Skejby in the rain. And you think, for the first time all year, not about the dead, not about Aksel or Inger or Peder Nielsen of the marsh or Dorothy who never saw the sea, but about a man you never met in a white coat on the first floor at Nørregade 31 in Holstebro, with yellow chairs in the waiting room, and kind confident eyes, and your ears, and a thickened septum he probably never knew he had, who said *a medical student from Aarhus, healthy, clever*, twenty-three times, and passed this to all of you, and to your children, and theirs.
 
-"It's—" You don't know how to say it. "There's a lilac. By where the first house was. Dot planted it for her grandmother."
+And you're angry. For the first time. Properly, physically, in your chest, which has seventeen millimetres in it. Not at Poul. Not at Karen. At him.
 
-"Take a picture of it for me."
+"When do we tell them?" says Mette.
 
-"I have."
+* [Tonight. Both of them. Magnus on the phone.](c10-tell-kids) | If you tell Ida and Magnus tonight
+* [After Iowa. When we know the variant. When there's something to *do*.](c10-wait-kids) | If you wait to tell them until there's a plan
 
-"Take another one," says Ida. "In the morning. When it's light. For my SRP." She smiles, the whole face. "Thanks for singing. You were really bad."
+:: c10-tell-kids
+"Tonight," you say. "Both of them. Before they hear it from a group chat. Before they google it."
 
-She blows the candles out, on the screen, in one go. Then the phone goes back to Mette, who looks at you for a moment from four thousand miles away, and says, gently, "Go to sleep. Big day." And hangs up.
+Mette nods. She wipes her eyes, finally, with the back of her hand. "Tonight."
 
-You don't sleep much.
+You tell them at the kitchen table, at seven, with Magnus on the laptop propped against the fruit bowl, in his room in Copenhagen with a poster of a bridge behind him. Mette does most of it. She's better at it; she's done it a thousand times on the ward, to other people's children. Plain words. *Your father has a heart condition. It's mild. He'll be fine. It's inherited. There's a fifty-fifty chance each of you has it too. Most people who have it are fine. We'll get you checked. Soon. Both of you.*
 
-At ten in the morning, in Elk Horn's community hall, a low brick building with a flag and a basketball hoop and a kitchen hatch where the Lutheran ladies are selling coffee and *æbleskiver* for a dollar, about sixty people sit on folding chairs. Farmers in caps, mostly. A few women. A man from a bank in Des Moines in a suit, who sits at the back and doesn't take his coat off. Linda and Gary and you in the third row. Mark Christensen, in the ducks tie, by the wall. The auctioneer, at a table at the front with a microphone, is a big cheerful man in a cowboy hat who reads the legal description of the land in a voice like a hymn: *the Northeast Quarter and the East Half of the Northwest Quarter of Section Twenty-Two, Township Seventy-Eight North, Range Thirty-Seven West of the Fifth Principal Meridian*.
+Ida listens with her hands flat on the table. Magnus listens on the screen with his chin on his fist.
 
-You know what all of it means. Every word. You've never in your life been so moved by a legal description.
+"From *him*," says Ida, when Mette has finished. "From LM."
 
-It takes eleven minutes. The bidding starts at nine thousand dollars an acre. Kevin Rasmussen bids, quietly, by touching the peak of his cap. The man from the bank in Des Moines bids by raising a numbered card. At eleven thousand the man from the bank stops. At eleven thousand four hundred and fifty the auctioneer says *going once, going twice*, and looks round the hall for a long, theatrical moment, and brings his hand down on the table, *SOLD*, and the hall applauds, and Kevin Rasmussen takes his cap off and puts it back on again and shakes about twenty hands.
+"From him," you say.
 
-"Dot would have been pleased," says Linda, crying again. "She liked Kevin."
+Ida is quiet. Then she says, "Okay," the way she says it when she's decided to be practical about something rather than cry. "What's the test? An echo? Like you had? Can I have it soon? Like, next week?"
 
-You do the arithmetic without meaning to: two million seven hundred and forty-eight thousand dollars. You think of Jens Peter with eleven dollars and a trunk. You think of the lilac.
+"Probably not before. But soon."
 
-At eleven in Iowa, six in the evening in Viby, you go out into the parking lot behind the community hall, into the wind, and ring home again. It's the party. You can hear it: twenty voices, Lene's laugh, the clink of glasses, someone playing music from a speaker. Mette holds the phone up and turns it round, and for a few seconds you see your living room full of people, Bent in his good jacket in the armchair, Ida's friends, a banner, candles, and somebody shouts *hej Søren!*, and then the connection freezes on a blurred picture of Ida, mid-laugh, turning away to someone you can't see.
+"Okay." She looks at her hands. "Medicine," she says. "I was going to do medicine anyway." And then she laughs, high and wobbly, and Magnus on the screen laughs too, and says, "*Typical*, she gets a career out of it," and Ida throws a grape at the laptop, and it's going to be all right, or it isn't, but tonight at the kitchen table it is.
 
-The call drops. You try again. It rings and rings. They don't hear it, in the noise.
+* [Continue](c10-trip-check)
 
-You stand in the parking lot in Elk Horn, Iowa, with the phone in your hand, by a pickup truck with a bumper sticker that says *GOD BLESS AMERICA — OG DANMARK*, and you think: *you chose this. You chose the land.*
+:: c10-wait-kids
+"After," you say. "When we know the variant. When there's an appointment, a date, something to do. Not just *fifty percent* and nothing to do with it."
 
-You don't regret it. You're nearly sure.
+Mette looks at you for a long moment.
 
-* [Continue](c10-linda-line)
+"That's what my patients' husbands always say," she says. "*When there's something to do.*" She opens the car door. "And then the children find out from a cousin."
 
-:: c10-after
-You don't book the auction. You book the week after: Monday the fifth to Friday the ninth, Billund, Amsterdam, Omaha. Linda writes back within the hour: *Of course!! Even better, you can see it all quiet!! Kevin says you can walk the land anytime, it'll be his by then but he says it's still "the Overgaard place" and always will be!*
+But she lets you have it. She doesn't tell them. She goes back to her ward and her inspection binder, and you go back to work, and that evening at dinner Ida talks about the Mødrehjem and Edith and her SRP, and Magnus texts a photograph of a bridge he's designing for a course, and neither of them knows that their father has seventeen millimetres in his chest, and that each of them has a coin in the air.
 
-You tell Mette that evening. She's at the sink. She turns round with her hands wet and looks at you for a long moment, and then she smiles, and says, "Good," and turns back to the sink, and says it again, quieter, to the dishes. *Good.*
+You lie awake that night. Mette doesn't.
 
-@set IOWA
+* [Continue](c10-trip-check)
 
-* [Continue](c10-birthday)
+:: c10-trip-check
+And then it's the twenty-sixth.
 
-:: c10-home
-You write to Linda on Friday evening. *Thank you so much. I can't come. It's my daughter's eighteenth birthday on the third. I'd love to see it one day. Please take a photograph of the lilac, if there is one; Karen always said there'd be a lilac.*
+* [Continue](c10-flight) if IOWA
+* [Continue](c10-home-sept) unless IOWA
 
-You don't know why you wrote the last sentence. Karen never said anything about a lilac. Or she did, once, on a good morning, and you've forgotten when.
+:: c10-flight
+Copenhagen airport at seven in the morning on a Saturday in September is full of people going somewhere warm. You aren't going anywhere warm. You're going to the middle of North America, to the deepest soil in the world, to a courthouse in a town of five thousand people, to stand in a room while a judge decides, on paper, that your mother is your mother's grandfather's brother's granddaughter's heir.
 
-Linda writes back on Saturday, at 04:12 her time, which means she was up early or never went to bed. *Oh Søren, of course!! Family first, always!! And there IS a lilac!!! Dot planted it by where the old sod house stood. I will take a hundred pictures!!!*
+Nine and a half hours to Chicago, over Norway and the top of Scotland and the grey Atlantic and the white emptiness of Greenland, which you look down on through a gap in the clouds for twenty minutes with your forehead against the window, the ice going on and on. Jens Peter did this in eleven days, in 1903, in steerage on the *Oscar II*, with a trunk. You do it with a meal tray and a film you don't watch.
 
-* [Continue](c10-birthday)
+* [Continue](c10-flight-alone) if LATE3
+* [Continue](c10-flight-ida) unless LATE3
 
-:: c10-birthday
-On Saturday the third of October, at seven in the morning, you're in the kitchen in your socks with Mette and Magnus, who came home on the train last night, with the flag on the table and the cake with eighteen candles, and you sing *I dag er det Idas fødselsdag*, all the verses, badly, while Ida stands in the doorway in her dressing gown with her hair everywhere, pretending to be embarrassed, and isn't.
+:: c10-flight-ida
+And you're not alone. That's the difference. Ida is in the window seat, with her laptop open on her tray table, transcribing her grandmother's interview from June with headphones on, word by word, *the sand came in under the porch door*, and every so often she takes the headphones off and says *far, look* and points down at the ice, or the sea, or a ship, the size of a grain of rice, crossing it.
 
-She blows the candles out in one go. Then she opens her presents at the table, in the grey light, with her knees up on the chair. From Magnus, a book about Danish emigration with a sticky note on the cover: *for the SRP (I read the first chapter, it's sad)*. From Mette, earrings. From you, a framed print you had made at the copy shop on Viby Torv: the 1844 survey map of Holstebro Landsogn, with matrikel number 14d, *Huset ved Kjæret*, the house by the bog, outlined very faintly in pencil, and next to it, the same field from the air, last summer, a greener rectangle in the maize.
+Over Greenland she falls asleep against your shoulder, for an hour, with her mouth open, the way she did on the drive back from Utrecht when she was four.
 
-Ida looks at it for a long time.
+* [Continue](c10-omaha)
 
-"That's the Kjærs," she says.
+:: c10-flight-alone
+You're alone. You have a window seat and nobody to point at the ice with.
 
-"That's the house the name comes from."
+Over Greenland you take out your phone, in flight mode, and look at the photograph Ida sent you at the airport, of herself at the kitchen table in Viby at six in the morning in her pyjamas, holding up a sign she'd made on the back of a cereal box: *PHOTOGRAPH THE TRUNK*. You look at it for a long time.
 
-"Even if—" She stops. She looks at the map. "It's still the name. It's still where the name comes from."
+* [Continue](c10-omaha)
 
-"Yes."
+:: c10-omaha
+O'Hare. Immigration, an hour. A small plane to Omaha, full of men in baseball caps, over a country that from five thousand metres is exactly the graph paper you looked at on your screen in May: squares, one mile by one mile, roads along every edge, all the way to the horizon, the corn standing yellow and brown and ready, the soybeans gone gold, the grain bins silver in the late sun. You stare at it out of the window the whole flight. You've spent your life drawing boundaries. You've never seen a country that was drawn before it was settled, with a ruler, from the sky.
 
-"Then I'm putting it over my bed," says Ida, and does, that afternoon, and it's still there in January.
+A rental car at Omaha airport, enormous and white. Across the Missouri into Iowa in the dark, an hour east on the interstate, and then off it, north, on a two-lane road through fields so black and so huge and so flat that the headlights fall off the edge of the world on either side, and then a water tower with a name on it, lit from below, and a Danish windmill, turning slowly, lit up in red and white, in the middle of the dark prairie, exactly as Ida said it would be.
 
-In the evening the house fills up. Lene and Jesper drive up from Odense with Freja; Oliver can't come, he's on a course. Bent comes from Holstebro in his good jacket and sits in the armchair in the corner all evening and tells Ida's friends, who are eighteen and bored and polite, about driving lorries to Italy in 1978. Ida's friends from Katedralskolen, a handball girl, a boy who plays the cello. A banner Magnus printed at DTU that says *18!* in a font he made himself. Candles. Mette's lasagne, the big one.
+*ELK HORN.*
 
-At 17:40 your phone buzzes on the counter. Linda, from Elk Horn, where it's twenty to eleven in the morning.
+---
 
-```phone Linda S. Haugaard
-Linda [17:40]: SOLD!!! Kevin got it!! $11,450/acre!!! The whole hall clapped!! Dot would have been SO pleased, she liked Kevin!!
-Linda [17:41]: [photo: a community hall, folding chairs, a man in a cowboy hat at a microphone, a man in a cap shaking hands]
-Linda [17:44]: And here's your lilac!! ❤️🇩🇰🇺🇸
-Linda [17:44]: [photo: a lilac bush, leafless, on a square of grass in a stubble field, with a white farmhouse behind it and a dark windbreak of cedars]
+The motel is on the edge of town, by the windmill. You sleep for eleven hours.
+
+* [Continue](c10-elkhorn)
+
+:: c10-elkhorn
+In daylight, Elk Horn is six hundred people, one main street, a grain elevator, a Lutheran church with a white steeple, a café, a bank, a post office, a school, the windmill, and the Museum of Danish America: a long low modern building of wood and glass on a rise at the edge of town, which looks like it was flown in from Copenhagen and set down in a cornfield.
+
+The street names are American: Main, College, Washington. The surnames on the mailboxes and the shop fronts are Danish: Jensen, Petersen, Nielsen, Christensen, Rasmussen, Hansen. There's a Danish flag on a flagpole outside the bank. The café sells *æbleskiver* with raspberry jam, and coffee in mugs the size of buckets, and a woman at the counter says *goddag* to you in an accent from 1903 before you've opened your mouth, because she's heard you talking in the street.
+
+Linda meets you at the museum at nine.
+
+She's sixty-three, round and quick and grey-haired, in jeans and a sweatshirt that says *DANISH AND PROUD* in red, and she comes out of the glass doors towards the car park with both arms already out, and hugs you before you've closed the car door.
+
+"*Søren!*" she says. She's crying. She's been crying, you'll learn, more or less continuously since Mark Christensen rang her on Tuesday. "Oh my gosh. Oh my *gosh*. Look at you. You've got the *nose*!"
+
+"So I'm told."
+
+"*Dot* had that nose!" She holds you at arm's length. "Mark told me. On Tuesday. About my great-grandma. Anna's mom and dad, the Sørensens. I've been doing genealogy at this museum for nineteen years, Søren, I've done a hundred families, and I never once did my own past my grandma, because I thought I *knew*." She laughs and cries at once. "We're cousins! We're heirs! To *Dot*! I sat on my porch and cried for an hour and my husband thought somebody died!"
+
+"Somebody did," you say, before you can stop yourself.
+
+Linda stops. Then she laughs again, wetly, and says, "Well, that's true," and takes your arm, and leads you inside.
+
+* [Continue](c10-museum)
+
+:: c10-museum
+The trunk is in a glass case in the main gallery, in a section about the crossing.
+
+It's smaller than you imagined. Wooden, painted dark green, with iron bands and a curved lid and a hasp for a padlock, worn pale at the corners where hands lifted it on and off carts and ships and trains for three thousand miles. On the lid, in white paint, in careful capitals that a fisherman's son from Vigsø painted in the spring of 1903, maybe at the kitchen table, maybe by the light of the window his sister Ane Marie sat at:
+
+*J. P. OVERGAARD*
+*ELK HORN, IOWA*
+*AMERIKA*
+
+*Amerika.* With a *k*. Danish spelling, on the lid, as if he couldn't quite believe it either.
+
+You stand in front of it for a long time. Linda stands beside you and doesn't say anything, which, you'll learn by the end of the week, is not easy for Linda.
+
+Beside the case, on the wall, a photograph: a young man in a cap and a too-big jacket, standing on a dock with the trunk at his feet and a crowd of other emigrants behind him and the side of a ship, black and enormous, rising out of the frame. *Jens Peter Overgaard (1881–1957) before departure, Copenhagen, April 1903. Gift of Dorothy Overgaard.*
+
+He's got the nose.
+
+* [Continue](c10-museum-photo) if LATE3
+* [Continue](c10-museum-ida) unless LATE3
+
+:: c10-museum-ida
+Ida photographs it from every angle, then puts her phone away and just stands in front of the glass with her hands in her pockets.
+
+"He was twenty-one," she says. "Younger than Magnus."
+
+Then she gets out her notebook, the black hardback one with squared paper that she bought, you notice now, at the same stationer's as yours, and writes, in block capitals: *J.P. OVERGAARD. KISTE. MUSEUM OF DANISH AMERICA, ELK HORN. SET 27.9.2026.* And under it, after a moment: *HVAD STÅR DER IKKE: Hvordan han havde det.* What it doesn't say: how he felt.
+
+You see her write it. You don't say anything. You don't trust your voice.
+
+* [Continue](c10-genealogy)
+
+:: c10-museum-photo
+You photograph it, from every angle, for Ida, with the painted lid in the middle of the frame, *AMERIKA*, the way she asked, and send it to her before you've even left the gallery, at 09:40 Iowa time, which is 16:40 in Aarhus, where she's in a maths lesson.
+
+She answers in eleven seconds. *!!!!!!!* And then: *the K. he spelled it with a K.* And then: *thank you far. ❤️ is he smiling in the photo by the ship?*
+
+You look. He isn't. He's twenty-one and about to cross the Atlantic, and he's trying to look like a man.
+
+* [Continue](c10-genealogy)
+
+:: c10-genealogy
+Then the Genealogy Center, upstairs, where Linda works: a long room with tables and computers and shelves of bound church records from Danish-American congregations, and filing cabinets of family files donated by a century of Danish-Americans, and a view from the window over the town and the windmill and the fields running away flat and gold to the edge of the sky.
+
+And Dot's box.
+
+Linda brings it out from the back room: a grey archival box, the same kind as Aksel's in Viborg, with a label: *OVERGAARD FAMILY PAPERS. Gift of Dorothy Overgaard, 2017.* "She gave it with the trunk," says Linda. "She said, *when I'm gone, somebody from Denmark will come for this.* We all laughed." Linda's face crumples. "She said it like a joke."
+
+Inside: letters. A hundred of them, maybe more, in bundles, in Danish, from Vigsø and Hanstholm and Thisted, 1903 to 1975, to Jens Peter and Anna and then to Harold and Evelyn. From Christen, your great-grandfather, in a big slanting fisherman's hand. From Ane Marie, Mette's great-grandmother, small and neat. From Søren Peder, a single postcard, from Buenos Aires, 1908, with a picture of a steamship and three words: *Har det godt. S.P.* Doing well. From Niels, your morfar, in the fifties and sixties, the other side of the correspondence you have the 1962 half of.
+
+And photographs. The confirmation photographs Harold thanked Niels for in 1962: two of them, which aren't of Karen at all. A boy and a girl, in their best clothes, in front of the church at Hansted, solemn. On the back, in your morfar's hand: *Villy og Kirsten, konfirmeret 1962.*
+
+Villy. Holger's brother Villy, born 1942, who remembers the German chocolate. And his cousin. Your morfar sent Iowa photographs of Mette's family's confirmation.
+
+You laugh out loud in the Genealogy Center of the Museum of Danish America in Elk Horn, Iowa, at ten in the morning, with Dot's box open in front of you, and Linda looks at you in alarm, and you can't explain, not yet, not in English, so you just shake your head and hold the photograph up and say "My wife's uncle," and Linda says "Oh my *gosh*," without understanding at all, and that makes you laugh even more.
+
+*Whose confirmation?* you wrote on a Spar receipt in January, in a holiday flat in Humlum. *Konfirmation 1962 — hvis?*
+
+Now you know.
+
+* [Continue](c10-farm)
+
+:: c10-farm
+In the afternoon, Linda drives you out to the farm.
+
+North of town, on a gravel road that runs dead straight along a section line between walls of standing corn, two metres high, brown and dry and rattling in the wind, ready for the combine. You can't see over it. It's like driving down a corridor. Then a gap, a crossroads, another gravel road, another corridor. Linda counts the miles. "One, two, and that's Nielsen's corner. Harold bought it in '61. And that's the old place."
+
+The white farmhouse. On the south line by the road, exactly where it is on the 1918 plat and the aerial photograph, a two-storey white wooden house with a porch, the porch, and a red barn, and a silver grain bin, and a windbreak of dark cedars on the north and west, planted in rows by somebody in about 1910 to stop the wind. The house is empty. The curtains are still up. There's a For Sale sign by the mailbox, a professional one, with a realtor's name from Harlan, and a smaller sign under it: *Estate Auction, October 17*.
+
+You get out of the car. Linda stays in it.
+
+You walk up the gravel drive to the porch, and you stand at the bottom of the four wooden steps where a girl of twenty-one sat in 1962 with her hand up against the sun.
+
+You don't go up. You sit down on the bottom step.
+
+The wind comes across the prairie from the west, steady and warm, smelling of dust and dry corn, and rattles the cornstalks, and moves the cedars, and the grain bin ticks as it cools. There's a hawk, high up, turning. There's no other sound at all. No sea. Eight thousand kilometres from the nearest sea, in every direction, it feels like. You think about Jens Peter, who grew up on a beach where the sand ate the farms and the sea took the boats and the wind never stopped, and who came here and planted cedars against the wind and lived out his life eight thousand kilometres from water, and never went back. You think about his granddaughter, who taught English in Harlan for thirty-seven years and always meant to see the North Sea, and sat on this step, and never went.
+
+You get your phone out, and you open the recording from June. Ida's recording, at Fjordglimt, under the birch tree. You find the place, forty-one minutes in.
+
+*The sand came in under the porch door,* says your mother's voice, thin and clear, on a porch step in Iowa. *My mother swept it every Saturday. And by Sunday it was back.*
+
+You sit on Dorothy's step and listen to the sea in your mother's voice until it ends.
+
+* [Continue](c10-hearing)
+
+:: c10-hearing
+The Shelby County Courthouse in Harlan is a red sandstone building from 1893 with a clock tower and a dome, in the middle of a town square, surrounded by a bank, a pharmacy, two diners, a hardware store and a statue of a Civil War soldier. Inside: marble floors, oak doors, a smell of floor polish and old paper exactly like the archive in Viborg. Courtroom 2 is on the second floor: high windows, oak benches, a flag, a seal, a judge's bench raised up like a pulpit.
+
+At ten o'clock on Thursday the first of October there are eleven people in it. The judge: a woman of about sixty with reading glasses on a chain, like Anne-Marie Dahl. A court reporter. Mark Christensen, the administrator, who turns out to be a tall shy man of fifty with a crew cut and a bow tie, and who shakes your hand in the corridor beforehand and says, *the famous Mr. Kjær*, and blushes. Linda, in a dress, with her husband, Dale, a retired farmer with hands like Holger's. Three people from the other Iowa line, Evelyn's side, two brothers and a sister in their seventies from Council Bluffs, who look at you with frank curiosity. A young lawyer from Des Moines representing the Copenhagen firm's clients, Holger among them. You, in your funeral shirt, in the front row.
+
+It takes forty minutes.
+
+The judge reads the file. She reads it carefully, with the glasses on the end of her nose; you can see her turning pages. She asks Mark Christensen four questions about the great-grandparent sets and one about the apostilles. She asks the young lawyer from Des Moines whether his clients dispute any of the proposed shares; he says no. She asks if anyone present wishes to be heard.
+
+Linda stands up.
+
+"I just want to say," says Linda, in a shaky voice, "that Dot would have been so happy. That they came. From Denmark. She always said they would." She sits down, very red. Dale puts his arm round her.
+
+The judge looks at Linda over her glasses for a moment, not unkindly. Then she looks at you.
+
+"Mr. Kjær," she says. "I understand you have come a long way, on behalf of your mother."
+
+She's looking at you over her glasses, waiting.
+
+You stand up. You don't know what you're supposed to say. You say the only thing you're sure of.
+
+"Yes, Your Honour. My mother would have liked to be here. She can't. She remembers the ham."
+
+There's a pause. The court reporter types it. Then the judge, very slightly, smiles.
+
+"The court finds," she says, "that the heirs at law of Dorothy E. Overgaard are as set out in the Administrator's report of September 14, and that the shares are as stated therein." She signs something. "Thank you all for coming. Some of you a very long way." She looks at you again, over her glasses. "I hope you'll take her something back."
+
+That's all. Forty minutes. You're your mother's mother's grandfather's brother's granddaughter's heir's son and guardian, or next of kin, and it's on paper now, in a courthouse in Iowa, signed. *Determination of heirship.*
+
+On the steps outside, in the October sun, with the clock tower striking eleven over your head, Linda hugs you again, and the Council Bluffs cousins shake your hand and ask if you know a Jens Christensen in Aalborg, and Mark Christensen says *the money will take some months; there's the auction, and the accounts; I'll write*, and you thank him, and he blushes again.
+
+And then there's nothing to do. You stand on the steps of the Shelby County Courthouse in Harlan, Iowa, with the money decided and the farm for sale and a flight from Omaha at four.
+
+* [Continue](c10-iowa-end)
+
+:: c10-iowa-end
+You fly home overnight. Omaha, Chicago, the dark Atlantic, the dawn over Scotland. Copenhagen at 09:40 on Friday the second. The train across Zealand and Funen and the bridges, Aarhus at two. The bus to Viby. The front door.
+
+* [Continue](c10-home-ida) if LATE3
+* [Continue](c10-home-mette) unless LATE3
+
+:: c10-home-ida
+The house is empty when you get in. Mette's at work; it's the last day of the inspection. Ida's at school.
+
+You put your bag down in the hall, under the cupboard with the coats, and stand there. On the kitchen table there's a note in Ida's handwriting, on the back of the cereal box with *PHOTOGRAPH THE TRUNK* on the front: *welcome home. did you photograph the k? Mor's inspection was today. she's been up since 4. be nice. I.*
+
+You read it twice. *She's been up since 4.*
+
+Mette comes home at six. She's grey with tiredness. She stands in the kitchen doorway in her ward-sister jacket and looks at you, back from Iowa, standing by the cooker with a pan of something you've made because you couldn't think what else to do, and for a moment she doesn't say anything.
+
+"How was it?" you say.
+
+"Good," she says. "They said good. They said *exemplary staffing management under difficult conditions*." She puts her bag down. "I came home on Monday and Tuesday and Wednesday to an empty house and practised telling you."
+
+"I'm sorry."
+
+"I know you are." She comes and puts her forehead against your shoulder, the way she does when she's too tired to hold her own head up. "Tell me about Iowa. And then I'll tell you about the inspection. And then I'm going to sleep for a week."
+
+You tell her about the trunk with the *k*, and the step, and the courtroom, and *she remembers the ham*. She laughs at the ham. She falls asleep on the sofa during the bit about the Council Bluffs cousins, with her shoes on.
+
+You sit beside her. You did go. You'd do it again. And she came home on Monday and Tuesday and Wednesday to an empty house. Both things. The church books taught you that: the crossed-out name and the name written over it, side by side, both of them true.
+
+* [Continue](c10-settle)
+
+:: c10-home-mette
+Mette's car is in the drive. It's two in the afternoon on a Friday and her car is in the drive. You come in through the front door with your bag and she's at the kitchen table, in her ward-sister jacket, with a bottle of champagne in an ice bucket that you didn't know you owned, and two glasses, and Ida, home early from school, with a third.
+
+"*Exemplary*," says Mette, before you've put your bag down. "*Exemplary staffing management under difficult conditions.*" She's grinning. "I came home early. I told Hamid he was in charge. Pour the champagne."
+
+You pour the champagne. You drink it at the kitchen table at two in the afternoon, the three of you, and she tells you about the inspection, every minute of it, and you tell her about Iowa, the trunk with the *k* and the step and the courtroom and *she remembers the ham*, and she laughs so much at the ham that she has to put her glass down.
+
+"You're home on a Friday," she says, at the end. "You said Friday."
+
+"I said Friday."
+
+"You did." She leans over and kisses you. "Welcome home, surveyor."
+
+* [Continue](c10-settle)
+
+:: c10-home-sept
+You don't go to Iowa. You stay. You're there in the evenings, all through the inspection week, at the kitchen table, when Mette comes home at seven grey with tiredness and wants to tell someone, and you're the someone.
+
+On Thursday the first of October, at ten o'clock Iowa time, five in the afternoon in Aarhus, you're in the office at work, watching the clock. At 17:42 your phone buzzes.
+
+```email
+From: Mark A. Christensen
+To: Søren Kjær
+Subject: Determination of heirship — order entered
+
+Dear Mr. Kjær,
+
+The court entered its order this morning. The heirs and shares are as set out in my report; your mother's one-eighteenth share is confirmed. The farm goes to auction on October 17. I expect distribution early in the new year.
+
+Mrs. Linda Haugaard spoke briefly. She said Dot would have been happy that the Danish family were found. I thought you would want to know.
+
+Sincerely,
+Mark A. Christensen
 ```
 
-You look at the lilac on the small bright screen in the middle of the birthday, with the music and the voices and Bent's lorry story and the smell of lasagne. A bare grey bush in a square of grass in Iowa. Four thousand miles away. Somebody planted it so that somebody else would have a lilac by the door, like back in Denmark.
+And at 18:05, from Linda, eleven photographs, without a message: the courthouse in Harlan with its clock tower; a courtroom with oak benches and a flag; a white farmhouse with a For Sale sign; a porch, empty, four wooden steps; a gravestone in a cemetery, new, beside an older one, *HAROLD J. OVERGAARD 1910–1988*; and a dark green trunk in a glass case, its lid painted in careful capitals: *J. P. OVERGAARD · ELK HORN, IOWA · AMERIKA.*
 
-You show Ida. She takes the phone and looks at it for a long time, in the middle of her party, and then she sends it to herself, and gives you the phone back, and says, "For the SRP," and goes back to her friends.
+With a *k*.
 
-* [Continue](c10-after-fly) if IOWA
-* [Continue](c10-linda-email) unless IOWA
+You send that one to Ida. She answers in eleven seconds. *!!!!!!!* And then: *the K.*
 
-:: c10-after-fly
-On Monday the fifth you fly. Billund in the dark, Amsterdam in the rain, and then nine hours over Greenland and Canada, and then Omaha, flat and gold and enormous, under a sky bigger than the sky over Thy, which you didn't think was possible.
+That evening, Mette comes home at seven, grey and triumphant: *exemplary staffing management under difficult conditions*. You open a bottle of champagne you didn't know you owned. She tells you every minute of it. You listen to every minute.
 
-Linda is at the bottom of the escalator with a sign that says *SØREN KJÆR* in black marker, the Ø done very carefully, as if she'd practised it on a separate piece of paper first. She's sixty-three, small and round and quick, in a red fleece with the museum's logo on it, and she hugs you completely, the way Americans do, before you can put your bag down.
+* [Continue](c10-settle)
 
-"You've got the Overgaard nose!" she says. "Gary, look, he's got Dot's nose!"
+:: c10-settle
+That weekend, the first weekend in October, you sit in the office on Saturday morning with the blue folder open and the wall in front of you, and you do the sums.
 
-On Tuesday she drives you to the old place, four miles south-west of town, down a gravel road that runs dead straight between sections, a mile apart, the way the land was surveyed in the 1850s. A white farmhouse with the blinds down. A barn faded to pink. A windbreak of dark cedars planted by Jens Peter in 1912. A mailbox that still says *OVERGAARD* in hand-painted letters, flaking. Kevin Rasmussen, who owns it now, as of Saturday, meets you there with his pickup and walks you along the field edge anyway, and shows you the stone where the first sod house stood, and the lilac at its corner.
+Your mother will have money. Not a fortune; enough. Enough for Fjordglimt for as long as she needs it, and the new hearing aids she won't wear, and a better wheelchair. When she's gone, it'll be yours and Lene's. The Struer house is sold. The guardianship is settled. The estate in Iowa is decided. The urn is in the ground by the beech hedge.
 
-"It's yours now," you say.
+Everything on the wall that involves money and paper is done. What's left is people.
 
-"It's the Overgaard place," says Kevin. "Always will be. That's how it works out here. My granddad's place is still the Pedersen place and we've had it since 1931." He looks at the horizon. "Lot of wind where you're from?"
+Bent, who is seventy-five on Saturday the third, tomorrow, and has invited the whole family to the function room at the Hotel Schaumburg in Holstebro for lunch, and doesn't know everything, or does. Hans-Jørgen in Sønderborg, if he's yours to know. Lone's fiftieth in Kolding later in the month. Twenty-three people with your chin, and a cardiologist writing letters to them. Lene, who won't test. Ida and Magnus, who will. Karen in her paper crown. A young man in a German uniform with a scratched collar, and his mother's pencil letter, and a note in a margin that says *witnessed* or *took part* depending on who read it. A man with your ears in an obituary.
 
-"All the time."
+You could stop here. That's the thing you notice, sitting with the blue folder on a Saturday morning in October. You could close the folder. Take the money when it comes, for her care. Go to Bent's birthday and eat the lunch and say nothing new. Leave the dead in their boxes and the living in their own lives. You've found enough. More than enough. Nobody would blame you. You'd be a man who did his duty by his mother and his father's papers and then put the pen down.
 
-"Same here," says Kevin, and that settles something.
+Or you could go on.
 
-You take a photograph of the lilac in the morning light, for Ida. Then you stand there in the wind, by the square of grass, for a long time, not taking anything. *Det er her det står.* The thing itself.
+* [Close the folder. You've done what needed doing.](c10-settlement) | If you decide this is where you stop
+* [Go on. There are still people on the wall.](c10-on) | If you decide to go on
 
-In the afternoon, the cemetery on the rise behind the Lutheran church: Jens Peter, Karen Marie, Harold, and at the end of the row a small new flat stone, the earth still settling. *DOROTHY E. OVERGAARD 1941–2026. TEACHER.*
+:: c10-settlement
+You close the folder.
 
-* [Continue](c10-linda-line)
+You don't take the wall down. You leave it up, the way you'd leave up a finished survey drawing for a while, to look at. But you stop adding to it. You stop logging in. You turn off the green leaf. You go to Bent's seventy-fifth on Saturday and eat roast pork and red cabbage and listen to his speech, and say nothing new, and drive home.
 
-:: c10-linda-line
-On the last evening, at the kitchen table in Elk Horn, with Gary's pancakes for supper because Gary only makes one thing, Linda shows you her own line.
+The money comes in February, by wire transfer, in dollars, to an account in your mother's name, and you sign for it as her guardian or Lise Hjort signs for it as hers, and it pays for Fjordglimt and a better wheelchair and a pair of hearing aids she won't wear. When she dies, in the end, it's divided between you and Lene, and Lene buys a car and you pay off the last of the mortgage in Viby and put the rest aside for Ida's medical school, if she gets in.
 
-It's in a binder. Of course it is. A green one, thick as a church book, labelled *JEPSEN — SØRENSEN — HAUGAARD* on the spine in label-maker tape. She's had it since 1995. She opens it to a page she's marked with a yellow sticky note, which is new: a family group sheet, typed on a typewriter in the nineties and corrected in three colours of pen since.
+You go to the cardiologist once a year. Ida and Magnus are screened; you get the letters; you deal with what the letters say, as families do.
 
-```doc Family group sheet (Linda S. Haugaard's binder, p. 14) · photographed 8 Oct
-| | |
-|---|---|
-| Husband | **Rasmus Jepsen**, b. 1838, Ribe Amt, Denmark; d. 1911, Shelby Co., Iowa |
-| Wife | **Kirsten Lauridsdatter**, b. 1842, Ribe Amt; d. 1919, Elk Horn |
-| Children | Anna (1866–1949), m. **Jens P. Overgaard** 1909 · Christine (1868–1940), m. Peter Sørensen · Hans (1871–1872) · Laurids (1874–1950) · … |
-| Notes (1995) | Anna m. "a Thy man", farmed S.W. of town. *No issue known??* |
-| Notes (pencil, 1998) | ~~No issue~~ son Harold b. 1910. Check. |
-| Notes (red pen, 2026) | **Harold → DOT. HOW DID I NOT SEE THIS** |
-```
+And you leave the rest where it is. Hans-Jørgen and Bent, if they've met, find their own way to each other, with Sunday phone calls and a visit at Christmas, and don't need you for it. The twenty-three meet in Vinderup every August without you, or with you once, and then without. The young man with the scratched collar stays on the wall in the office, with his signature and his mother's pencil, and the note in the margin, whatever it says, stays in the notebook, and you don't take it to anyone.
 
-You look at the red pen for a long time. *HOW DID I NOT SEE THIS.* Thirty-one years. She had it on page fourteen. It was always there.
+You're a man who did right by his mother and his father's papers, and then put the pen down. It's a good thing to be. Many people would envy you.
 
-"Because you weren't looking for it," you say. "You were looking for other people's families."
+Sometimes, at night, you think about the wall. About the lines that go off to the side and end in a name now, not a question mark. About the ones that still end in a question mark.
 
-"That's what Gary said." Linda laughs and wipes her eyes. "He said, *Linda, you're the cobbler's kids with no shoes*. He's a very annoying man." She closes the binder and holds it on her lap with both hands, the way you hold yours. "You know the strange thing? It doesn't feel like money. I know it is. Mark says it's real. But it feels like Dot just—" she looks for the word "—reached out. Like she put her hand on my shoulder. *You too, Linda.*"
+You don't get up.
 
-You think about Hans-Jørgen in his kitchen. About Camilla on the footbridge. About Holger's ceiling. About all the people who've turned up this year in a list or a letter, saying *you too*.
+@end The Settlement
 
-"It's a strange year for that," you say.
+:: c10-on
+You don't close the folder.
 
-"It's a strange year for everybody," says Linda. "Everybody's mailbox is full of cousins." She pats the binder. "But we'll keep each other. Won't we? Whatever the court does. Sundays. I'll write on Sundays."
+You put it on the shelf, finished, with the other blue folder from the estate; that part is done. But you leave the notebook open on the desk, at the page where you wrote, on the first evening in January, your three questions, and later a fourth.
 
-She does. Every Sunday from then on, at about four in the afternoon her time, eleven at night yours, long emails with exclamation marks, about the weather and the museum and Gary's knee and what she's reading. You read them in bed. You always answer.
+*1. Hvad står der? 2. Hvor står det? 3. Hvad står der ikke? 4. Hvem har læst det?*
 
-* [Continue](c10-end)
+What does it say. Where does it say it. What doesn't it say. Who read it.
 
-:: c10-linda-email
-On the Sunday after the auction Linda sends you her own line. A photograph of a page from a binder, a green one, thick as a church book: a family group sheet, typed on a typewriter in the nineties and corrected in three colours of pen since.
+There's a fifth question. You've known it for a while, without writing it. Since the village hall, maybe, or the kitchen in Sønderborg, or the car park at Skejby in the rain, or the step of a white farmhouse in Iowa, or just the drawer under the dishwasher guarantee. You write it now, under the other four, in block capitals:
 
-```doc Family group sheet (Linda S. Haugaard's binder, p. 14) · photo by email, 11 Oct
-| | |
-|---|---|
-| Husband | **Rasmus Jepsen**, b. 1838, Ribe Amt, Denmark; d. 1911, Shelby Co., Iowa |
-| Wife | **Kirsten Lauridsdatter**, b. 1842, Ribe Amt; d. 1919, Elk Horn |
-| Children | Anna (1866–1949), m. **Jens P. Overgaard** 1909 · Christine (1868–1940), m. Peter Sørensen · Hans (1871–1872) · Laurids (1874–1950) · … |
-| Notes (1995) | Anna m. "a Thy man", farmed S.W. of town. *No issue known??* |
-| Notes (pencil, 1998) | ~~No issue~~ son Harold b. 1910. Check. |
-| Notes (red pen, 2026) | **Harold → DOT. HOW DID I NOT SEE THIS** |
-```
+*5. HVEM SKAL VIDE DET?*
 
-Under it she has written: *Thirty-one years, Søren. It was on page fourteen the whole time. Gary says I'm the cobbler's kids with no shoes. He's a very annoying man!! But you know the strange thing? It doesn't feel like money. It feels like Dot reached out and put her hand on my shoulder. "You too, Linda." Let's keep each other, whatever the court does. I'll write on Sundays.*
+Who needs to know?
 
-She does. Every Sunday from then on, at about four in the afternoon her time, eleven at night yours, long emails with exclamation marks, about the weather and the museum and Gary's knee and what she's reading. You read them in bed. You always answer.
-
-* [Continue](c10-end)
-
-:: c10-end
-In the second week of October two things arrive on the same day.
-
-The first is a card from Holstebro. Stiff, cream, with a picture of a Scania lorry on it from the seventies, in red, which Bent must have hunted for. Inside, in his large careful capitals:
-
-```doc Invitation (card, red Scania on the front)
-**BENT KJÆR 75 ÅR**
-
-Lørdag d. 17. oktober kl. 14
-
-Kaffe og lagkage. Bagefter øl.
-
-Ingen gaver. Kom bare.
-
-*Bent*
-```
-
-*No presents. Just come.* Underneath, in smaller letters, added after the rest, with a different pen: *Ta' papirerne med, Søren. Dem om Far.* Bring the papers, Søren. The ones about Dad.
-
-The second is a call, not a letter. Dorthe, from Fjordglimt, on your mobile at 14:20, while you're standing in a client's field near Skanderborg with a GPS rod.
-
-"It's nothing urgent," she says. "I just wanted you to know. She's eating less. She's sleeping more. She asked for Poul twice this week, and once for her mother." A pause. "The doctor's been. He says it's the illness. It's going the way it goes." Another pause. "If you wanted to come up, Søren. Some weekend. It might be good. While she still has the mornings."
-
-You stand in the field with the rod in your hand. The wind comes over the stubble from the west, the way it always does, here and in Iowa and in Vigsø. A long way off, a tractor is ploughing, with gulls following it in a white cloud.
-
-"I'll come," you say. "Next weekend. And the one after."
-
-"Good," says Dorthe. "She'd like that. She won't know it's you, maybe. But she'll like it."
+Then you go downstairs and find your good shirt, the one you wore to the funeral, and iron it, because tomorrow is Bent's seventy-fifth birthday, and the whole family is going to be there.
 
 @clear LINDA
 @clear KARENIOWA

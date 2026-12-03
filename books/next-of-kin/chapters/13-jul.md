@@ -39,7 +39,7 @@ Lene rings on the evening of the fourth. She's had the same letter.
 
 "*A claim on the estate of Dorothy E. Overgaard, Shelby County, Iowa*," she reads, slowly, in a voice you've never heard her use. "Søren. What is this?"
 
-You tell her. All of it, because now you have to; she's an heir; she has to sign. The letter from Nordisk Arveudredning in May. Dot, the teacher, forty-one years of third grade in Harlan. The farm, the auction, Kevin Rasmussen, eleven thousand four hundred and fifty dollars an acre. Karen's eighteenth. The call with the attorney at ten at night with the ducks on his tie.
+You tell her. All of it, because now you have to; she's an heir; she has to sign. The letter from Nordisk Arveudredning in May. Dot, the teacher, forty-one years of third grade in Harlan. The farm, the auction in October, Kevin Rasmussen who'd leased it for seventeen years, eleven thousand four hundred and fifty dollars an acre. Karen's eighteenth. The attorney in Harlan with the bow tie.
 
 Lene doesn't say anything for a long time.
 
@@ -156,7 +156,7 @@ On the twenty-third, too, Mette's ward has its Christmas party at the hospital, 
 * [Continue](c13-advent-ok) unless LATE3
 
 :: c13-advent-late
-She doesn't say anything else. She doesn't need to. You think about a parking lot in Elk Horn in October with the call dropping in the middle of your daughter's eighteenth, and about January and the two o'clock nights, and Thy in June, and the long weekend in May.
+She doesn't say anything else. She doesn't need to. You think about Mette coming home from the inspection in September to an empty house, three days, while you sat on a porch step in Iowa, and about January and the two o'clock nights, and Thy in June, and the long weekend in May.
 
 "I'm here now," you say.
 
@@ -313,7 +313,7 @@ Bent, by the tree, says it last, and loudest, and drinks his snaps in one, the w
 * [Continue](c13-end)
 
 :: c13-toast-found
-"To the ones who found us," you say. "This year. Birthe, who reads anything. Kurt, in Hurup. A woman in Iowa with a binder who was looking in the wrong one for thirty-one years." Ida laughs. "Hans-Jørgen, in Sønderborg, if he's found you. Camilla, if you've met her. Holger, who always knew there was something." You stop. "And the other way round. Everybody we found. Who didn't ask to be." You lift the glass. "*Skål.*"
+"To the ones who found us," you say. "This year. Birthe, who reads anything. Kurt, in Hurup. A woman in Iowa who'd done genealogy at a museum for nineteen years without finding her own great-grandmother." Ida laughs. "Hans-Jørgen, in Sønderborg, if he's found you. Camilla, if you've met her. Holger, who always knew there was something." You stop. "And the other way round. Everybody we found. Who didn't ask to be." You lift the glass. "*Skål.*"
 
 "*Skål*," says the room.
 
@@ -335,7 +335,7 @@ At two in the morning the house is asleep. Ten people in a house meant for four:
 
 You can't sleep. You go down to the kitchen in your socks and make tea, and stand at the window in the dark, looking at the garden.
 
-It's been a year. Almost exactly. On the second of January Poul died at Gødstrup with the television on in the corridor. On the ninth you buried him and found a kit in a drawer. Since then: church books, a census, a reading room, a car park in Viborg, doorbells in Thy, a rowing club in Kolding, a basement in Holstebro, a lilac by a sod house in Iowa, a woman in a bed by a window over the fjord.
+It's been a year. Almost exactly. On the second of January Poul died at Gødstrup with the television on in the corridor. On the ninth you buried him and found a kit in a drawer. Since then: church books, a census, a reading room, a car park in Viborg, doorbells in Thy, a rowing club in Kolding, a kitchen table in Holstebro, a porch step in Iowa, a woman in a bed by a window over the fjord.
 
 You don't know what you've done with it. Whether you've done right. You know what you found. You know what you did with what you found. Somewhere in the next room, on the wall, there's a man who farmed a field under a car park, and a girl who was nineteen, and a carpenter who went to Norway once, and a doctor who isn't there at all.
 
