@@ -81,17 +81,15 @@ Then you write, at the top of the page, not a sentence but a list, because that'
 
 *JENS PETER OVERGAARD. SØREN PEDER OVERGAARD. ANE MARIE VESTERGAARD f. OVERGAARD. HAROLD. DOROTHY.*
 
-*EDITH, RANDERS.*
+*EDITH.*
 
-*WALTER RENZ, CASSINO.*
-
-*HANS-JØRGEN.*
+*INGERS DRENG, 17.3.1942.*
 
 You stop. There's one more name, if you're honest. You hold the pen over the page.
 
 Then you write it, smaller, at the bottom, without a box round it, without a line going anywhere: *E. L.-M.*
 
-You look at the list for a long time. Thirty-odd names. A fisherman under the sand, a beach bailiff who drank the rum, a girl at a mothers' home in Aarhus, a man with a cough by a stove in a marsh, a teacher in Iowa who never saw the sea, a soldier in an Italian cemetery under a stone cross with four other names on it, a doctor with your ears. Some of them yours by blood, some by paper, some by neither and both. Some of them found, some lost again, some never lost because nobody ever looked.
+You look at the list for a long time. Thirty-odd names. A fisherman under the sand, a beach bailiff who drank the rum, a girl at a mothers' home in Aarhus and the boy she had to give away, a man with a cough by a stove in a marsh, a teacher in Iowa who never saw the sea, a doctor in Holstebro whose name you carried round in an envelope. Some of them yours by blood, some by paper, some by neither and both. Some of them found, some lost again, some never lost because nobody ever looked.
 
 Under the list, after a while, you write the date again, and one line.
 
