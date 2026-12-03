@@ -119,6 +119,41 @@ You don't go in. Ida thanks her, very politely, and says no, it's all right, it'
 
 On the drive home Ida says, "I'm going to put that in. In the SRP. The tree. And her." She looks out of the window. "*I'll think about her when I look at the tree.* That's what archives are for, isn't it. So someone thinks about them."
 
+* [Continue](c9-edith)
+
+:: c9-edith
+That week, because you can't help it, you look for Edith.
+
+You have five letters on grey paper and a first name. No surname: she signed them *Edith* or *din Edith*, your Edith, and the envelopes have no sender. A girl from Randers, nineteen in 1942, who had a daughter in February at the Mødrehjem in Aarhus and gave her up in April, and was threatened with Sprogø in September.
+
+You start where you always start. The 1940 census for Randers: the last one before the war, the most recent anyone can search. You search for every girl called Edith born between 1921 and 1924. There are sixty-one. Edith Andersen, Edith Christensen, Edith Hansen, Edith Jensen, Edith Larsen, Edith Nielsen, Edith Pedersen, Edith Rasmussen, Edith Sørensen, and on and on; the whole of Danish patronymic history compressed into a single generation of girls who were all given the same pretty modern name in the early 1920s.
+
+You go through them. Their fathers' occupations: smith, labourer, tram conductor, shoemaker. Their addresses. Some were maids already, at sixteen and seventeen, in other people's households. You make a spreadsheet. Sixty-one rows.
+
+Then the letters again, for clues. In the second letter Edith says her mother *works at the laundry on Østervold*. In the fourth she mentions *my brother Kaj, who is at sea*. In the fifth, *Far says I can come home if I keep to the house*.
+
+You go back to the spreadsheet. A mother who might work at a laundry: the census doesn't list married women's work, mostly. A brother called Kaj, at sea in 1942, so not in the household in 1940 perhaps, or a ship's boy. You narrow it down. Sixty-one to nineteen. Nineteen to six.
+
+Six Ediths, in Randers, in 1940, aged sixteen to nineteen, with a brother who might be Kaj.
+
+And then you stop. Because there's nowhere else to go. The church book for the Aarhus parish where the Mødrehjem stood is online for 1942, and you go through February line by line: nine girls born to unmarried mothers at the home's address, and for every one of them the mother is written only as *ugift Moder, se Bilag*, unmarried mother, see appendix, because the home asked the parish for discretion and the parish gave it. The appendix isn't in the scan. It's in a box somewhere, closed, with Mødrehjælpen's files, for a hundred years. And the adoption file, if there is one, belongs to the child, who would be eighty-four, and is somewhere, or nowhere, under a name nobody chose for her.
+
+You could apply. Anne-Marie Dahl would say: you'll be refused. It's her life, not yours.
+
+You look at the six names in the spreadsheet for a long time. Edith Bech. Edith Holm. Edith Juhl. Edith Kristensen. Edith Mikkelsen. Edith Vinther. One of them, maybe, wrote *I'll never look at a man again as long as I live*, and married, or didn't, and had more children, or didn't, and kept a photograph, or didn't, and died, probably, years ago, in Randers, or Aarhus, or anywhere.
+
+You don't know which. You're not going to know.
+
+You save the spreadsheet in the folder called *ULØST*, next to the photograph of the 1798 baptism with the crossed-out father. Unresolved. And in the notebook, on the page with the five letters, you write: *Edith. Randers. f. ca. 1922–23. Datter f. feb. 1942. 6 kandidater (se regneark). Uløst.*
+
+Ida, when you tell her at dinner, is quiet for a moment.
+
+"So she's just *Edith*," she says.
+
+"She's just Edith."
+
+"Then that's what I'll call her." Ida picks up her fork. "In the project. *Edith from Randers.* Like a person. Not *unknown*." She eats a potato. "She wrote five letters to farmor. She doesn't need a surname to be a person."
+
 * [Continue](c9-hub)
 
 :: c9-hub

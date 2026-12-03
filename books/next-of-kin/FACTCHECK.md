@@ -99,6 +99,9 @@ What the plan and the book claim, how sure the authors are, and what a specialis
 | 97 | HCM: septum >15 mm in adults diagnostic; 17 mm with no obstruction = mild; avoid heavy competitive sport; annual follow-up; cascade screening of relatives; genetic testing for the family variant. | Ch10 | High | Current Danish guidance on sport and screening ages. |
 | 98 | US inheritance received by a Danish resident from a non-Danish-domiciled decedent: Danish tax treatment. | Ch10 | Low | Not stated in prose; check before Ch13–14 mention money after tax. |
 
+| 105 | Mothers' homes asked parishes for discretion; baptism entries could give the mother only as "ugift Moder" with a separate appendix. | Ch9 (expansion) | Low | Whether 1942 Aarhus church books did this. |
+| 106 | Danish churchyards: tealights left on graves in November; beech hedges keep dead leaves all winter. | Ch12, Ch14 (expansion) | High | — |
+
 ## History
 
 | # | Claim | Where | Confidence | Please verify |

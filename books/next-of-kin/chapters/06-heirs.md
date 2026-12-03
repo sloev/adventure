@@ -706,12 +706,12 @@ Thursday the twenty-first of May. The date in the letter.
 :: c6-deadline-done
 It passes without anything happening, because you've already signed. Rasmus Vinther sends a polite email to confirm that *sagen skrider planmæssigt frem*, the case is progressing as planned, and attaches a timeline with eleven stages on it, of which you are at stage three.
 
-* [Continue](c6-end)
+* [Continue](c6-ida)
 
 :: c6-deadline-open
 The agreement is still in the blue folder. Unsigned.
 
-* [Continue](c6-end) if DIY
+* [Continue](c6-ida) if DIY
 * [Continue](c6-lapse) unless DIY
 
 :: c6-lapse
@@ -733,7 +733,7 @@ Thirty-three percent. The price of the evenings you spent on other things. You l
 
 @set SIGNED
 
-* [Continue](c6-end)
+* [Continue](c6-ida)
 
 :: c6-lapse-no
 You ring her at 11:40.
@@ -749,6 +749,57 @@ You ring her at 11:40.
 "Then it takes years. Mor's not going anywhere." You hear yourself say it, and wince. "You know what I mean."
 
 A long silence. "If this goes wrong," says Lene, "I'm never letting you forget it." And then: "Okay. I won't sign. But you're doing it in June. *June*, Søren."
+
+* [Continue](c6-ida)
+
+:: c6-ida
+At the end of May, on a Sunday, you tell Ida.
+
+Not the money. Ida knows about the money, more or less; she's heard you and Lene on the phone, and she's seen the blue folder, and she read the obituary over your shoulder in February and cried. The other thing. The thing on the Post-it.
+
+You do it at breakfast, the three of you, because Mette says it should be the three of you. Mette makes pancakes, which is a sign, and Ida notices it's a sign, and sits down at the table and folds her arms and says, "Okay. What's happened. Is someone ill?"
+
+"No one's ill," says Mette.
+
+"Then what?"
+
+You get the Post-it from the office wall and put it on the table between the jam and the sugar. *Ane Marie 1884 — samme?* And beside it, the two printouts: your morfar's baptism in 1912, with *Pige Ane Marie Overgaard* among the godparents, and the Hansted baptisms for 1884, with *Ane Marie*, daughter of *Fisker Peder Jensen Overgaard*.
+
+Ida reads them. She reads them fast and then slowly, the way she reads exam questions, and you watch her get there, the way you watched her get there with the Leeds Method in March, step by step, and then stop.
+
+"Mormor's farfar's mother," she says. "Is farmor's — is your morfar's aunt."
+
+"Yes."
+
+"So you and Mor are — "
+
+"Third cousins. At least. Through the Overgaards. And maybe the Thomsens too."
+
+Ida looks at her mother. Her mother looks back, perfectly calm, with a pancake on a fork.
+
+"You *knew*," says Ida.
+
+"Since three weeks ago."
+
+"*Three weeks?*" Ida puts both hands flat on the table. "You've known for three weeks that you're *related* and you didn't *tell* me?"
+
+"We're telling you now."
+
+"Over *pancakes*." Ida stares at the Post-it. Then she starts to laugh, helplessly, with her hands over her mouth, the same laugh Mette had in the kitchen in March, and Mette starts laughing too, and you sit there between them with the jam.
+
+"That's so *Thy*," Ida says, when she can talk. "That's *so* Thy. Freja's going to die. Freja's going to tell the whole of Odense." And then, suddenly serious, the medical student she's going to be: "Is it — I mean. For me. Genetically. Third cousins. Is it — "
+
+"It's nothing," says Mette. "I'm a nurse. It's nothing. It's less than nothing. Half the royal families of Europe are worse."
+
+"I *know* it's nothing, I did biology." Ida looks at the printouts again. "It's just weird. It's so weird. You met at a *wedding*."
+
+"In Thisted," you say. "Tove's."
+
+"*Tove's.*" Ida picks up the Post-it and holds it, and looks at it for a long time, and then she says, in a different voice: "Can I have this? For my wall?" She has a wall now, in her room, since April: a corkboard, with the 1844 map and the Iowa photograph and a list of questions for her project in her own block capitals. "Ane Marie. She's on both sides of me. She should be on my wall."
+
+"It's yours."
+
+She takes it upstairs. Later, when you go up to get something, her door is open, and you see it on the corkboard, the yellow square, in the middle, with a piece of red wool going from it to the left side of the board and another piece going to the right.
 
 * [Continue](c6-end)
 

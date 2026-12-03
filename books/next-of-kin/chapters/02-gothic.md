@@ -615,6 +615,43 @@ You've reached 1787. Twelve days after you opened Arkivalieronline for the first
 
 Then you get up and go downstairs and stand in the kitchen and drink a glass of water, because your hands, you notice, are shaking slightly, and you don't know why.
 
+* [Continue](c2-karen)
+
+:: c2-karen
+On Sunday the twenty-fifth you drive to Struer alone, with the laptop.
+
+It's the first time since the funeral. You've rung Fjordglimt every few days and Dorthe has said *settled*, and *a bit confused in the evenings*, and *she asks for Poul, and I say he's in the shed*. You haven't gone. You've told yourself it's the drive, and work, and the church books. You know it's the church books.
+
+She's in the dayroom, by the window, in a chair with a blanket over her knees, watching the bird table. She knows you. Not at once. There's the search, the one you've learned to watch for, a second, two seconds, and then her face clears and she says *Søren*, pleased, as if you've arrived early for something.
+
+You sit with her. You drink the dishwater coffee. You tell her Mette sends her love and Ida's got a ten in a history test, and she says *Ida's a clever girl*, and *Magnus should eat more*, and then she looks out at the bird table and is quiet.
+
+You open the laptop on the little table between you. You hadn't planned to. You'd planned to just sit. But the screen comes up where you left it last night, on the 1801 census for Hansted, *Hansted Strand*, the transcribed list, and next to it the original image, the census taker's columns in brown ink, and before you can close it your mother has turned her head and is looking at it.
+
+"What's that?"
+
+"The census. From 1801. The people who lived in Vigsø."
+
+She leans forward. She can't read the old hand; you can barely read it yourself. But on the transcription, typed, in the column for the place, she sees a word, and puts her finger on the screen, on it, the way you put your finger on Niels Peter Pedersen Kjær in January.
+
+"*Klitten*," she says.
+
+"Yes. It's a place in Vigsø. Where the Overgaards lived."
+
+"I know it's a place." She sounds offended. "The old place was under the sand. Morfar showed me. You could see the stones at low water after a storm, he said, but I never saw them. He took me down to the beach to look, and there was nothing, only sand." She keeps her finger there. "*Klitten.* The dunes. We lived on the edge of everything, Morfar said. The edge of the land and the edge of the sea. He said the Overgaards had been on the edge for three hundred years and the sand still hadn't got all of them."
+
+You sit very still.
+
+"Who was in it?" she says. "In 1801?"
+
+You read it to her. Peder Jensen, thirty-four, fisherman and cottager. His wife Ane. Two little girls. A boy, Christen, three. *The wife's illegitimate son.* You don't read her that bit. A woman of sixty-eight, the husband's mother, a widow.
+
+"Peder," says Karen. "There's always a Peder." She takes her finger off the screen and looks back at the bird table, where a great tit is hanging upside down from a ball of fat. "And a Jens. Peder, Jens, Peder, Jens. Like a song." She hums something, a few notes, nothing you recognise. "My grandmother used to say we were the Peder-and-Jens family. When people asked which Overgaards. *We're the Peder-and-Jens ones.*"
+
+You write it in the notebook when you get back to the car, in the cold, in the car park by the bins, before you start the engine. *K.K., 25.1.2026, Fjordglimt: "Klitten. The old place was under the sand. We're the Peder-and-Jens ones." Hendes bedstemor (Karen Marie Christensen?). Familieoplysning.* Family information. Not a source. Not proof. But you write it down, with the date and who said it, because nobody else ever will.
+
+And then you sit in the car for a while with the engine off, because your mother, who couldn't tell you this morning what day it was, has just told you something about 1801 that no archive in Denmark knows.
+
 * [Continue](c2-late)
 
 :: c2-late

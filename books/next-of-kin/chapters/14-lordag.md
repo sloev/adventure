@@ -19,7 +19,7 @@ Struer Kirke on its slope. The churchyard running down in terraces towards the w
 You stand there with your hands in your pockets for a long time.
 
 * [Continue](c14-roses) if HANSJORGEN
-* [Continue](c14-bench) unless HANSJORGEN
+* [Continue](c14-town) unless HANSJORGEN
 
 :: c14-roses
 On Inger's side of the stone, in a jam jar wedged into the gravel, there are roses. White ones. Brown now at the edges, frozen stiff, a fortnight dead. A box of roses sent from Sønderborg by post in December, which a man of seventy-five drove out here in the dark on Boxing Day to put on his mother's grave anyway.
@@ -29,6 +29,25 @@ Next to the jar, weighed down with a pebble, there's a piece of paper in a plast
 From your son Hans-Jørgen. And from Bent.
 
 You crouch down and straighten the jar, which has tilted in the frost. You don't touch the paper.
+
+* [Continue](c14-town)
+
+:: c14-town
+Before you sit down, you walk.
+
+Down from the church, through the gate in the low wall, along the lane past the vicarage, into the town. It's nine in the morning on a Saturday in January and Struer is empty and frozen and very bright, the sun low over the fjord and everything casting long blue shadows. Your breath goes up in front of you.
+
+Past the station, where you caught the train to gymnasium in Holstebro every morning for three years with a bag full of books you didn't read. Past the end of the street of terraced houses, where there's a pink bicycle in the carport of the third house from the end and paper stars in the kitchen window, and you don't stop.
+
+Down Havnegade. Number 14 is still there, a narrow yellow house of two storeys squeezed between two others, with a new front door and a satellite dish. Inger was born upstairs, in 1923. She went out of this door in the winter of 1942 with a suitcase, to Aarhus, and came back through it in the summer without the baby. Poul was carried out of it in October 1947 to be baptised. Bent played on this pavement. You stand on the other side of the street for a minute. A woman comes out of number 14 with a dog and looks at you, and you nod, and she nods, and goes off along the harbour with the dog, and doesn't know anything at all about her own house, and doesn't need to.
+
+The harbour. The fishing boats in a row with frost on their decks. The kiosk at the end of the quay, shuttered for the winter, where Poul bought Lene an ice cream with a *flødebolle* on top every summer Saturday. And the Havnehotel, long and yellow, with the first-floor windows where you sat at the top table a year ago today and Bent made his speech and you took him out onto the landing with a photograph, or you didn't.
+
+You go and stand on the end of the quay. The water is still, with ice in the corners of the harbour like broken glass. Across the fjord the low brown line of the other shore. Somewhere beyond it, west and north, an hour's drive, Vigsø, and the sand, and a holiday-park car park over a farm, and a bunker in the surf. Somewhere south, three hours, Sønderborg, and roses under straw for the winter. Somewhere east, Silkeborg, a lake, a paper mill. Somewhere west, eight thousand kilometres, a white farmhouse with a For Sale sign gone, and new people in it, and a porch step.
+
+All of it connected by lines on a sheet of A3 on the wall of a small room under a sloping roof in Viby.
+
+You stand on the quay until your feet are cold through. Then you walk back up the hill to the church, slowly, the long way, past the school, and sit down on the bench by the hedge.
 
 * [Continue](c14-bench)
 
