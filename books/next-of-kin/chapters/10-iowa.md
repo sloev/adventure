@@ -49,7 +49,7 @@ And *Mrs. Linda Haugaard of Elk Horn*. Linda, who answered your first email in F
 
 You look at that line for a long time.
 
-* [Continue](c10-decide)
+* [Continue](c10-deed)
 
 :: c10-firm
 ```email
@@ -77,7 +77,7 @@ Rasmus Vinther
 
 You look at that line for a long time.
 
-* [Continue](c10-decide)
+* [Continue](c10-deed)
 
 :: c10-letter
 It comes by post, to the house, not by email: a thick envelope with American stamps, a flag and a bald eagle, addressed in typescript to *Mr. Søren P. Kjær, Next of Kin to Mrs. Karen Kjær*.
@@ -110,6 +110,51 @@ You laugh out loud, alone in the kitchen, with your coat on. Then you ring Lene,
 You write back to Mark Christensen that evening. The certified copies will take three weeks. You'll start tomorrow.
 
 *Heirs may attend.*
+
+* [Continue](c10-deed)
+
+:: c10-deed
+On the Monday after, a woman comes into the office with a deed from 1791.
+
+That's not unusual. People bring the firm all kinds of papers: old sale deeds, survey sheets, inheritance documents, letters from grandparents about where the boundary was, usually because they're in a dispute with a neighbour and someone told them the old paper would win it. Mostly the old paper doesn't help. Jakob calls it *the shoebox clients*.
+
+She's in her sixties, nervous, in a raincoat, with a plastic folder held against her chest, and she's been sent to you by reception because you're the one who *does the old stuff*. She sits down across the desk and takes out the deed and puts it in front of you as if it might break, which it might.
+
+It's a *skøde*. A sale deed. Two sheets of thick rag paper, foxed brown at the edges, folded in four for two hundred years so the creases have worn almost through, written in a clerk's Gothic hand, with a red wax seal at the bottom, cracked, and three signatures. A farm near Ry, sold by the manor to its tenant in 1791, in the great wave of the land reforms, when the old estates sold off their farms to the farmers who worked them, and Danish peasants became, for the first time, owners of the ground under their feet.
+
+"It's my family's," she says. "The farm. It was. My brother sold it in 2004. But this was in my mother's things, and nobody can read it, and I just — " She stops. "I just wanted to know what it says. Before I give it to the local archive. I know it's silly. It's not about a boundary or anything. I just want to know what it says."
+
+You look at the deed. You can read it. Not fast, not all of it, but you can read it: a year ago you couldn't have read a word. *Kiendes jeg underskrevne*, I the undersigned acknowledge. The name of the manor. The name of the farmer: *Jens Rasmussen*. The farm's name and its *matrikel* number, *No. 7*, and its *hartkorn*, its tax value in barrels of hard corn, *4 Tdr. 3 Skp.* The price, in *Rigsdaler*. The conditions.
+
+You read it to her. Slowly, line by line, the way Birthe would, or Anne-Marie Dahl. You get two words wrong and correct yourself. You take forty minutes and you don't charge for them and Jakob, passing the open door, raises his eyebrows and keeps walking.
+
+When you get to the end she's crying. Not much. Quietly, with a tissue from her raincoat pocket.
+
+"*No. 7*," she says. "That's still the number. On the farm. My brother's buyer still has the same number. It's on the post box."
+
+"It would be. They keep the numbers. For two hundred years. When the families change."
+
+"Follow the land," she says, surprising you. "Not the name. My mother used to say that. She did genealogy, in the nineties, at the library. She couldn't read these either. She used to say, *follow the land, Birgit*."
+
+You look at her across the desk, and at the deed, and you think about the 1844 map on your wall at home, with a small red rectangle and the number *14d*.
+
+"Your mother was right," you say.
+
+You photocopy the deed for her on the big copier in the corridor, both sides, at the highest resolution, and you type out what you've read, in modern Danish, a page and a half, and print it, and put the copy and the transcription in a new plastic folder, and give her back the original in its old one.
+
+At the door she says: "Do you do your own? Your family?"
+
+"Yes," you say. "Since January."
+
+"Then you know," says the woman called Birgit. And she goes, with the folder against her chest.
+
+Jakob leans in the doorway afterwards with a cup of coffee.
+
+"Forty minutes," he says. "Unbilled."
+
+"I know."
+
+"You're going soft, Søren." He drinks his coffee. "It's nice. I like it." And then, because he's a surveyor, and can't help it: "*No. 7.* Still the same number. That's lovely, that is."
 
 * [Continue](c10-decide)
 

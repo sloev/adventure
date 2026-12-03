@@ -294,6 +294,63 @@ On the drive home across Jutland in the dark, with the binders on the back seat,
 
 You don't know yet why it's in your pocket and not in the box. You know it is.
 
+* [Continue](c3-magnus)
+
+:: c3-magnus
+On the Sunday, the day after Struer, Magnus comes home.
+
+He doesn't say why. He texts on Saturday night, while you're still on the motorway with the car full of your parents' linen, *home tomorrow for a night, ok?*, and arrives on the 11:40 from Copenhagen with a backpack and a bag of washing and a box of pastries from a bakery in Nørrebro that he holds out to Mette at the door like a bribe. He's twenty-one and studying engineering at DTU and taller than you since he was sixteen, and when he hugs his mother he has to bend.
+
+At lunch he talks about his course. Structural mechanics. A bridge he's designing for a project, on paper, over a fjord that doesn't exist. Load paths. Redundancy: you build a bridge so that if one member fails, the load finds another way down to the ground. You listen to every word and understand about a third, and he can see you understanding a third, and doesn't mind.
+
+After lunch he goes upstairs, and doesn't come down, and when you go up at three he's standing in the office in front of the wall, with his hands in his pockets, the way Poul stood in front of a lathe.
+
+He's looking at the Kjærs. The marsh. Niels Peter Pedersen Kjær, Peder Nielsen of Kjærhuset, the 1844 map beside them with the small red rectangle. And on the other side, the Overgaards, back and back to a cottager on the dunes in 1787.
+
+"Ida said you'd gone mad," he says, without turning round. "She said there was string."
+
+"There's no string."
+
+"I can see there's no string." He tilts his head. "It's a tree. A binary tree, mostly. Two parents per node. Except where it isn't." He points to the line that goes off to the side from Inger and ends in a question mark. "What's that one?"
+
+You tell him. Not everything; not yet. A letter in a hymnbook. A boy born in 1942. A question mark.
+
+Magnus listens. He's like Mette when he listens; he doesn't move. When you've finished he looks at the question mark for a long time.
+
+"So there's a node you can't see," he says. "Off the side. And you don't know where the edge goes." He frowns. "That's annoying."
+
+"It's very annoying."
+
+"Can you find it?"
+
+"Maybe. With the DNA. If anyone on that side has tested."
+
+"Hm." He turns round, finally, and looks at you, with your own face, thirty years younger and with Mette's eyes. "Why now, far? You never said anything about any of this. Not once. Not about farfar's dad or the war or the boats or anything. And now you've got a wall." He's not accusing. He's curious, the way he's curious about load paths. "What happened?"
+
+You think about it. You think about the kitchen drawer, and the box under the dishwasher guarantee, and the dentist's appointment on the answering machine in Struer.
+
+"Nobody asked farfar anything," you say. "We asked him to fix things. Ida said that, at the funeral. And she was right. He knew how to read Gothic, did you know that? His mother taught him. He knew things about his father that nobody else knew. And nobody ever asked, and now he's gone, and it's all gone with him." You look at the wall. "I'm asking the paper instead. It's all I've got left to ask."
+
+Magnus nods slowly.
+
+"Redundancy," he says.
+
+"What?"
+
+"In a structure. If one member fails, the load has to find another path to the ground." He looks back at the wall. "Farfar was a member. He failed. Well. He died. So the load's going another way." He shrugs, embarrassed at himself. "Sorry. I've been doing bridges all week."
+
+"No," you say. "That's exactly it."
+
+He stays in the office for another hour, on the floor with his back against the radiator, with the laptop, looking things up. When you come up at five to call him for dinner, he's found the 1880 census for Kjærhuset on his own, and the original image, and is squinting at it.
+
+"How do you *read* this," he says.
+
+"Slowly."
+
+"I'm going to learn," says Magnus. "It's just a pattern. It's just pattern recognition." He closes the laptop. "Don't tell Ida. She'll get competitive."
+
+He goes back to Copenhagen on Monday on the 6:12. On the Thursday after, you get an email from him, at two in the morning, with no message, just an attachment: a photograph of his notebook, squared paper, in his engineer's handwriting, with the Gothic alphabet copied out, every letter, small and capital, and next to each one, in brackets, the Latin letter it stands for. And at the bottom, underlined: *e = n. ALWAYS. Annoying.*
+
 * [Continue](c3-bent)
 
 :: c3-bent

@@ -317,6 +317,41 @@ Nobody has ever asked you that. You stand on the doorstep in the April dusk, wit
 
 You stand on the step for a while after they've gone. Then you go back inside and walk through the empty rooms one more time, looking at the rectangles, and turn the heating down to one, and lift the door by the handle, and turn the key.
 
+* [Continue](c5-night)
+
+:: c5-night
+The night before Viborg you can't sleep.
+
+You pack at nine, like a man going on a trip, which is ridiculous; it's two hours' drive and you'll be home for dinner. But you pack. The notebook. Three pencils, sharpened. The sharpener. The phone, charged. The charger. The little tripod from Elgiganten that Ida showed you how to use, folded into its pouch. Reading glasses, which you've needed since forty-four and pretend you don't. The Rigsarkivet confirmation, printed, folded in four, *plads 11*. You put them all in your work bag and put the bag by the front door, under the hall cupboard, where the box with your own kit sat on its shelf until February.
+
+Then you go to bed, and lie there.
+
+Mette is asleep within five minutes, the way nurses sleep. You lie on your back and look at the ceiling and think about a cardboard box on a table in a room you've never seen, with your grandfather inside it.
+
+You've read enough now. Two books from the library, one academic, one popular, on the Danish volunteers. A long article on the history site from Aarhus University. The Frihedsmuseet's pages. You know the numbers. Six thousand-odd Danes in German uniform in Frikorps Danmark; twelve thousand in German service altogether. Demyansk in the spring of 1942, the encirclement, the snow, the losses. The trials afterwards, the *retsopgør*: forty thousand arrested, thirteen thousand convicted, forty-six executed. You know the arguments: that they were traitors; that they were boys; that the government itself had allowed recruitment in 1941; that it didn't matter what the government allowed, they put on the uniform of the people occupying their country. You've read all of it, and you've agreed with most of it, one after the other, depending on the page.
+
+None of it is in the box. In the box is one man.
+
+You think about him at Christmas, when you were ten, in the armchair by the window in Struer, with a cigar and a glass of something brown, giving you a fifty-kroner note folded very small and saying *don't tell your mother*. His laugh, like a car starting on a cold morning. His hands, which were big and spotted and had a scar across the back of the left one that you once asked about and he said *Germany*, and laughed, and that was all. His smell: cigar and Old Spice and the engine oil that every man in your family seems to have carried in his skin.
+
+You loved him. You were ten. You didn't know anything.
+
+Tomorrow you'll know something. Not everything. Something. A statement, a sentence, a signature. And you'll never be able to not know it again, and you'll never be able to ask him what he meant.
+
+At one in the morning you get up and go downstairs and stand in the kitchen in the dark, with a glass of water, looking at the garden. The daffodils are out. A cat is crossing the lawn.
+
+Mette comes down at quarter past, in her dressing gown, and stands beside you, and doesn't turn the light on.
+
+"You're thinking about the box," she says.
+
+"I'm thinking about the fifty kroner."
+
+She doesn't know what you mean, and doesn't ask. She takes the glass out of your hand and drinks half of it and gives it back.
+
+"Whatever's in it," she says, "it was in there before you opened it. You're not putting it there. You're just reading it." She puts her hand on your back. "That's all you're doing. Reading. Come to bed."
+
+You go to bed. You sleep, in the end, at about three, and dream about nothing at all, and wake at six with the alarm, and Mette is already in the kitchen making you two rye-bread sandwiches with *rullepølse*, without being asked.
+
 * [Continue](c5-viborg)
 
 :: c5-viborg

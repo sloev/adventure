@@ -25,3 +25,13 @@ New shared passages; later writers may rely on these facts.
 - **c7-harbour** (Sat 20 June, evening): Holger's net shed at Thisted harbour, "the museum"; photo of Christen Overgaard on the beach at Vigsø (~1910), given to Søren; Holger's father Anders's boat was *Ane Marie*; Holger married to Bodil 52 years. "I know when people are deciding when to tell me something."
 - **c11-auction** (Sat 17 Oct): the farm auction livestream; **Kevin Rasmussen** (leased it 17 years) buys at $11,450/acre; keeps the house; his daughter, a teacher, will live in it. Wall: *GÅRDEN SOLGT 17.10.2026 … HUSET BEHOLDES.*
 - **c13-cards** (Sun 29 Nov, 1st Advent): Søren writes 23 Christmas cards to the people who helped; one blank card left in the drawer with Poul's notebook ("Not that one").
+
+## Pass 2, batch 3
+
+New shared passages (no new choices, codewords or endings):
+
+- `c3-magnus` (03-spit, between c3-struer and c3-bent): Sun 8 Feb, Magnus home for a night; sees the wall, asks "why now?"; "redundancy" — load finds another path. Leaves Mon 9 Feb on the 6:12. Emails a copied Gothic alphabet ("e = n. ALWAYS.") on Thu 12 Feb. Facts: Magnus is learning to read Gothic hand; Ida "would get competitive".
+- `c5-night` (05-reading-room, between c5-viewing and c5-viborg): the night before Viborg. Søren's memory of Aksel: fifty-kroner notes, a scar on the back of the left hand ("Germany"), cigar and Old Spice. Mette: "You're not putting it there. You're just reading it."
+- `c8-heat` (08-half, before c8-birthday): Thu 16 July heatwave (31°), Søren and Mette sleep on a mattress under the apple tree. Mette's fear that he'll "finish"; "It's not a building. It's a field." Holger rang about his hip and the net shed. Hamid's father (carpenter, Gellerup).
+- `c10-deed` (10-iowa, before c10-decide): a client, Birgit, brings an 1791 *skøde* for a farm near Ry, matr. No. 7; Søren reads it to her unbilled (40 min). "Follow the land, not the name." Jakob: "You're going soft."
+- `c14-page` (14-lordag, between c14-bench and c14-a): the list of names Søren writes in the notebook, ending with *E. L.-M.* and "Alle sammen var her."
