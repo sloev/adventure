@@ -129,3 +129,10 @@ What the plan and the book claim, how sure the authors are, and what a specialis
 | 20 | Danish tax on a US inheritance received by a Danish resident heir. | Ch10 | Low | Whether *bo-/tillægsboafgift* or income-tax treatment applies; double-taxation treaty. |
 | 21 | Acting for an incapacitated parent requires a *værgemål* through Familieretshuset unless a *fremtidsfuldmagt* exists. | Ch6 | High | Typical processing time in 2026. |
 | 22 | Danish burial or cremation within 8 days of death (died Fri 2 Jan, funeral Fri 9 Jan). | Ch1 | High | — |
+| 23 | Iowa farmland sold at a public land auction ordered in probate; ~$11,450/acre in Shelby County, autumn 2026. | Ch10 | Medium | Plausible 2026 price range for Shelby County cropland; whether a probate sale would be a public auction. |
+| 24 | Elk Horn's Danish windmill: built 1848 in Nørre Snede, moved to Iowa in 1976, still grinds; Museum of Danish America with a genealogy centre. | Ch10 | High | Dates. |
+| 25 | Township-and-range legal description ("NE¼ and E½ of NW¼ of Section 22, T78N, R37W of the 5th P.M.") is plausible for Shelby County. | Ch10 | Medium | Township/range numbers for the Elk Horn area. |
+| 26 | Mild HCM: septal thickness ~16 mm (normal ≤ ~12); yearly follow-up, Holter; genetic test (e.g. MYBPC3), then cascade testing of children (50 % if dominant). | Ch10, Ch13 | Medium-high | Wording, follow-up intervals, and "no competitive sport" advice in current Danish guidelines. |
+| 27 | A *værge* whose appointment covers personal matters is consulted on end-of-life treatment level (*behandlingsniveau*); the doctor decides. | Ch12 | Medium | Exact legal position under Danish law (værgemålsloven § 5; sundhedsloven). |
+| 28 | The 1789 *lægdsrulle* shows occupation and father for a young man; crew lists exist for merchant brigs out of Thisted in 1791. | Ch12 | Medium | Which archive series would hold such a crew list. |
+| 29 | Skifteretten registers the dødsbo and lists heirs; a foreign estate claim appears as an asset "of uncertain amount". | Ch13 | Medium | Wording. |

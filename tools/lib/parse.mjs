@@ -55,6 +55,9 @@ export function parseChapter(src, file) {
         cur.choices.push(choice);
         return;
       }
+      // A line that looks like a choice but doesn't parse (e.g. a non-ASCII
+      // passage id) would otherwise turn into prose silently.
+      if (/^\*\s*\[[^\]]*\]\(/.test(line)) throw new Error(`${loc}: malformed choice line: ${line.trim()}`);
       const dm = line.match(DIRECTIVE_RE);
       if (dm) {
         const [, kind, arg] = dm;
