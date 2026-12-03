@@ -613,8 +613,3 @@ Then you take a pen, and next to Inger's name, very small, you write: *Mødrehje
 @clear SHOEBOX
 
 * [Continue](c10-open)
-
-:: c10-open
-*Chapter 10, “Iowa”, September, is still being written.*
-
-@tbc
