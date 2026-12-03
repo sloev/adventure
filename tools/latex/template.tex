@@ -31,6 +31,8 @@
 \usepackage{tabularx,booktabs,array}
 \usepackage{enumitem}
 \usepackage{needspace}
+% ~~strikethrough~~ in Markdown: a struck-through box (no ulem/soul needed; no line breaks inside)
+\providecommand{\sout}[1]{\begingroup\setbox0\hbox{#1}\rlap{\rule[0.55ex]{\wd0}{0.4pt}}\box0\endgroup}
 \usepackage[hidelinks,pdftitle={%%TITLE%%},pdfauthor={%%AUTHOR%%}]{hyperref}
 
 \definecolor{ink}{gray}{0.08}
