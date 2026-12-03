@@ -385,7 +385,7 @@ On Sunday the twenty-ninth, the day after the funeral, you sit at the desk with 
 
 Kurt's editor in Thy wants eight to twelve pages by the first of December. MyHeritage is offering, in a friendly green banner, to *make your tree public and help others discover their family history*. Ida needs to know by Friday whether she's citing a published tree or *private family papers*.
 
-Everything is in the room. The Overgaards back to 1688, the strandfoged who drank the rum, the drowned men of 1862, the sand. The Iowa letter and the lilac. Aksel at Demyansk, in his own pencil. Inger and the hymn book and the girl who was nineteen. The Thomsens and their captain, whatever you've done with him. And the other thing, the one with no column on the wall, which belongs to twenty-six people in a Messenger group and nobody else.
+Everything is in the room. The Overgaards back to 1688, the strandfoged who drank the rum, the drowned men of 1862, the sand. The Iowa letter and the trunk with a *k*. Aksel at Demyansk, in his own pencil. Inger and the hymn book and the girl who was nineteen. The Thomsens and their captain, whatever you've done with him. And the other thing, the one with no column on the wall, which belongs to twenty-six people in a Messenger group and nobody else.
 
 The rules you know. Living people hidden. DNA never. People born after about 1926 without a date of death: anonymised. That's the floor. The question is how much house to build on it.
 
@@ -448,7 +448,7 @@ It's not a knight. It's better. It's true. You'd have liked to find it out in pr
 :: c12-pub-aksel-wrong
 And Aksel. On his page you wrote, from the claim card, the one the assistant typed in April: *Admitted taking part in the shooting of partisans at Demyansk (margin note, statement 2.10.1945).*
 
-You promised Bent, in October, in the basement, that you'd put that in nothing public. You did it anyway; it was on the card, it had a source, you were tired, it was three in the morning, the card said *confidence: high*.
+You promised Bent, in October, at his kitchen table, that you'd put that in nothing public. You did it anyway; it was on the card, it had a source, you were tired, it was three in the morning, the card said *confidence: high*.
 
 Bent doesn't use MyHeritage. Kenneth's wife does.
 
@@ -469,7 +469,7 @@ You publish the dunes.
 
 On Monday night you write the article, from nine until three in the morning, eleven pages with forty-one footnotes, *Overgaard-slægten i Vigsø 1688–2026: fra Klitten til Elk Horn*, and send it to Kurt's editor at 03:12 with an apology for the hour.
 
-It's all there. Jens Pedersen, the tenant of 1688, on the farm the sand took in 1793. The parish clerk. The strandfoged who was fined in 1847 for a barrel of rum *which he had himself drunk*. The two men drowned in the storm of 1862. Mads, *Kongen af Holmen*, and his causeway, carried stone by stone. Jens Peter with eleven dollars and a trunk, and the 1962 letter, and a lilac by a sod house in Iowa. The 1898 case of Marie Overgaard and the farmer's son at Sønderby, *unresolved*, with both versions given, and a sentence you're proud of: *Family memory and the court record disagree; neither can at present be preferred.* Karen, *b. 1950, Vigsø; d. 2026, Struer*, the last line. Nothing about anyone alive.
+It's all there. Jens Pedersen, the tenant of 1688, on the farm the sand took in 1793. The parish clerk. The strandfoged who was fined in 1847 for a barrel of rum *which he had himself drunk*. The two men drowned in the storm of 1862. Mads, *Kongen af Holmen*, and his causeway, carried stone by stone. Jens Peter with eleven dollars and a trunk, and the 1962 letter, and Dot's box of letters in the museum in Elk Horn. The 1898 case of Marie Overgaard and the farmer's son at Sønderby, *unresolved*, with both versions given, and a sentence you're proud of: *Family memory and the court record disagree; neither can at present be preferred.* Karen, *b. 1950, Vigsø; d. 2026, Struer*, the last line. Nothing about anyone alive.
 
 On Tuesday you make the Overgaard branch public on MyHeritage, from Karen upwards, with every source, and leave the rest of the tree private. The Kjærs. Aksel. Inger. The empty space on the other side, where a doctor isn't.
 
