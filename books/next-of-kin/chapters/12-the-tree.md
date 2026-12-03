@@ -84,7 +84,7 @@ There's a long silence on the line from Odense.
 
 "That's Far," says Lene at last, and her voice breaks on it, and she hangs up before you can hear the rest.
 
-* [Continue](c12-desk)
+* [Continue](c12-pegboard)
 
 :: c12-lene-doesnt
 She doesn't know what's in the binder. She knows there is one, and a wall, and that you drive to archives at weekends and talk to people on the phone from the office with the door shut, and that whatever it is has made you quieter. She's never asked. She's been very careful never to ask.
@@ -96,6 +96,45 @@ She doesn't know what's in the binder. She knows there is one, and a wall, and t
 "Not now," you agree.
 
 You sit in the car park for a long time after she's gone, with the engine running and the rain on the glass, and think about how many people have said *not now* to each other in your family, in how many car parks and kitchens, for how many years.
+
+* [Continue](c12-pegboard)
+
+:: c12-pegboard
+On the third Saturday, the twenty-first, after Fjordglimt, you don't drive straight home.
+
+You leave the car by the bins and walk into town in the last of the light, down past the station and along the street of terraced houses where you grew up, because you haven't been back since July and because your feet, it turns out, still know the way. The street hasn't changed. The same hedges. The same cracked kerb outside number 9 where you came off your bike in 1986. Birgit's house at number 14 has a wreath on the door already, a month early.
+
+Your parents' house has a trampoline in the garden and a pink bicycle in the carport and, in the kitchen window, a row of paper stars that children have cut out and coloured. The curtains are different. The light is on.
+
+You stand on the pavement opposite, in the dusk, with your hands in your pockets, and you're about to go when the front door opens and the electrician comes out with a bag of rubbish, in socks and a T-shirt, and sees you, and stops.
+
+"It's you," he says. "Poul's son." He puts the bag in the bin. "Come in. Come on. I want to show you something."
+
+You don't want to go in. You go in.
+
+It's warm. It smells of a family's Saturday dinner, fish fingers and something with curry, and there's a television on somewhere and a child shouting about a remote control. The hall is a different colour. The kitchen has a new floor. The drawer by the cooker, the one where the kit was, has a child-lock on it. You notice that, and look away.
+
+He takes you through the kitchen and out of the back door, down the garden past the trampoline, in his socks on the wet grass, and opens the shed.
+
+The pegboard is still there. He's painted the wall around it, white, but not the board. On the board, in their old black marker outlines, Poul's tools are gone: the files large to small, the chisels large to small, the three hammers, just outlines now, black shapes on brown, like the chalk shapes round bodies in films. And beside every one of them, in fresh blue marker, a new outline, and in the new outline a tool. His tools. A cordless drill where the brace used to hang. A set of screwdrivers in a row next to Poul's row of files. A multimeter in the shape where the micrometer was, more or less.
+
+"I didn't paint over his," the electrician says. "I thought about it. Then I thought, no. They're the original drawings. You don't paint over the original drawings." He shrugs, embarrassed. "My wife thinks I'm mad. The kids think it's a game. *Whose tool goes where.* Like a puzzle. They put everything back now. Every time. Because the black lines show them where the old man's were and the blue lines show them where mine are, and they don't want to get them mixed up." He laughs. "Four years old. Puts the screwdriver back in the blue line. Never did that at our old place."
+
+You stand in the doorway of your father's shed with the wet grass coming through your shoes and look at the black outlines and the blue ones side by side.
+
+You think: *the crossed-out name and the name written over it.* You don't say it. He wouldn't know what you meant.
+
+"Thank you," you say.
+
+"For what?" He's genuinely puzzled. "It's a good board. He made a good board." He turns off the shed light. "You want a coffee?"
+
+You say no, thank you, you've got a drive. At the front door his wife comes out of the kitchen drying her hands, the nurse, and says, "Was it you? On the pavement? I said to Mads, that's the son, he's standing there like he's lost something," and you say yes, and she looks at you for a moment the way Mette looks at people, and says, "How's your mother?"
+
+You tell her. She nods. She doesn't say anything sorry or soft. She says, "Fjordglimt's good. Dorthe's good. She'll be in good hands." And then, "Drive carefully. It's dark."
+
+On the way back to the car you go round by the churchyard, because it's on the way, more or less, and you stand at the beech hedge for a minute in the dark by the grey stone, and the small new square one beside it, *POUL KJÆR 1947–2026*, and you don't say anything to it, because you're not that kind of man. But you take a tealight out of the box someone has left on the bench by the hedge, the way people leave them in Danish churchyards in November, and light it with the lighter in your glove compartment that you keep for the barbecue, and put it on the stone in its little plastic cup, out of the wind.
+
+It's still burning when you look back from the gate.
 
 * [Continue](c12-desk)
 

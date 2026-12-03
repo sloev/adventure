@@ -217,7 +217,7 @@ It's nothing. It's happened before. Everybody's heart does that.
 
 You run home.
 
-* [Continue](c10-trip-check)
+* [Continue](c10-karen)
 
 :: c10-echo
 On Tuesday the twenty-second, at 10:40, you lie on your left side on a narrow couch in a darkened room in the cardiology outpatient department at Aarhus University Hospital, Skejby, with your shirt off and a cold blob of gel on your chest, while a sonographer called Rikke presses a probe between your ribs and watches a grey fan-shaped image on a screen that you can't see from where you're lying.
@@ -286,7 +286,7 @@ Ida is quiet. Then she says, "Okay," the way she says it when she's decided to b
 
 "Okay." She looks at her hands. "Medicine," she says. "I was going to do medicine anyway." And then she laughs, high and wobbly, and Magnus on the screen laughs too, and says, "*Typical*, she gets a career out of it," and Ida throws a grape at the laptop, and it's going to be all right, or it isn't, but tonight at the kitchen table it is.
 
-* [Continue](c10-trip-check)
+* [Continue](c10-karen)
 
 :: c10-wait-kids
 "After," you say. "When we know the variant. When there's an appointment, a date, something to do. Not just *fifty percent* and nothing to do with it."
@@ -298,6 +298,61 @@ Mette looks at you for a long moment.
 But she lets you have it. She doesn't tell them. She goes back to her ward and her inspection binder, and you go back to work, and that evening at dinner Ida talks about the Mødrehjem and Edith and her SRP, and Magnus texts a photograph of a bridge he's designing for a course, and neither of them knows that their father has seventeen millimetres in his chest, and that each of them has a coin in the air.
 
 You lie awake that night. Mette doesn't.
+
+* [Continue](c10-karen)
+
+:: c10-karen
+On Sunday the twentieth of September you drive to Struer and tell your mother about Dorothy.
+
+You don't know why you need to. She won't understand it, or she'll understand it for a minute and then it'll be gone. Dorthe said on the phone this week that she's sleeping most of the day now, that she eats very little, that she's *quieter*. But there's a hearing in a courthouse in Iowa in ten days, and a share in a spreadsheet, and the woman it's all for is in a bed in Struer and doesn't know.
+
+She's awake when you come in. Propped up on pillows, in a clean nightdress, with the Christmas cactus on the windowsill not yet in flower and the bird table outside the window empty. She looks smaller than in July. She looks at you for a long time, the search, five seconds, ten, and you think she isn't going to find you, and then she does.
+
+"Søren." A whisper. Then, more clearly, with something like her old sharpness: "You need a haircut."
+
+"I know, Mor."
+
+You sit by the bed. You hold her hand, which is cool and dry and very light, like a bird. You tell her, simply, slowly, the way you'd tell a child a story.
+
+"Do you remember Dorothy? In Iowa. Harold's girl. Who wrote to you when you were little, and sent you a picture in a cap and gown."
+
+Karen looks at the ceiling.
+
+"She died, Mor. In February. She was eighty-four. She never married. She was a teacher, for thirty-seven years, in Harlan. And she lived on the farm all her life, the white farmhouse with the porch, the one in the photograph Harold sent Morfar."
+
+Nothing. Her eyes are open. You don't know if she's listening.
+
+"She left the farm to her cousins. To the Overgaards, in Denmark. To you." You squeeze her hand. "You're an heir, Mor. To Dorothy. Because your grandfather and her grandfather were brothers, from Vigsø. Christen and Jens Peter. It's money. For you. For here, and anything you need."
+
+Karen turns her head on the pillow and looks at you.
+
+"She never saw the sea," she says.
+
+You hold very still.
+
+"Dorothy," says your mother. "She wanted to see the sea. She wrote to me. *I have never seen the sea, Karen. Is it very big?*" Her voice is thin but perfectly clear. "I wrote back. My teacher helped me with the English. I said, *Yes. It is very big and very cold and it takes everything.*" She smiles, very slightly. "I was eleven. I thought that was a very grown-up thing to say."
+
+"It was."
+
+"She never came." Karen's eyes go back to the ceiling. "She said she would."
+
+You sit with her. You don't say anything else about money, or courts, or shares. After a while you get out your phone, and find the recording, Ida's recording from June, and the place forty-one minutes in, and hold the phone near her ear on the pillow, very quietly.
+
+*The sand came in under the porch door,* says her own voice, from June, from under the birch tree, stronger than now. *My mother swept it every Saturday. And by Sunday it was back.*
+
+Karen listens. Her face doesn't change. You don't know if she knows it's her. At the end she closes her eyes.
+
+"That's Vigsø," she says. "That's the church at Hansted."
+
+"Yes."
+
+"I used to sing there."
+
+"I know, Mor."
+
+She's asleep before you've put the phone away. You sit with her hand in yours until Dorthe comes in at twelve with a tray and looks at the two of you and puts the tray down very quietly on the chest of drawers and goes out again.
+
+On the way to the car you write it in the notebook, standing by the bins, in the wind. *K.K., 20.9.2026: "Dorothy wrote: I have never seen the sea, is it very big. I wrote: yes, it is very big and very cold and it takes everything. I was eleven."* Familieoplysning. Not proof. The last thing she ever tells you about the Overgaards, though you don't know that yet.
 
 * [Continue](c10-trip-check)
 

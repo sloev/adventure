@@ -409,7 +409,7 @@ You hold her hand until the sparrows fly away.
 @set ASKEDKAREN
 @clear KARENPOUL
 
-* [Continue](c8-vice)
+* [Continue](c8-birthday)
 
 :: c8-noask
 You don't ask.
@@ -422,7 +422,7 @@ That's all. You don't know what it means, or if it means anything. You decide it
 
 @clear KARENPOUL
 
-* [Continue](c8-vice)
+* [Continue](c8-birthday)
 
 :: c8-holstebro
 You go to Holstebro on the Wednesday.
@@ -467,7 +467,7 @@ March 1977. A Tuesday or a Thursday, probably, a working day; Poul would have ha
 
 You don't go up. There's nothing up there. A dentist. You stand on the pavement until a woman with a pushchair asks you, politely, if you're all right, and you say yes, and go into the bakery, and buy a custard kringle, and drive it to Bent's, twenty minutes away, and eat it with him at his kitchen table, and don't tell him where you've been. Or you do. You don't know yet, sitting down, which you'll do. Either way it's the best kringle in Holstebro.
 
-* [Continue](c8-vice)
+* [Continue](c8-birthday)
 
 :: c8-vice
 On the Sunday between the two weeks, Magnus comes home from Copenhagen for the day, on the train, with Asta, to borrow the car for a festival in August, and stays for dinner, and after dinner you take him and Ida into the garage.
@@ -495,6 +495,41 @@ Nothing's missing. You look at the bench, the vice, the file in Ida's hand, the 
 Mette finds you there at ten, all three of you, and leans in the doorway in her dressing gown and says, "Do you know what time it is?", and then looks at them, and doesn't say anything else, and goes back in, and leaves the kitchen light on for you.
 
 * [Continue](c8-week2)
+
+:: c8-birthday
+On Saturday the eighteenth of July your mother is seventy-six.
+
+You all go: you and Mette and Ida, Lene and Jesper and Freja, and Bent, who drives himself from Holstebro with his hip and a bunch of sweet peas from the market. Magnus sends a video from Copenhagen of himself and Asta singing *I dag er det Karens fødselsdag* on a bicycle, badly, which Ida plays on her phone in the dayroom, twice. Fjordglimt does what Danish care homes do for birthdays: a flag on the table, a layer cake from the kitchen with *Karen 76* in white icing, coffee in the good cups, and the carers in a half-circle singing all four verses, with Dorthe leading in her West Jutland voice that's almost a song already.
+
+Karen sits at the head of the table in the blue cardigan, with a paper crown on, and looks at all of you with polite delight, as if you were a very nice choir that had come to visit.
+
+She doesn't know it's her birthday. Not really. She knows it's a party, and that the cake is for her, and that the big red-faced man with the sweet peas is someone she should know, and at one point she pats Bent's hand and says *Poul, you've got fat*, and Bent laughs so much he has to go out into the corridor, and comes back with his eyes wet, and says *she's right, Karen, I have*.
+
+You watch her. You've watched her every two weeks since January, and you've seen it, the slow going, the way the good mornings have got further apart and shorter, the way she sleeps more, the way the search on her face when she sees you takes three seconds now instead of one. Dorthe told you in June, in the corridor, kindly: *it's going faster now. It does, in the summer. I don't know why.*
+
+But today she sings.
+
+When the carers finish *I dag er det*, she opens her mouth and sings it again, on her own, the whole thing, every verse, in the clear thin soprano, with her hands folded on the table in front of the cake, and the whole dayroom goes quiet: the carers, the other residents in their chairs, Lene, Freja with her phone halfway up, Bent in the doorway. She sings her own birthday song to herself, word perfect, and at the end she says, "There," with satisfaction, and picks up her fork.
+
+Lene is crying. Freja has filmed it. Bent has turned away to the window.
+
+You go out to the car park afterwards, all of you, and stand by the cars in the hot July wind with the flag cracking on its pole over the entrance, and nobody wants to leave first.
+
+"She knew the words," says Lene. "She didn't know it was her birthday, and she knew the words."
+
+"The songs are the last thing to go," you say. "Dorthe told me. In January."
+
+"*Every* word," says Lene. And then, to you, quietly, while Jesper is putting Freja's bag in the boot: "You come every two weeks."
+
+"Most weeks."
+
+"I come at Christmas and her birthday." Lene looks at the building. "I'll come more. In the autumn. I'll come more."
+
+You don't say anything. You don't know if she will, and you don't know if it matters, by the autumn. You put your hand on her arm for a second, which you never do, and she lets it stay there, which she never does.
+
+Bent, at his car, calls across the car park: "Søren! Next year I'm bringing a bigger cake. Seventy-seven. That's a good number. Two sevens." And he gets into his car with his hip, and winds down the window, and says, "Drive carefully," to all of you, and goes.
+
+* [Continue](c8-vice)
 
 :: c8-week2
 Then Mette's holiday week. The last week of July.

@@ -241,6 +241,53 @@ You think about it. "Yes," you say. "I think so. It's like — it's like reading
 
 "Good," says Mette, and holds on to your hand, and is asleep again in two minutes, the way nurses can be; and you lie there with the phone face down on the duvet, glowing faintly through the cover, and think about the pinned post, and the words *We are many*, until you fall asleep too.
 
+* [Continue](c4-notebooks)
+
+:: c4-notebooks
+On the Thursday before your birthday you open the box from the shed.
+
+Not the shoebox. The other one: the cardboard box that came back from Struer in January with the taps and dies in it, and the micrometer, and, at the bottom, under a layer of oily rags you never got round to throwing away, a stack of small black notebooks held together with a rubber band.
+
+You'd seen them in January and thought *work*. They are. They're Poul's toolroom notebooks: pocket-sized, black oilcloth covers, the kind they sold at the stationer's in Struer for forty years. Thirty-one of them, numbered on the spine in white paint, 1966 to 2001. Every page squared, every page filled in his square toolmaker's capitals with measurements, sketches, tolerances. *STANSEVÆRKTØJ, FRONT, BEOGRAM 4000. HUL Ø 3,2 +0,02/-0. RADIUS 0,5.* Drawings of press tools in perfect isometric, with a ruler, in pencil. Lists of steel. Lists of jobs. Once, in 1972, a sketch of a kite, with measurements, labelled *TIL BENT'S DRENG?* For Bent's boy?, which you think must be Kenneth, two years old, and you've never heard of a kite.
+
+You sit on the floor of the office with your back against the radiator and read them in order, because you read things in order.
+
+1976. Notebook 11. Tool numbers, steel orders, a sketch of a jig for drilling the loudspeaker grilles for the Beovox. And in March, among the measurements, a single line in pencil, different, smaller:
+
+*Holstebro kl. 16.30. K. Kontant.*
+
+Holstebro, 16:30. K. Cash.
+
+Then measurements again, for weeks. Then, in May, the same line. June. July. *Holstebro kl. 16.30. K.* Four times. The four invoices from the pension binder. He wrote them in his work notebook, between the steel orders and the tolerances, as if they were jobs.
+
+You turn the pages faster. 1977. Notebook 12.
+
+March. The fourteenth. In the middle of a page of drawings for a hinge, in pencil, in the same square capitals as every tolerance he ever wrote:
+
+*SØREN FØDT KL. 04.10. 3450 G. 52 CM. ALT VEL.*
+
+Søren born at 04:10. 3450 grams. 52 centimetres. All well.
+
+And under it, smaller, the only time in thirty-five years of notebooks, as far as you ever find, that he writes something that isn't a measurement:
+
+*Min dreng.*
+
+My boy.
+
+Then, the next line, back to the hinge. *BOLT M6 x 20. 4 STK.*
+
+You sit on the floor of the office with notebook 12 open on your knees. It's ten at night. Downstairs Mette has the radio on. On your phone, in the app you've opened every evening this week, there is a list with three strangers at the top of it, and a man with your ears in a cluster labelled blue, and the word *Daughter* and nothing that says *Father*.
+
+And here, in pencil, in a toolmaker's notebook, between a hinge and a bolt, there's a measurement. Weight, length, time. The only measurement he ever took of you. And under it, two words that aren't a measurement at all, that he wrote on the morning you were born, in the canteen at B&O probably, at the end of a night shift, because he went to work, because of course he went to work.
+
+He knew. He'd sat in the waiting room at Nørregade with the yellow chairs four times and paid in cash. He knew exactly what he was writing.
+
+*Min dreng.*
+
+You put notebook 12 in the drawer of your desk, not back in the box. You put the rubber band round the other thirty. You don't show it to anyone, that night. You'll show it to Lene, one day, maybe. You'll show it to Ida.
+
+When you go downstairs Mette looks up from the sofa, at your face, and turns the radio off, and doesn't ask. You sit down next to her, and after a while you say, "He wrote down my weight. In his work notebook. Between a hinge and a bolt." And she takes your hand and says, "Of course he did," as if she'd always known that's the kind of man he was, and perhaps she had.
+
 * [Continue](c4-birthday)
 
 :: c4-birthday

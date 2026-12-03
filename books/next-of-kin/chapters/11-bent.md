@@ -346,6 +346,53 @@ You sleep on his sofa, under the wedding photograph, with your feet hanging over
 
 You don't get up. You let him have it. It's his.
 
+* [Continue](c11-kjaerhuset)
+
+:: c11-kjaerhuset
+In the morning Bent makes coffee in the filter machine and eggs in a pan and doesn't mention the night, or the plastic folder, which is back in the carrier bag by the door, squared up, as if it had never been opened.
+
+At nine, with the plates in the sink, he says: "Have you got the car?"
+
+"It's outside."
+
+"Then drive me somewhere." He's putting on his coat already. "You've had the map on your wall since January, Ida says. The one with Kjærhuset on it. I want to see where it was. I was there every Sunday till I was nine and I couldn't find it now if you paid me."
+
+So you drive him out of Holstebro, south-east, on the ring road past the garden centre and the wind farm, with the 1844 map on your phone on his knee, and him turning it round to match the road, the way men of his generation turn maps, because a map should face the way you're going.
+
+"There," he says, at a crossroads you'd have driven straight through. "That's the brook. They straightened it. It used to wiggle. We fished for sticklebacks in it with a jam jar." He points. "And that was the lane. It's gone. It went up there, past the pond, to the house."
+
+You pull in by a field gate. The maize has been cut; the field is stubble, brown and white with the first frost, running away flat to a line of poplars and the brook. You get out. Bent gets out more slowly, with his stick, and stands by the gate with his collar up.
+
+You walk the field edge with the phone, the way you'd walk a boundary at work. The GPS puts the blue dot on the 1844 sheet, and the 1844 sheet under the blue dot, and you walk until the dot sits on the small red rectangle with *14d* beside it, *Huset ved Kjæret*, and you stop.
+
+It's nothing. Stubble. A slight rise in the ground, a few metres square, and in the furrows, where the plough has turned them up, bits of brick. Old yellow brick, soft, crumbled at the edges. A shard of blue-glazed pottery. A rusted iron something, the size of your hand, that might have been a hinge.
+
+You pick up a piece of the brick and hold it.
+
+Bent has come up behind you, slowly, along the furrow, with his stick going into the soft ground. He looks at the brick in your hand, and at the rise in the field, and at the poplars, and the brook, and the line of the old lane he says was there.
+
+"The kitchen was here," he says, and taps the ground with his stick. "Farmor's kitchen. Ane Kirstine. With the black stove and the bench along the wall and the rabbit hutches out the back, there, towards the brook." He points with the stick. "Farfar sat in the corner by the stove. He had a cough. Lungs. He coughed all the time, I was frightened of him because of the cough. He gave us sugar lumps from his waistcoat pocket." He's quiet for a moment. "Far couldn't kill the rabbits. Poul did them. Eleven years old. Farmor would hand him the knife and Far would go and stand by the brook with his back to the house."
+
+You stand in the stubble with the brick in your hand and Bent beside you. The wind comes across the field, cold, from the west, and rattles the poplars.
+
+"She wrote to the court," you say. "Ane Kirstine. In 1946. In pencil. *He does not sleep at night.*" If you photographed it in Viborg you have it on your phone, and you show him; if you didn't, you tell him the words, which you know by heart.
+
+Bent reads it, or hears it, and looks at the ground.
+
+"She came to the wedding," he says. "Far and Mor's. In 1947. In her black dress. She was the only one from his side who came. My mother's people wouldn't sit with her. She sat at the end of the table on her own and ate her cake and then she took the bus home." He shakes his head slowly. "I only know because Mor told Grethe, and Grethe told me, after the funeral. Forty years later." He turns his stick in the soft earth. "Everybody in this family knew one thing and told it to one other person and then nobody ever said it again."
+
+"Until this year."
+
+"Until this year." He looks at you. "That's you, knægt. That's what you did. You made everybody say their one thing."
+
+You don't know if he means it as thanks. You think he probably doesn't know either.
+
+You give him the brick. He turns it over in his big hand, and weighs it, the way Poul weighed tools, and puts it in his coat pocket.
+
+"For the shelf," he says. "Next to Mor."
+
+On the drive back he's quiet until the ring road. Then, at the roundabout by the garden centre, he says, to the windscreen: "They should put a sign. A little one. *Here was Kjærhuset.*" And then: "They won't. Nobody puts signs up for smallholders." And then, after a while: "You could put it in your book. If you ever write one. That's a sign, too."
+
 * [Continue](c11-lone-check)
 
 :: c11-lone-check

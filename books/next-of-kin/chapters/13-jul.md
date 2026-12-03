@@ -32,7 +32,7 @@ Lene rings on the evening of the fourth. She's had the same letter.
 
 "Will you find out how? You're good at finding things out." A pause. "Don't tell Jesper it was my idea. He thinks I'm practical."
 
-* [Continue](c13-ida)
+* [Continue](c13-room)
 
 :: c13-lene-new
 Lene rings on the evening of the fourth. She's had the same letter.
@@ -58,6 +58,57 @@ Then, after a long pause, in a different voice: "A teacher. Forty-one years." An
 "No."
 
 "Find out how," says Lene. "You're good at finding things out. Apparently." And hangs up, and rings back two minutes later to say she's sorry she hung up, and that she'll come for Christmas, all of them, if that's still all right, because she can't face Odense with nobody's house to go to.
+
+* [Continue](c13-room)
+
+:: c13-room
+On Saturday the fifth you and Lene clear Karen's room at Fjordglimt.
+
+The home has been kind about it. *Take the time you need*, Dorthe said on the phone, *but the room has a waiting list, Søren, and there's a man in Lemvig whose wife can't lift him any more*, and you understood, and said you'd come on the fifth. Lene drives up from Odense. You meet in the car park by the bins at ten, in the rain, and stand for a moment by the two cars with your hoods up, not going in.
+
+"I did this already," Lene says. "In March. Far's house. I can't believe I'm doing it again in December."
+
+"I know."
+
+"Nine months." She looks at the low yellow building with the birches. "She was here nine months longer than him. Do you think she knew?"
+
+"I don't know."
+
+"No," says Lene. "Nobody knows anything." And she goes in, quickly, the way she goes into cold water.
+
+The room is the same, and isn't. The bed has been stripped. The mattress is bare, with its plastic cover. The photographs are still on the wall above the bed, and the Christmas cactus on the windowsill is in flower again, absurdly, pink, the way it was in January, as if nothing had happened at all. Dorthe has put two cardboard boxes on the floor and a roll of bin bags on the chair, and gone, tactfully, to do something else.
+
+It takes two hours. There isn't much. A woman who moved into twenty square metres two years ago, with a wardrobe and a chest of drawers, doesn't leave much. The cardigans, the soft trousers. The navy coat and the hat from January. The handbag, which you open, and which has in it a comb, a handkerchief with an embroidered K, a lipstick, two buttons, a bus ticket from Holstebro to Struer dated 2019, and nothing else. Lene holds the handkerchief for a long time and then puts it in her own pocket.
+
+In the top drawer of the chest, under the vests, folded flat, there are two crowns.
+
+The paper one, gold card with paste jewels, from Fastelavn. *Kattedronning.* The queen of the cats. And under it, flattened, a second one, plain paper, the one the carers made the residents to wear in the afternoon. She kept them. Someone helped her keep them, or she put them there herself, on a good day, in the drawer, under her vests, where people keep the things they don't want anyone to throw away.
+
+You hold them. Lene looks at them over your shoulder.
+
+"Fastelavn," you say. "She hit the barrel three times and the bottom fell out. She was the cat queen. They put both crowns on her."
+
+Lene doesn't say anything. Then she sits down on the bare mattress, on the plastic, which crackles, and starts to cry, properly, the way she didn't at the urn or the funeral or the probate court, with her hands over her face.
+
+You sit down beside her. The plastic crackles again. You don't put your arm round her, because she'd hate it; you sit with your shoulder against hers, the way you sat on the stairs at Havnegade when you were nine and twelve and your parents were shouting in the kitchen about money, the only time you ever heard them shout.
+
+"I didn't come," Lene says, through her hands. "At Fastelavn. I never came on the Sundays. You came. I had Freja's handball and Jesper's mother and I thought, Søren goes, Søren's closer, it's fine." She takes her hands away. Her face is wrecked. "She was the cat queen and I wasn't there."
+
+"She didn't know who was there, Lene. Not by the evening."
+
+"*I* know who was there." She wipes her face with the heel of her hand. "That's the point."
+
+After a while she stands up and takes the gold crown out of your hands, carefully, and puts it in her own bag, flat, between two magazines so it won't bend. And she leaves the plain one for you.
+
+Dorthe comes back at twelve and helps you carry the boxes to the cars. At the door to the *Skrænten* wing she punches in the code from the laminated card above the keypad, the code you could have recited in your sleep by June, and holds the door, and then, when you're both through it, she says:
+
+"She sang, you know. At the end. The Thursday before. The lark one." She looks at Lene, not you. "She sang the first verse, and then she said, *Poul always asks me for that one*, and then she went to sleep." Dorthe lets the door close. "I thought you'd want to know. I tell all the families what the last song was. If there was one. There usually is."
+
+Lene nods. She can't speak.
+
+In the car park, by the bins, in the rain, Lene hugs you, suddenly and hard, which she hasn't done since your wedding.
+
+"Christmas," she says, into your coat. "At yours. All of us. Bent too." She lets go. "I'm bringing the crown."
 
 * [Continue](c13-ida)
 
