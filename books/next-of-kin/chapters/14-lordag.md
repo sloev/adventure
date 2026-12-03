@@ -197,7 +197,7 @@ She looks at you for a long moment. Then she laughs, and picks the fork up again
 :: c14-heir-iowa
 You write: *Elk Horn.*
 
-Because that's what it comes down to, when you sit with it: a lilac by a sod house, and a flat stone that says *TEACHER*, and a man in a cap who touched it to buy two hundred and forty acres, and a community hall with æbleskiver at a dollar. You went. You stood on it. Whatever the money is, it's that.
+Because that's what it comes down to, when you sit with it: a trunk with *AMERIKA* painted on the lid, with a *k*, and four wooden steps where a girl sat in 1962 with her hand up against the sun, and a courtroom in Harlan where you said *she remembers the ham*. You went. You sat on the step. Whatever the money is, it's that.
 
 * [Continue](c14-heir)
 
@@ -213,19 +213,19 @@ You don't regret it, exactly. Rasmus Vinther's people did real work, a hundred a
 :: c14-heir
 The money hasn't come. It won't for months. Mark Christensen's final report went to the court in Harlan on the fourth of January; the court sits on it until it doesn't. *Spring*, he wrote. *Summer, if anything goes wrong. Things go wrong.* Then it will go from Iowa to the estate of Karen Kjær in Holstebro, by international transfer, with a fee, and from there, when the probate court is satisfied, to you and to Lene, half each.
 
-You and Lene have done the arithmetic together, on the phone, on a Sunday in December, like two people dividing up a hedge. A bit over four hundred thousand kroner each, if Kevin's eleven thousand four hundred and fifty an acre holds and nothing goes wrong. Less, if you signed. No inheritance tax, because Dot didn't live in Denmark; Lene had her husband's accountant check, twice.
+You and Lene have done the arithmetic together, on the phone, on a Sunday in December, like two people dividing up a hedge. A bit over four hundred thousand kroner each, if Kevin Rasmussen's eleven thousand four hundred and fifty an acre, at the auction in October, holds and nothing goes wrong. Less, if you signed. No inheritance tax, because Dot didn't live in Denmark; Lene had her husband's accountant check, twice.
 
 It's not a fortune. It's more than nothing. It's a new roof in Viby and a fund for Ida and Magnus, and Freja and Oliver, and something to Harlan: a sum Lene has decided on, to the elementary school where Dot taught third grade for forty-one years, *for the library*, which Mark Christensen says he'll arrange and which has made the school's principal write you an email with more exclamation marks than Linda's.
 
-And Linda. Every Sunday. At four in the afternoon her time, eleven at night yours. Long emails about the weather in Shelby County and the museum and Gary's knee and what she's reading, and once, in December, a photograph of a lilac bush under snow, by a square of grass, with a white farmhouse behind it with the blinds up now and Christmas lights on the porch. *Kevin's son and his wife moved into the old place!! Two little kids!! There are toys on Dot's porch!! She would be SO pleased!!!*
+And Linda. Every Sunday. At four in the afternoon her time, eleven at night yours. Long emails about the weather in Shelby County and the museum and Dale's knee and what she's reading, and once, in December, a photograph of four wooden steps under snow, swept, with a white farmhouse behind them with the blinds up now and Christmas lights on the porch. *Kevin's son and his wife moved into the old place!! Two little kids!! There are toys on Dot's porch!! She would be SO pleased!!!*
 
-You drive home in the early dark. At dinner Mette asks how the churchyard was. Then she says, "Linda wrote. While you were out. On my phone, because yours was off." She turns the phone round. A photograph of the community hall in Elk Horn, decorated for something, a banner across the stage: *VELKOMMEN TIL ELK HORN — DANISH DAYS 2027 — MAY 22–23*. And underneath, from Linda: *You're all coming. ALL of you. Gary's already making a list of pancakes.*
+You drive home in the early dark. At dinner Mette asks how the churchyard was. Then she says, "Linda wrote. While you were out. On my phone, because yours was off." She turns the phone round. A photograph of the community hall in Elk Horn, decorated for something, a banner across the stage: *VELKOMMEN TIL ELK HORN — DANISH DAYS 2027 — MAY 22–23*. And underneath, from Linda: *You're all coming. ALL of you. Dale's already making a list of pancakes.*
 
 Ida reads it over Mette's shoulder.
 
 "May," she says. "After my exams." She looks at you. "Far. Can we?"
 
-You think about the lilac. It'll be in flower in May.
+You think about the step. The corn will be up to your ankles in May.
 
 "Yes," you say.
 
