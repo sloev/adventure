@@ -110,6 +110,39 @@ The kitchen goes quiet.
 
 Bodil turns round with the pot, and looks at you, with her very blue eyes, for exactly one second longer than she needs to.
 
+* [Continue](c7-harbour)
+
+:: c7-harbour
+After dinner, while Bodil and Mette wash up and Ida falls asleep on the sofa with her phone on her chest, Holger takes you down to the harbour.
+
+"Come on," he says, getting his cap off the hook. "Before the light goes. I want to show you something."
+
+It's ten o'clock and the light hasn't gone; it won't go properly until midnight, this close to midsummer, and even then only to a deep blue. You walk down through the terraced streets, Holger in front with his rolling fisherman's walk, past the church and the square and the old warehouses, to Thisted harbour on the fjord: a small harbour now, mostly pleasure boats, a few old wooden fishing boats kept by men like him for the sake of it, the smell of tar and diesel and seaweed.
+
+He takes you to a shed. One of a row of black-tarred wooden sheds at the end of the harbour, with a padlock that he opens with a key from his trouser pocket, and inside, in the dark and the smell of old rope and fish and engine oil, he switches on a single bulb.
+
+Nets. Piled, folded, hung on hooks, brown and green and orange, some of them old, very old, hand-knotted cotton gone stiff and black. Floats, glass ones in string bags and newer plastic ones. Oars. A box of hooks. A workbench with a vice, a smaller one than Poul's. And on the wall, above the bench, photographs, pinned up, curling, faded: boats, and men in oilskins on boats, and men on beaches in front of boats, and a whole crew of men in a row on the beach at Hanstholm in 1938, squinting, with their hands on their hips.
+
+"My shed," says Holger. "Bodil calls it the museum. I come down here and mend nets I'm never going to use." He laughs. "It's like your wall. Ida told me about your wall."
+
+He takes you along the photographs, one by one, with his finger.
+
+"That's *Kirstine*. T 214. My boat. Fourteen metres. Thirty-one years." A blue-and-white boat in a grey sea. "That's my father, Anders, on his boat, *Ane Marie*, named for his mother." A man in a cap with a pipe. "That's my farfar, Jens Vestergaard, the one under the stone at Hansted, on the beach at Vigsø, 1910, with the boat on the rollers. And that — " he taps a figure at the edge of a group of men on a beach, in long waders, beside a boat " — that's Christen Overgaard. Your great-grandfather. I always knew who he was. Farmor told me, when I was a boy. *That's my brother Christen, he's a good fisherman and a terrible singer.*" He chuckles. "I never thought anything of it. Everybody in Vigsø was in everybody's photographs."
+
+You look at the man at the edge of the group. A big man, in a cap, with a moustache and the long straight nose with the slight hook at the end, standing a little apart from the others with his hands in his pockets, the way Poul stood at the dance in Hurup. Or the way Karen said he stood.
+
+*Christen P. Overgaard, fisker, 1879–1950*, on a stone with an anchor under the crooked pines at Hansted.
+
+"Can I photograph it?"
+
+"Take it." Holger unpins it from the wall, carefully, and holds it out. "I've got others. Take it. It's your family." And then, because he doesn't know yet, because nobody's told him yet, he adds: "Funny, isn't it. Your family and mine, on the same beach. A hundred years ago. And then you marry my girl."
+
+You take the photograph. You don't say anything. You can feel the thing you know pressing on your chest, *Ane Marie, 1884, his grandmother and your morfar's aunt*, and Mette's voice, *not on the phone, at Sankt Hans*, and you hold it.
+
+"Small country," you say.
+
+"Small country," says Holger. "Smaller up here." He switches off the bulb. In the dark, before he opens the door, he says, "Mette's had a face on since she got here. You too. I'm not stupid, Søren. I've been married to Bodil for fifty-two years. I know when people are deciding when to tell me something." He opens the door. The blue light of the midsummer night comes in, and the smell of the fjord. "Whenever you're ready. I'm not going anywhere. I've got no boat."
+
 * [Continue](c7-vigsoe)
 
 :: c7-vigsoe

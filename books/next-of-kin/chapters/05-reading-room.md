@@ -754,7 +754,7 @@ The silence goes on for so long that you think the line has dropped.
 
 @set BENTTOLD
 
-* [Continue](c5-end)
+* [Continue](c5-ward)
 
 :: c5-tell-right
 You tell him about the arrest at the timber yard, and the camp, and the statement: the unemployment, the NSU and the football, Finland, *det var ikke saadan det var*, *he regrets it*. You tell him about Ane Kirstine's letter, *he does not sleep at night*, and you hear him make a sound. You tell him about the sentence, and the parole in September 1946, and he says *September*, and you can hear him doing the same sum you did.
@@ -779,7 +779,7 @@ You don't say anything.
 
 @set BENTTOLD
 
-* [Continue](c5-end)
+* [Continue](c5-ward)
 
 :: c5-notell
 You don't ring. Not tonight. You'll tell him properly, in Holstebro, at his kitchen table, with the kringle, when you can see his face. That's what you tell yourself. You don't know if it's true.
@@ -791,6 +791,49 @@ You ring Lene instead.
 "I already did," says Lene. "I was ringing to tell you." Then: "How was Viborg?"
 
 You tell her about the timber yard and the camp and the letter from Ane Kirstine. You don't tell her about the margin. She listens without interrupting, which is not like her, and at the end she's quiet for a moment, and then she says, "He bought me an ice cream every Saturday in summer. At the kiosk by the harbour. With a flødebolle on top." And then: "Okay. I'm glad you went. I'm glad it was you." And then, briskly: "Takeover's the first of July. The shed has to be empty by then, Søren. *Empty*."
+
+* [Continue](c5-ward)
+
+:: c5-ward
+On the last Friday in April, at lunchtime, you go to see Mette at work.
+
+You've never done it. In twenty-five years of her nursing, you've collected her from the car park, dropped off a forgotten lunch at reception, waited in the café; you've never been on her ward. It's not that kind of job; you don't visit a cardiology ward like you'd visit an office. But she's been ward sister for four weeks, and she comes home grey and quiet and talks about rotas, and you want to see it. She says yes, at one, for twenty minutes, *if nothing's happening*.
+
+Skejby is a city. Aarhus University Hospital, the new one, built in the 2010s on the fields north of the city: a long low sprawl of grey and white buildings with glass walkways between them and car parks the size of farms and a light-rail stop and its own bakery. It took you eleven minutes to walk from the car to the right corridor. Mette's ward is on the third floor of a building with a letter and a number, behind a pair of doors with a sign and a hand-gel dispenser and a laminated notice about visiting hours.
+
+She meets you at the doors. She's in her uniform, the white tunic and trousers, with the ward-sister lanyard and a pen in her breast pocket and her hair tied back, and she looks — you don't have the word for it. Not like Mette in the kitchen. Taller, somehow. Like someone who belongs to the building.
+
+"Twenty minutes," she says. "Gel your hands."
+
+She shows you the ward. Twenty-four beds in rooms of two and four, a nurses' station in the middle with screens showing heart rhythms in green lines, the little peaks and troughs going past, twenty-four lives on a monitor. Nurses moving fast and quietly in soft shoes. A doctor writing on a tablet. A trolley of medicines. The sounds: monitors beeping, a phone, someone laughing in the kitchen, an old man in a room by the window saying *nurse, nurse* in a thin voice, and a young nurse saying *I'm coming, Holger*, and going.
+
+Holger. You look at Mette. She smiles, slightly. "It's a common name."
+
+She doesn't stop working while she shows you round. She can't. A nurse called Line comes up with a question about a discharge, and Mette answers it in four words. A porter asks where to put a bed. Hamid, the nurse she said would be better at the job than her, puts his head round a door and says *Mette, have you got a minute, Mr Andersen's daughter is here*, and Mette says *thirty seconds*, and squeezes your arm, and goes.
+
+You stand by the nurses' station and watch her through the glass of a door. A family room: a woman of about fifty, crying, and a younger man, her son probably, standing by the window with his arms folded, and Mette, sitting down. Not standing over them. Sitting, on a low chair, so her head is lower than theirs, with her hands open on her knees, talking quietly. You can't hear anything. You watch the woman stop crying, slowly. You watch the son unfold his arms. You watch Mette put her hand, briefly, on the woman's arm, and take it away.
+
+Hamid comes and stands beside you at the station with a cup of coffee.
+
+"She's very good," he says. "You know that?"
+
+"I know she's good."
+
+"No," says Hamid. "I mean she's *very* good. At that." He nods at the glass. "Telling people the thing. Most of us are scared of it. She's not scared of it. She just sits down and tells them, and then she stays." He drinks his coffee. "Mr Andersen's not going home. The daughter needed to hear it from someone who'd stay." He looks at you. "She said you're doing your family history. Finding things out. Telling people."
+
+"Trying."
+
+"Hm," says Hamid. "Then you should watch her. That's how you do it. You sit down lower than them, and you say it plainly, and you don't leave straight after." He puts his cup on the counter. "Twenty years I've been watching people do it badly. She does it right."
+
+Mette comes out at 13:19, nineteen minutes, and gels her hands, and walks you back to the ward doors.
+
+"Well," she says. "That's my ward."
+
+"Hamid says you're very good at telling people the thing."
+
+She looks surprised, and then pleased, and then something else. "Hamid's a romantic." At the doors she stops. "Søren. Whatever you find, this year. Whoever you have to tell." She looks at you, very steadily, her ward look. "Sit down lower than them. Say it plainly. And don't leave straight after."
+
+Then she goes back through the doors, fast, in her soft shoes, and you hear her say, before they close, "*Line*, has the eleven-thirty been —", and she's gone, into her building, and you walk the eleven minutes back to the car.
 
 * [Continue](c5-end)
 

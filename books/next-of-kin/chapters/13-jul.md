@@ -213,12 +213,49 @@ She doesn't say anything else. She doesn't need to. You think about Mette coming
 
 "I know," says Mette. "I can see you." She takes the paper-plate hat off and puts it on your head. "Keep being here. That's all."
 
-* [Continue](c13-eve)
+* [Continue](c13-cards)
 
 :: c13-advent-ok
 "I know," you say. "I'm out of it now."
 
 "No you're not," says Mette, laughing. "You'll never be out of it. You'll be in there at eighty with a magnifying glass." She takes the paper-plate hat off and puts it on your head. "I don't mind. I like knowing where you are."
+
+* [Continue](c13-cards)
+
+:: c13-cards
+On the first Sunday of Advent you write Christmas cards.
+
+You've never written Christmas cards. Mette writes them, every year, forty of them, at the kitchen table in the first week of December, to her side and yours, with a photograph of the children printed at the Netto and a line in each one in her quick nurse's hand. You sign them at the bottom when she pushes them across the table. That's your Christmas card contribution: *Søren*, forty times.
+
+This year you buy a box of your own. Plain cream cards with a small red heart on the front, from the stationer's in town, where you buy the squared notebooks. And on Sunday afternoon, with the first Advent candle lit on the table and the rain on the window, you sit down and write them, in your surveyor's capitals, because that's the only way you know how to write.
+
+To *Birthe Lauritsen, Skive*, who read *Inderste* in nine minutes on a Saturday in January, if you posted in her group; or whose name you only know from the bottom of someone else's thread, if you didn't, in which case you look it up and write it anyway. *Tak for alle de ord, De har læst for os andre.* Thank you for all the words you've read for the rest of us.
+
+To *Anne-Marie Dahl, Rigsarkivet, Viborg*. *Tak fordi De læste marginen.* Thank you for reading the margin. Or, if you didn't need her to: *Tak for blyanterne og tavsheden.* Thank you for the pencils and the quiet.
+
+To *Kurt Holm, Hurup Lokalhistoriske Arkiv*. To *Inga Bertelsen, Klitgaard, Vigsø*, care of the Overgaard Feriepark, because you don't know her address, and you trust that someone will get it to her. To *Inge*, the chairman of the genealogy society, and *Arne*, with his three Christen Jensens.
+
+To *Dorthe, Plejecenter Fjordglimt, Skrænten*. You write that one three times. In the end it just says: *Tak for alt. For hendes sidste år. Søren.* Thank you for everything. For her last year.
+
+To *Linda and Dale Haugaard, Elk Horn, Iowa, USA*, in English. To *Mark A. Christensen, Christensen & Bruhn, Harlan*. To *Jakob*, at work, who builds model railways and once said *that's a nice thing to have*.
+
+To *Camilla Bruun, Silkeborg*, if you know her. To *Hans-Jørgen Nielsen, Ahornvej 7, Sønderborg*, if he's yours to write to. To *Bent*, though you'll see him on Christmas Eve, because he'll put it on the shelf by the window next to his mother.
+
+Twenty-three cards. It takes you all afternoon. Mette, at the other end of the table with her own forty, watches you without saying anything, and at one point gets up and makes you a cup of tea and puts it by your elbow and goes back to her pile.
+
+At the end, when you've sealed the last envelope, she reaches across and picks up the box of cream cards with the red hearts, and counts what's left.
+
+"One left," she says.
+
+You look at it.
+
+You know who it's for. You've known since you bought the box. There's nobody to send it to. There's no address. There's a man in an obituary from 2014 with your ears, and a son in Aarhus with a lawyer, and twenty-three people in a group chat, and a box of invoices in a desk drawer, and nothing to say, nothing at all, that a card could hold.
+
+You put the last card back in the box, blank, and put the box in the drawer with Poul's notebook.
+
+"Not that one," you say.
+
+"No," says Mette. "Not that one." And she pushes her pile of forty across the table to you, and you sign them, *Søren*, forty times, the way you always do.
 
 * [Continue](c13-eve)
 
