@@ -49,9 +49,8 @@ Status: **planned** = reserved, not yet in any chapter; **live** = used in a mer
 | `HEART` | live | Booked a heart check after Camilla's warning (ch9) | Ch10: echocardiogram finds mild HCM; Ida and Magnus offered screening |
 | `HJTRUTH` | live | Told Hans-Jørgen in Sønderborg that Søren is not Inger's blood (not Poul's son) | Ch11/13: Hans-Jørgen's letters to Søren; Ch14 variant |
 | `VINDERUP` | live | Went to the half-siblings' summer meeting in Vinderup (ch9) | Ch12 (press decision), ending *The Half-Brother* |
-| `SETTLED` | planned | (unused; reserved name for The Settlement ending route if a later chapter needs to remember it) | — |
-| `IOWA` | planned | Flew to Iowa | Ch10–Ch14 |
-| `LATE3` | planned | Put research ahead of family (Ch10) | Ending *The Long Evening* |
+| `IOWA` | live | Flew to Iowa | Ch10–Ch14 |
+| `LATE3` | live | Put research ahead of family (Ch10) | Ending *The Long Evening* |
 | `PUBLISHED` | planned | Published the full tree | Ending *The Archivist* |
 | `DUNES` | planned | Published only the Overgaard/Thy research | Ch14 variant |
 | `LEGEND` | planned | Audited the "Kaptajn Thomsen" noble line and found the break | Ch12: no public correction; Ch13 Holger's version at the table |

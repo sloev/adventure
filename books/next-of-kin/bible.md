@@ -141,6 +141,7 @@ The `@tbc` rule applies: until chapter 14 exists, the last written chapter ends 
 ## Endings (resolved in chapter 14)
 
 - **The Lid** (early, ch6): Søren stops in May. Signs what needs signing, puts the box on the top shelf, sleeps.
+- **The Settlement** (early, ch10): after the heirship order in October, Søren closes the blue folder: the money for Karen's care, the cardiologist once a year, and the rest left where it is.
 
 - **The Archivist** (`PUBLISHED` + three threads followed): the tree is public, footnoted and correct. Two relatives no longer speak to you; four new ones do.
 - **The Keeper** (`DRAWER`): you know; nobody else does. The binder sits in the office. Mette asks once, in January, whether you're going to do anything with it.

@@ -92,6 +92,13 @@ What the plan and the book claim, how sure the authors are, and what a specialis
 | 91 | Aarhus Stadsarkiv is in Dokk1 and holds old address books and photographs. | Ch9 (expansion) | Medium | — |
 | 92 | A private Danish Facebook group for unexpected parentage ("Uventet forældreskab") is invented; such groups exist in many countries. | Ch4 (expansion) | — | Invented; keep it unnamed if a real group has this name. |
 
+| 93 | Copenhagen–Chicago (SAS) direct; connections to Omaha; Elk Horn ~1 hour from Omaha airport. | Ch10 | Medium-high | 2026 routes. |
+| 94 | Elk Horn: ~600 people, Danish windmill, Museum of Danish America with a Genealogy Center; æbleskiver in the café. | Ch10 | Medium | Population; café details invented. |
+| 95 | Shelby County Courthouse in Harlan: red sandstone, 1893, clock tower. | Ch10 | Medium | Building date and material. |
+| 96 | Iowa heirship determination at a short hearing; heirs may attend, not required; estate auction and distribution months later. | Ch10 | Medium | Procedure. |
+| 97 | HCM: septum >15 mm in adults diagnostic; 17 mm with no obstruction = mild; avoid heavy competitive sport; annual follow-up; cascade screening of relatives; genetic testing for the family variant. | Ch10 | High | Current Danish guidance on sport and screening ages. |
+| 98 | US inheritance received by a Danish resident from a non-Danish-domiciled decedent: Danish tax treatment. | Ch10 | Low | Not stated in prose; check before Ch13–14 mention money after tax. |
+
 ## History
 
 | # | Claim | Where | Confidence | Please verify |
