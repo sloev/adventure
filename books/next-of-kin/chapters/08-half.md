@@ -409,7 +409,7 @@ You hold her hand until the sparrows fly away.
 @set ASKEDKAREN
 @clear KARENPOUL
 
-* [Continue](c8-birthday)
+* [Continue](c8-heat)
 
 :: c8-noask
 You don't ask.
@@ -422,7 +422,7 @@ That's all. You don't know what it means, or if it means anything. You decide it
 
 @clear KARENPOUL
 
-* [Continue](c8-birthday)
+* [Continue](c8-heat)
 
 :: c8-holstebro
 You go to Holstebro on the Wednesday.
@@ -467,7 +467,7 @@ March 1977. A Tuesday or a Thursday, probably, a working day; Poul would have ha
 
 You don't go up. There's nothing up there. A dentist. You stand on the pavement until a woman with a pushchair asks you, politely, if you're all right, and you say yes, and go into the bakery, and buy a custard kringle, and drive it to Bent's, twenty minutes away, and eat it with him at his kitchen table, and don't tell him where you've been. Or you do. You don't know yet, sitting down, which you'll do. Either way it's the best kringle in Holstebro.
 
-* [Continue](c8-birthday)
+* [Continue](c8-heat)
 
 :: c8-vice
 On the Sunday between the two weeks, Magnus comes home from Copenhagen for the day, on the train, with Asta, to borrow the car for a festival in August, and stays for dinner, and after dinner you take him and Ida into the garage.
@@ -495,6 +495,49 @@ Nothing's missing. You look at the bench, the vice, the file in Ida's hand, the 
 Mette finds you there at ten, all three of you, and leans in the doorway in her dressing gown and says, "Do you know what time it is?", and then looks at them, and doesn't say anything else, and goes back in, and leaves the kitchen light on for you.
 
 * [Continue](c8-week2)
+
+:: c8-heat
+The heat breaks every record that week. Twenty-nine degrees on Wednesday, thirty-one on Thursday, which in Aarhus is a news story and in the old houses of Viby is a kind of siege: the bedrooms under the roof hold the day's heat until three in the morning, and nobody sleeps.
+
+On Thursday night, at midnight, Mette says, "Right," and gets up, and drags the mattress off the spare bed and down the stairs and out through the back door onto the lawn, and you follow her with the duvet and the pillows, and the two of you lie in the garden under the apple tree, on a mattress on the grass, in your underwear, like teenagers, with the sky going deep blue and never quite black.
+
+You haven't done anything like it in twenty years. Not since a festival in Skanderborg, before the children, in a tent that leaked.
+
+It's cooler outside. There's a breath of air from somewhere. The neighbour's cat comes and looks at you with contempt and goes away. A hedgehog crosses the lawn at one in the morning, rustling, and Mette grabs your arm and whispers *look*, as if it were a lion.
+
+You talk. The way you can talk lying down in the dark when you can't see each other's faces.
+
+About Ida, and medicine, which she's told Mette about and you about separately and each of you thinks you're the only one who knows. About Magnus and Asta, who Mette thinks is *the one*, on no evidence at all except the way Magnus said her name at Easter. About Mette's ward, which is going better; she's stopped waking at four with the rota in her head. About her father, Holger, who rang yesterday to say his hip is bad, which he never says, and that he's thinking of selling the net shed, which he'll never do.
+
+And about the year. You don't plan to; it comes anyway.
+
+"Do you know what I'm frightened of?" Mette says, at about two, when you thought she was asleep.
+
+"What?"
+
+"That you'll finish." She turns on her side towards you; you can feel it, the mattress shifting. "The wall. The tree. That one day you'll find the last thing and there won't be any more, and you'll come downstairs, and you'll be — I don't know. Empty. Like a man after a building's finished." She's quiet. "Hamid's father was like that. A carpenter. He built their house himself, in Gellerup, a whole extension, three years of weekends. And when it was done he sat in a chair for a year."
+
+You lie and look at the apple tree against the sky.
+
+"It won't finish," you say. "That's the thing about it. Every answer is two more questions. Every person has two parents. It goes up for ever. It doubles every generation. In 1700 I've got two hundred and fifty-six ancestors, and I know nine of them."
+
+"That's what frightens me."
+
+"No," you say. "I mean — it can't finish. So I don't have to finish it. I can stop whenever. And it'll still be there." You find her hand on the duvet. "It's not a building. It's a field. You don't finish a field. You just look after the bit you've got."
+
+She's quiet for a long time.
+
+"That's very surveyor," she says.
+
+"I am a surveyor."
+
+"I know." She squeezes your hand. "I married one. At a wedding in Thisted. Apparently he's my cousin."
+
+You both laugh, there in the dark on the lawn, until the neighbour's bedroom window lights up across the hedge and you both stop, and lie very still, like children, and then laugh again, silently, shaking, with the duvet over your faces.
+
+You fall asleep at about three, under the apple tree. You wake at five with the sun on your face and dew on the duvet and a blackbird singing on the shed roof three metres away, and Mette asleep with her mouth open and a leaf in her hair, and you lie there and don't move, for as long as you can, because it's the best night's sleep you've had all year.
+
+* [Continue](c8-birthday)
 
 :: c8-birthday
 On Saturday the eighteenth of July your mother is seventy-six.

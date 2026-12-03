@@ -66,6 +66,39 @@ And, if you added it, the fourth one, in a different pen. *4. Hvem har læst det
 
 You look at them for a long time. Then you turn to a clean page at the back, and write the date, *9.1.2027*, and under it, nothing. You sit with the pen over the page in the cold. A year. What would you write?
 
+* [Continue](c14-page)
+
+:: c14-page
+You don't write anything for a long time.
+
+Then you write, at the top of the page, not a sentence but a list, because that's how you write. Names. Everyone the year has given you, or taken back, or shown you. In the order they come to you, sitting on a frozen bench by a beech hedge in Struer, in your surveyor's capitals, one under the other.
+
+*POUL KJÆR. KAREN KJÆR f. OVERGAARD.*
+
+*AKSEL KJÆR. INGER KJÆR f. BACH. ANE KIRSTINE KJÆR. NIELS PETER PEDERSEN KJÆR. PEDER NIELSEN, KJÆRHUSET.*
+
+*NIELS OVERGAARD. EDEL f. THOMSEN. CHRISTEN P. OVERGAARD. KAREN MARIE f. CHRISTENSEN. PEDER JENSEN OVERGAARD. MAREN CHRISTENSDATTER. JENS PEDERSEN OVERGAARD, STRANDFOGED. PEDER JENSEN, KLITTEN. ANE CHRISTENSDATTER. CHRISTEN, 1798, UÆGTE. JENS PEDERSEN, 1688, OVERGAARD, UNDER SANDET.*
+
+*JENS PETER OVERGAARD. SØREN PEDER OVERGAARD. ANE MARIE VESTERGAARD f. OVERGAARD. HAROLD. DOROTHY.*
+
+*EDITH, RANDERS.*
+
+*WALTER RENZ, CASSINO.*
+
+*HANS-JØRGEN.*
+
+You stop. There's one more name, if you're honest. You hold the pen over the page.
+
+Then you write it, smaller, at the bottom, without a box round it, without a line going anywhere: *E. L.-M.*
+
+You look at the list for a long time. Thirty-odd names. A fisherman under the sand, a beach bailiff who drank the rum, a girl at a mothers' home in Aarhus, a man with a cough by a stove in a marsh, a teacher in Iowa who never saw the sea, a soldier in an Italian cemetery under a stone cross with four other names on it, a doctor with your ears. Some of them yours by blood, some by paper, some by neither and both. Some of them found, some lost again, some never lost because nobody ever looked.
+
+Under the list, after a while, you write the date again, and one line.
+
+*Alle sammen var her.* They were all here.
+
+Then you close the notebook and put it back in your inside pocket, against your chest, where the hymnbook letter used to go, and the airmail envelope, and the photograph with the scratched collar. You sit on the bench in the frost with your hands in your pockets and look at the fjord.
+
 * [Continue](c14-a)
 
 :: c14-a
